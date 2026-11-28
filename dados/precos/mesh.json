@@ -2,14 +2,14 @@
   "atualizado": "2026-11-28",
   "menor": {
     "loja": "Amazon",
-    "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000",
-    "preco": 658.75,
+    "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000 (Pix)",
+    "preco": 640.05,
     "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
     "vendedor": {
-      "nome": "TNTinfoLoja",
-      "tipo": "parceiro",
-      "nota": 4.5,
-      "avaliacoes": 8918,
+      "nome": "Amazon.com.br",
+      "tipo": "loja",
+      "nota": null,
+      "avaliacoes": null,
       "reputacao": null
     }
   },
@@ -18,11 +18,24 @@
     {
       "loja": "Magazine Luiza",
       "nome": "Roteador TP-LINK Deco X50 (2-PACK) Wireless Dual BAND Gigabit AX3000",
-      "preco": 1389.38,
+      "preco": 1438.42,
       "link": "https://www.buscape.com.br/lead?oid=1562855122"
     }
   ],
   "ofertas": [
+    {
+      "loja": "Amazon",
+      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000 (Pix)",
+      "preco": 640.05,
+      "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
+      "vendedor": {
+        "nome": "Amazon.com.br",
+        "tipo": "loja",
+        "nota": null,
+        "avaliacoes": null,
+        "reputacao": null
+      }
+    },
     {
       "loja": "Amazon",
       "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000",
@@ -32,7 +45,7 @@
         "nome": "TNTinfoLoja",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 8918,
+        "avaliacoes": 8924,
         "reputacao": null
       }
     },
@@ -45,7 +58,7 @@
         "nome": "zShops",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 2036,
+        "avaliacoes": 2038,
         "reputacao": null
       }
     },
@@ -58,20 +71,7 @@
         "nome": "TP-Link Loja oficial",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 1126,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "Amazon",
-      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000",
-      "preco": 738,
-      "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
-      "vendedor": {
-        "nome": "Amazon.com.br",
-        "tipo": "loja",
-        "nota": null,
-        "avaliacoes": null,
+        "avaliacoes": 1127,
         "reputacao": null
       }
     },
@@ -115,7 +115,7 @@
     {
       "loja": "Magalu",
       "nome": "Roteador TP-LINK Deco X50 (2-PACK) Wireless Dual BAND Gigabit AX3000",
-      "preco": 1389.38,
+      "preco": 1438.42,
       "link": "https://www.buscape.com.br/lead?oid=1562855122",
       "vendedor": null,
       "pontos": 1,
@@ -307,10 +307,10 @@
     },
     {
       "d": "2026-11-28",
-      "p": 658.75,
+      "p": 640.05,
       "l": "Amazon",
       "lojas": 2,
-      "m": 778.88
+      "m": 769.53
     }
   ],
   "mesesFonte": "Buscapé/Zoom (Deco X50, 1 unidade x2)",
