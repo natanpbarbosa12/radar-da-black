@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-28",
+  "atualizado": "2026-11-29",
   "menor": {
     "loja": "Amazon",
     "nome": "Samsung SODIMM 16GB PC4 3200 DDR4 1Rx8 M471A2G43AB2-CWE (OEM)",
@@ -274,6 +274,13 @@
     },
     {
       "d": "2026-11-28",
+      "p": 755.25,
+      "l": "Amazon",
+      "lojas": 2,
+      "m": 809.51
+    },
+    {
+      "d": "2026-11-29",
       "p": 755.25,
       "l": "Amazon",
       "lojas": 2,

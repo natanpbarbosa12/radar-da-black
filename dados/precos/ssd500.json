@@ -1,19 +1,19 @@
 {
-  "atualizado": "2026-11-28",
+  "atualizado": "2026-11-29",
   "menor": {
-    "loja": "KaBuM!",
-    "nome": "SSD Kingston Nv3 500 Gb Nvme M.2 2280 - Snv3s/500g",
-    "preco": 660.33,
-    "link": "https://www.kabum.com.br/produto/632571",
+    "loja": "Amazon",
+    "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe (SNV3S/500G)",
+    "preco": 664.05,
+    "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
     "vendedor": {
-      "nome": "Hadesinfo",
+      "nome": "magazine ttnt",
       "tipo": "parceiro",
-      "nota": 4.1,
-      "avaliacoes": 1000,
+      "nota": 4,
+      "avaliacoes": 333,
       "reputacao": null
     }
   },
-  "qtdOfertas": 10,
+  "qtdOfertas": 7,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -30,34 +30,21 @@
   ],
   "ofertas": [
     {
-      "loja": "KaBuM!",
-      "nome": "SSD Kingston Nv3 500 Gb Nvme M.2 2280 - Snv3s/500g",
-      "preco": 660.33,
-      "link": "https://www.kabum.com.br/produto/632571",
-      "vendedor": {
-        "nome": "Hadesinfo",
-        "tipo": "parceiro",
-        "nota": 4.1,
-        "avaliacoes": 1000,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "KaBuM!",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
-      "preco": 704.99,
+      "loja": "Amazon",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe (SNV3S/500G)",
+      "preco": 664.05,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
-        "nome": "KaBuM!",
-        "tipo": "loja",
-        "nota": null,
-        "avaliacoes": null,
+        "nome": "magazine ttnt",
+        "tipo": "parceiro",
+        "nota": 4,
+        "avaliacoes": 333,
         "reputacao": null
       }
     },
     {
       "loja": "Amazon",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe (SNV3S/500G)",
       "preco": 717.24,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
@@ -70,7 +57,7 @@
     },
     {
       "loja": "Amazon",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe (SNV3S/500G)",
       "preco": 749.55,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
@@ -82,21 +69,21 @@
       }
     },
     {
-      "loja": "KaBuM!",
-      "nome": "SSD Kingston NV3, 500GB, M.2 2280, PCIe 4.0 x4, NVMe - SNV3S/500G (com cupom BLACKDASBLACKS)",
-      "preco": 749.99,
-      "link": "https://www.kabum.com.br/produto/621161",
+      "loja": "Amazon",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe (SNV3S/500G)",
+      "preco": 759.05,
+      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
-        "nome": "KaBuM!",
-        "tipo": "loja",
-        "nota": null,
-        "avaliacoes": null,
+        "nome": "TI INFORMATICA",
+        "tipo": "parceiro",
+        "nota": 4.5,
+        "avaliacoes": 572,
         "reputacao": null
       }
     },
     {
       "loja": "Amazon",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe (SNV3S/500G)",
       "preco": 759.05,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
@@ -106,17 +93,30 @@
         "avaliacoes": 506,
         "reputacao": null
       }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe (SNV3S/500G)",
+      "preco": 759.9,
+      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
+      "vendedor": {
+        "nome": "Speed Comércio",
+        "tipo": "parceiro",
+        "nota": 4,
+        "avaliacoes": 608,
+        "reputacao": null
+      }
     }
   ],
   "livelo": [
     {
       "loja": "Kabum",
       "nome": "SSD Kingston NV3, 500GB, M.2 2280, PCIe 4.0 x4, NVMe - SNV3S/500G",
-      "preco": 749.99,
+      "preco": 839.99,
       "link": "https://www.kabum.com.br/produto/621161",
       "vendedor": "KaBuM!",
       "pontos": 1,
-      "obs": "Vendido e entregue pela própria KaBuM! (Pix, 28/11), então pontua 1 ponto por real (use o cupom LIVELO). Os outros anúncios na KaBuM! são de parceiros, que não pontuam."
+      "obs": "Vendido e entregue pela própria KaBuM! (Pix, 29/11, sem o cupom BLACKDASBLACKS), então pontua 1 ponto por real (use o cupom LIVELO). Os anúncios de parceiros na KaBuM! não pontuam."
     },
     {
       "loja": "Magalu",
@@ -317,6 +317,13 @@
       "l": "KaBuM!",
       "lojas": 2,
       "m": 688.79
+    },
+    {
+      "d": "2026-11-29",
+      "p": 664.05,
+      "l": "Amazon",
+      "lojas": 2,
+      "m": 752.02
     }
   ],
   "mesesFonte": "Amazon (gráfico do Keepa, lido ponto a ponto)",
