@@ -1,0 +1,14 @@
+Coleta 2026-11-29 (noite, nuvem). gerar.mjs terminou com "Página atualizada".
+
+Menores preços de hoje (diferença para a coleta da manhã):
+- Memória 16 GB DDR4: R$ 755,25 na Amazon (BM INFO, nota 5, 152 aval.). Sem mudança. 3 ofertas válidas (KaBuM!/Kometa R$ 863,77; KaBuM!/A.CIOLI R$ 908,03, ambos nota 5, +1000 vendas). Magalu (R$ 783,75 e R$ 793,25, preços do Buscapé) segue em "não conferidas".
+- SSD Kingston NV3 500 GB: R$ 664,05 na Amazon (magazine ttnt, nota 4, 333 aval.). Sem mudança. 8 ofertas válidas (próximas: KaBuM! via Amazon R$ 704,99; Top System R$ 717,24). KaBuM! própria R$ 839,99.
+- TP-Link Deco X50 (2 un.): R$ 635,55 na Amazon (TP-Link Loja oficial, nota 4,5, 1.129 aval.). Caiu R$ 23,20 (era R$ 658,75). 7 ofertas válidas. KaBuM! própria R$ 1.388,78. A buy box de R$ 569,05 é vendida por "Magalu." sem nota visível: ficou em "não conferidas".
+- Xiaomi H50: SEM oferta válida hoje. Amazon US e bivolt (R$ 3.419,90) são vendidos por MR IMPORTAÇÃO (nota 3, 144 aval., 48% positivas). Magalu 110V R$ 3.422,40 em "não conferidas" (Magalu deu erro 403).
+
+Livelo: em promoção hoje (quase todas terminam hoje, 29/11; Magalu até 30/11): Magalu (até 4 pts/real em eletroportáteis, 2 nos demais), Fast Shop (até 4; 3 nos demais), Electrolux (3; 4 no Clube), Midea (5; 6 no Clube), Camicado (8; 10 no Clube). Mercado Livre: 2 pts só em Casa e Decoração (0,5 nos demais). Demais lojas sem mudança.
+Bônus de transferência: Smiles, Azul e LATAM sem campanha ativa confirmada. As páginas de transferência da Livelo dão 404, a página da LATAM deu 403; o Radar PPV de 23/11 e a busca só mostram campanhas já encerradas (Azul até 06/11, LATAM/Itaú até 15/11).
+
+Vendedores descartados: Amazon/RAM: nvtek (7 aval.). Amazon/SSD: Bhc Informatica (49 aval.), CK INFO (24), Terabyte Oficial (61). Amazon/mesh: Trend MegaStore (26 aval.), TG MegaStore (31), Doctor Byte (50), Gnt MegaStore (1). Amazon/H50: MR IMPORTAÇÃO (nota 3, 48% positivas).
+
+Falhas/limites: Buscapé bloqueia o WebFetch (403); usado via abrir.mjs. Magalu bloqueia a leitura. Fast Shop, Webcontinental e lojas oficiais das marcas não coletadas (sem produto ou preço maior no Buscapé). Páginas de transferência da Livelo fora do ar (404).
