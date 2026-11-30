@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-29",
+  "atualizado": "2026-11-30",
   "lojas": [
     {
       "clube": 1,
@@ -50,9 +50,9 @@
       "clube": 2,
       "loja": "Fast Shop",
       "normal": 2,
-      "pontos": 3,
-      "promocao": true,
-      "regra": "Campanha de 27 a 29/11/2026: 4 pontos por real em produtos selecionados; 3 pontos por real nos demais vendidos e entregues pela Fast Shop; 1 ponto por real no marketplace. Use o cupom LIVELO.",
+      "pontos": 2,
+      "promocao": false,
+      "regra": "Até 2 pontos por real em produtos vendidos e entregues pela Fast Shop; 1 ponto por real no marketplace. Use o cupom LIVELO. Campanha de 27 a 29/11 encerrada.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/fast-shop/FST"
     },
     {
@@ -66,20 +66,20 @@
     },
     {
       "loja": "Electrolux",
-      "pontos": 3,
+      "pontos": 1,
       "normal": 1,
-      "clube": 4,
-      "promocao": true,
-      "regra": "Campanha de 28 a 29/11/2026: 4 pontos por real para assinantes do Clube Livelo e 3 pontos por real para os demais clientes em produtos vendidos e entregues pela Electrolux. Fora da campanha, 1 ponto por real. Pontos em até 30 dias após o recebimento.",
+      "clube": 1,
+      "promocao": false,
+      "regra": "1 ponto por real em produtos vendidos e entregues pela Electrolux. Campanha de 28 a 29/11 (3 pontos, 4 no Clube) encerrada. Pontos em até 30 dias após o recebimento.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/electrolux/ELX"
     },
     {
       "loja": "Midea",
-      "pontos": 5,
+      "pontos": 1,
       "normal": 1,
-      "clube": 6,
-      "promocao": true,
-      "regra": "Campanha de 27 a 29/11/2026: 6 pontos por real para assinantes do Clube Livelo e 5 pontos por real para os demais clientes.",
+      "clube": 1,
+      "promocao": false,
+      "regra": "1 ponto por real. Campanha de 27 a 29/11 (5 pontos, 6 no Clube Livelo) encerrada. Pontos em até 30 dias após o recebimento.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/midea/MDI"
     },
     {
@@ -93,11 +93,11 @@
     },
     {
       "loja": "Camicado",
-      "pontos": 8,
+      "pontos": 2,
       "normal": 2,
-      "clube": 10,
-      "promocao": true,
-      "regra": "Campanha de 27 a 29/11/2026: 10 pontos por real para assinantes do Clube Livelo e 8 para os demais, em produtos vendidos e entregues pela Camicado. Pontos creditados em até 45 dias.",
+      "clube": 2,
+      "promocao": false,
+      "regra": "2 pontos por real em produtos vendidos e entregues pela Camicado (o que não é vendido e entregue por ela não pontua). Campanha de 27 a 29/11 (8 pontos, 10 no Clube) encerrada. Pontos em até 45 dias.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/camicado/CMC"
     },
     {
