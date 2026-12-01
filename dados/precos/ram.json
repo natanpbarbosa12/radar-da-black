@@ -2,7 +2,7 @@
   "atualizado": "2026-12-01",
   "menor": {
     "loja": "Amazon",
-    "nome": "Samsung SODIMM 16GB PC4 3200 DDR4 1Rx8 M471A2G43AB2-CWE (OEM)",
+    "nome": "Memória Samsung SODIMM 16GB PC4 3200 DDR4 1Rx8 M471A2G43AB2-CWE Notebook",
     "preco": 755.25,
     "link": "https://www.amazon.com.br/dp/B0B86KG3JG?aod=1&psc=1",
     "vendedor": {
@@ -13,7 +13,7 @@
       "reputacao": null
     }
   },
-  "qtdOfertas": 3,
+  "qtdOfertas": 2,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -31,7 +31,7 @@
   "ofertas": [
     {
       "loja": "Amazon",
-      "nome": "Samsung SODIMM 16GB PC4 3200 DDR4 1Rx8 M471A2G43AB2-CWE (OEM)",
+      "nome": "Memória Samsung SODIMM 16GB PC4 3200 DDR4 1Rx8 M471A2G43AB2-CWE Notebook",
       "preco": 755.25,
       "link": "https://www.amazon.com.br/dp/B0B86KG3JG?aod=1&psc=1",
       "vendedor": {
@@ -49,19 +49,6 @@
       "link": "https://www.kabum.com.br/produto/1070325",
       "vendedor": {
         "nome": "Kometa",
-        "tipo": "parceiro",
-        "nota": 5,
-        "avaliacoes": 1000,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "KaBuM!",
-      "nome": "Memoria 16gb P/ Notebook Kingston Ddr4 3200 Kvr32s22s8/16",
-      "preco": 908.03,
-      "link": "https://www.kabum.com.br/produto/793539",
-      "vendedor": {
-        "nome": "A.CIOLI",
         "tipo": "parceiro",
         "nota": 5,
         "avaliacoes": 1000,

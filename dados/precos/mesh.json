@@ -8,8 +8,8 @@
     "vendedor": {
       "nome": "TP-Link Loja oficial",
       "tipo": "parceiro",
-      "nota": 4.5,
-      "avaliacoes": 1130,
+      "nota": 4.7,
+      "avaliacoes": 529,
       "reputacao": null
     }
   },
@@ -31,21 +31,34 @@
       "vendedor": {
         "nome": "TP-Link Loja oficial",
         "tipo": "parceiro",
-        "nota": 4.5,
-        "avaliacoes": 1130,
+        "nota": 4.7,
+        "avaliacoes": 529,
         "reputacao": null
       }
     },
     {
       "loja": "Amazon",
       "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000",
-      "preco": 664.05,
+      "preco": 640.04,
+      "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
+      "vendedor": {
+        "nome": "Amazon.com.br",
+        "tipo": "loja",
+        "nota": null,
+        "avaliacoes": null,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000",
+      "preco": 702.05,
       "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
       "vendedor": {
         "nome": "zShops",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 2040,
+        "avaliacoes": 2041,
         "reputacao": null
       }
     },
@@ -58,7 +71,7 @@
         "nome": "TNTinfoLoja",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 8940,
+        "avaliacoes": 8948,
         "reputacao": null
       }
     },
@@ -85,19 +98,6 @@
         "tipo": "parceiro",
         "nota": 4.5,
         "avaliacoes": 395,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "Amazon",
-      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000",
-      "preco": 948.9,
-      "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
-      "vendedor": {
-        "nome": "Amazon.com.br",
-        "tipo": "loja",
-        "nota": null,
-        "avaliacoes": null,
         "reputacao": null
       }
     }
