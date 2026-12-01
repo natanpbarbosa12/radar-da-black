@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-30",
+  "atualizado": "2026-12-01",
   "menor": {
     "loja": "Amazon",
     "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe - SNV3S/500G",
@@ -9,11 +9,11 @@
       "nome": "magazine ttnt",
       "tipo": "parceiro",
       "nota": 4,
-      "avaliacoes": 333,
+      "avaliacoes": 211,
       "reputacao": null
     }
   },
-  "qtdOfertas": 9,
+  "qtdOfertas": 10,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -38,20 +38,7 @@
         "nome": "magazine ttnt",
         "tipo": "parceiro",
         "nota": 4,
-        "avaliacoes": 333,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "Amazon",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe - SNV3S/500G",
-      "preco": 704.99,
-      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
-      "vendedor": {
-        "nome": "KaBuM!",
-        "tipo": "loja",
-        "nota": null,
-        "avaliacoes": null,
+        "avaliacoes": 211,
         "reputacao": null
       }
     },
@@ -71,26 +58,26 @@
     {
       "loja": "Amazon",
       "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe - SNV3S/500G",
-      "preco": 746.1,
-      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
-      "vendedor": {
-        "nome": "Wolf System Informática",
-        "tipo": "parceiro",
-        "nota": 4.5,
-        "avaliacoes": 496,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "Amazon",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe - SNV3S/500G",
       "preco": 749.55,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
         "nome": "Mundo dos Computadores 07",
         "tipo": "parceiro",
         "nota": 4,
-        "avaliacoes": 123,
+        "avaliacoes": 124,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe - SNV3S/500G",
+      "preco": 749.99,
+      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
+      "vendedor": {
+        "nome": "KaBuM!",
+        "tipo": "loja",
+        "nota": null,
+        "avaliacoes": null,
         "reputacao": null
       }
     },
@@ -106,6 +93,19 @@
         "avaliacoes": null,
         "reputacao": null
       }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe - SNV3S/500G",
+      "preco": 759.05,
+      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
+      "vendedor": {
+        "nome": "TI COMPUTADORES",
+        "tipo": "parceiro",
+        "nota": 4.5,
+        "avaliacoes": 506,
+        "reputacao": null
+      }
     }
   ],
   "livelo": [
@@ -116,7 +116,7 @@
       "link": "https://www.kabum.com.br/produto/621161",
       "vendedor": "KaBuM!",
       "pontos": 1,
-      "obs": "Vendido e entregue pela própria KaBuM! (Pix, 30/11); pontua 1 ponto por real com o cupom LIVELO. Anúncios de parceiros na KaBuM! não pontuam."
+      "obs": "Vendido e entregue pela própria KaBuM! (Pix, 01/12); pontua 1 ponto por real com o cupom LIVELO. Anúncios de parceiros na KaBuM! não pontuam."
     },
     {
       "loja": "Magalu",
@@ -125,7 +125,7 @@
       "link": "https://www.buscape.com.br/lead?oid=1524429672",
       "vendedor": null,
       "pontos": 1,
-      "obs": "2 pts/real em itens vendidos e entregues pela Magalu (campanha até 30/11); 1 pt/real no marketplace. Preço visto no Buscapé; vendedor não conferido (Magalu bloqueia a leitura, erro 403)."
+      "obs": "2 pts/real em itens vendidos e entregues pela Magalu; 1 pt/real no marketplace. Preço visto no Buscapé; vendedor não conferido (Magalu bloqueia a leitura, erro 403)."
     }
   ],
   "historico": [
@@ -327,6 +327,13 @@
     },
     {
       "d": "2026-11-30",
+      "p": 664.05,
+      "l": "Amazon",
+      "lojas": 2,
+      "m": 707.02
+    },
+    {
+      "d": "2026-12-01",
       "p": 664.05,
       "l": "Amazon",
       "lojas": 2,
