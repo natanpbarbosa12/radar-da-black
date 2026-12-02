@@ -1,20 +1,26 @@
 {
   "atualizado": "2026-12-02",
   "menor": {
-    "loja": "KaBuM!",
-    "nome": "Memória Ram Para Notebook Kingston 16gb Ddr4, 3200mhz, Sodimm - Kvr32s22s8/16",
-    "preco": 863.77,
-    "link": "https://www.kabum.com.br/produto/1070325",
+    "loja": "Amazon",
+    "nome": "Samsung SODIMM 16GB PC4 3200 DDR4 1Rx8 M471A2G43AB2-CWE Laptop Notebook Memória RAM - OEM",
+    "preco": 755.25,
+    "link": "https://www.amazon.com.br/dp/B0B86KG3JG?aod=1&psc=1",
     "vendedor": {
-      "nome": "Kometa",
+      "nome": "BM INFO",
       "tipo": "parceiro",
-      "nota": 5,
-      "avaliacoes": 1000,
+      "nota": 4.5,
+      "avaliacoes": 152,
       "reputacao": null
     }
   },
-  "qtdOfertas": 1,
+  "qtdOfertas": 2,
   "naoConferidas": [
+    {
+      "loja": "Magazine Luiza",
+      "nome": "Memória RAM Para Notebook 16GB Samsung DDR4 3200Mhz 1Rx8 CL22 PC4 3200",
+      "preco": 742.5,
+      "link": "https://www.buscape.com.br/search?q=memoria+notebook+16gb+ddr4+3200+samsung"
+    },
     {
       "loja": "Magazine Luiza",
       "nome": "Memória Ram Para Notebook 16GB Crucial DDR4 3200 Mhz 1Rx8 CL22 PC42560",
@@ -23,6 +29,19 @@
     }
   ],
   "ofertas": [
+    {
+      "loja": "Amazon",
+      "nome": "Samsung SODIMM 16GB PC4 3200 DDR4 1Rx8 M471A2G43AB2-CWE Laptop Notebook Memória RAM - OEM",
+      "preco": 755.25,
+      "link": "https://www.amazon.com.br/dp/B0B86KG3JG?aod=1&psc=1",
+      "vendedor": {
+        "nome": "BM INFO",
+        "tipo": "parceiro",
+        "nota": 4.5,
+        "avaliacoes": 152,
+        "reputacao": null
+      }
+    },
     {
       "loja": "KaBuM!",
       "nome": "Memória Ram Para Notebook Kingston 16gb Ddr4, 3200mhz, Sodimm - Kvr32s22s8/16",
@@ -270,10 +289,10 @@
     },
     {
       "d": "2026-12-02",
-      "p": 863.77,
-      "l": "KaBuM!",
-      "lojas": 1,
-      "m": 863.77
+      "p": 755.25,
+      "l": "Amazon",
+      "lojas": 2,
+      "m": 809.51
     }
   ],
   "mesesFonte": "Amazon (gráfico do Keepa, lido ponto a ponto)",

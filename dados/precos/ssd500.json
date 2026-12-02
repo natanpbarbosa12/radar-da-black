@@ -3,17 +3,17 @@
   "menor": {
     "loja": "Amazon",
     "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
-    "preco": 654.55,
+    "preco": 692.55,
     "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
     "vendedor": {
       "nome": "GPrime Games",
       "tipo": "parceiro",
       "nota": 5,
-      "avaliacoes": 1078,
+      "avaliacoes": 1080,
       "reputacao": null
     }
   },
-  "qtdOfertas": 10,
+  "qtdOfertas": 8,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -38,13 +38,13 @@
     {
       "loja": "Amazon",
       "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
-      "preco": 654.55,
+      "preco": 692.55,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
         "nome": "GPrime Games",
         "tipo": "parceiro",
         "nota": 5,
-        "avaliacoes": 1078,
+        "avaliacoes": 1080,
         "reputacao": null
       }
     },
@@ -122,7 +122,7 @@
       "link": "https://www.kabum.com.br/produto/621161",
       "vendedor": "KaBuM!",
       "pontos": 1,
-      "obs": "Vendido e entregue pela própria KaBuM! (Pix, 02/12); pontua 1 ponto por real com o cupom LIVELO. Anúncios de parceiros na KaBuM! não pontuam."
+      "obs": "Vendido e entregue pela própria KaBuM! (02/12); pontua 1 ponto por real com o cupom LIVELO. Anúncios de parceiros na KaBuM! não pontuam."
     },
     {
       "loja": "Magalu",
@@ -347,10 +347,10 @@
     },
     {
       "d": "2026-12-02",
-      "p": 654.55,
+      "p": 692.55,
       "l": "Amazon",
       "lojas": 2,
-      "m": 728.49
+      "m": 766.27
     }
   ],
   "mesesFonte": "Amazon (gráfico do Keepa, lido ponto a ponto)",
