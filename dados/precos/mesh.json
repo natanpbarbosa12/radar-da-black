@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-02",
   "menor": {
     "loja": "Amazon",
     "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000",
@@ -13,7 +13,7 @@
       "reputacao": null
     }
   },
-  "qtdOfertas": 7,
+  "qtdOfertas": 6,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -39,26 +39,13 @@
     {
       "loja": "Amazon",
       "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000",
-      "preco": 640.04,
-      "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
-      "vendedor": {
-        "nome": "Amazon.com.br",
-        "tipo": "loja",
-        "nota": null,
-        "avaliacoes": null,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "Amazon",
-      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000",
       "preco": 702.05,
       "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
       "vendedor": {
         "nome": "zShops",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 2041,
+        "avaliacoes": 2042,
         "reputacao": null
       }
     },
@@ -71,7 +58,20 @@
         "nome": "TNTinfoLoja",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 8948,
+        "avaliacoes": 8951,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000",
+      "preco": 746.84,
+      "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
+      "vendedor": {
+        "nome": "Amazon.com.br",
+        "tipo": "loja",
+        "nota": null,
+        "avaliacoes": null,
         "reputacao": null
       }
     },
@@ -110,7 +110,7 @@
       "link": "https://www.kabum.com.br/produto/377589",
       "vendedor": "KaBuM!",
       "pontos": 1,
-      "obs": "Kit com 2 unidades, vendido e entregue pela KaBuM! (Pix, 01/12); pontua 1 ponto por real com o cupom LIVELO."
+      "obs": "Kit com 2 unidades, vendido e entregue pela KaBuM! (Pix, 02/12); pontua 1 ponto por real com o cupom LIVELO."
     },
     {
       "loja": "Magalu",
@@ -119,7 +119,7 @@
       "link": "https://www.buscape.com.br/lead?oid=1562855122",
       "vendedor": null,
       "pontos": 1,
-      "obs": "2 pts/real se vendido e entregue pela Magalu; 1 pt/real no marketplace. Preço visto no Buscapé; vendedor não conferido (Magalu bloqueia a leitura)."
+      "obs": "2 pts/real se vendido e entregue pela Magalu; 1 pt/real no marketplace. Preço visto no Buscapé; vendedor não conferido (Magalu bloqueia a leitura, erro 403)."
     }
   ],
   "historico": [
@@ -328,6 +328,13 @@
     },
     {
       "d": "2026-12-01",
+      "p": 635.55,
+      "l": "Amazon",
+      "lojas": 2,
+      "m": 767.28
+    },
+    {
+      "d": "2026-12-02",
       "p": 635.55,
       "l": "Amazon",
       "lojas": 2,

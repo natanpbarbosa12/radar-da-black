@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-01",
+  "atualizado": "2026-12-02",
   "menor": {
     "loja": "Amazon",
     "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
@@ -13,7 +13,7 @@
       "reputacao": null
     }
   },
-  "qtdOfertas": 11,
+  "qtdOfertas": 10,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -26,6 +26,12 @@
       "nome": "Ssd 500Gb Kingston Nv3 M.2 2280 Nvme Pcie 4.0 X4 Snv3S/500G",
       "preco": 699.71,
       "link": "https://www.buscape.com.br/lead?oid=1520589680"
+    },
+    {
+      "loja": "Magazine Luiza",
+      "nome": "SSD M.2 500gb Kingston NV3 Nvme 3000 / 5000mbps SNV3S",
+      "preco": 791.91,
+      "link": "https://www.buscape.com.br/lead?oid=1479232959"
     }
   ],
   "ofertas": [
@@ -39,19 +45,6 @@
         "tipo": "parceiro",
         "nota": 5,
         "avaliacoes": 1078,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "Amazon",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
-      "preco": 664.05,
-      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
-      "vendedor": {
-        "nome": "magazine ttnt",
-        "tipo": "parceiro",
-        "nota": 4,
-        "avaliacoes": 211,
         "reputacao": null
       }
     },
@@ -87,6 +80,19 @@
       "preco": 759.05,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
+        "nome": "TI COMPUTADORES",
+        "tipo": "parceiro",
+        "nota": 4.5,
+        "avaliacoes": 506,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
+      "preco": 759.05,
+      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
+      "vendedor": {
         "nome": "TI INFORMATICA",
         "tipo": "parceiro",
         "nota": 4.5,
@@ -97,13 +103,13 @@
     {
       "loja": "Amazon",
       "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
-      "preco": 759.05,
+      "preco": 759.9,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
-        "nome": "TI COMPUTADORES",
+        "nome": "Speed Comércio",
         "tipo": "parceiro",
-        "nota": 4.5,
-        "avaliacoes": 506,
+        "nota": 4,
+        "avaliacoes": 609,
         "reputacao": null
       }
     }
@@ -116,7 +122,7 @@
       "link": "https://www.kabum.com.br/produto/621161",
       "vendedor": "KaBuM!",
       "pontos": 1,
-      "obs": "Vendido e entregue pela própria KaBuM! (Pix, 01/12); pontua 1 ponto por real com o cupom LIVELO. Anúncios de parceiros na KaBuM! não pontuam."
+      "obs": "Vendido e entregue pela própria KaBuM! (Pix, 02/12); pontua 1 ponto por real com o cupom LIVELO. Anúncios de parceiros na KaBuM! não pontuam."
     },
     {
       "loja": "Magalu",
@@ -125,7 +131,7 @@
       "link": "https://www.buscape.com.br/lead?oid=1524429672",
       "vendedor": null,
       "pontos": 1,
-      "obs": "2 pts/real em itens vendidos e entregues pela Magalu; 1 pt/real no marketplace. Preço visto no Buscapé; vendedor não conferido (Magalu bloqueia a leitura, erro 403)."
+      "obs": "2 pts/real se vendido e entregue pela Magalu; 1 pt/real no marketplace. Preço visto no Buscapé; vendedor não conferido (Magalu bloqueia a leitura, erro 403)."
     }
   ],
   "historico": [
@@ -338,6 +344,13 @@
       "l": "Amazon",
       "lojas": 2,
       "m": 747.27
+    },
+    {
+      "d": "2026-12-02",
+      "p": 654.55,
+      "l": "Amazon",
+      "lojas": 2,
+      "m": 728.49
     }
   ],
   "mesesFonte": "Amazon (gráfico do Keepa, lido ponto a ponto)",
