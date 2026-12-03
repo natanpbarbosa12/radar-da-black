@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02",
+  "atualizado": "2026-12-03",
   "menor": {
     "loja": "Amazon",
     "nome": "Samsung SODIMM 16GB PC4 3200 DDR4 1Rx8 M471A2G43AB2-CWE Laptop Notebook Memória RAM - OEM",
@@ -13,7 +13,7 @@
       "reputacao": null
     }
   },
-  "qtdOfertas": 2,
+  "qtdOfertas": 1,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -41,30 +41,17 @@
         "avaliacoes": 152,
         "reputacao": null
       }
-    },
-    {
-      "loja": "KaBuM!",
-      "nome": "Memória Ram Para Notebook Kingston 16gb Ddr4, 3200mhz, Sodimm - Kvr32s22s8/16",
-      "preco": 863.77,
-      "link": "https://www.kabum.com.br/produto/1070325",
-      "vendedor": {
-        "nome": "Kometa",
-        "tipo": "parceiro",
-        "nota": 5,
-        "avaliacoes": 1000,
-        "reputacao": null
-      }
     }
   ],
   "livelo": [
     {
       "loja": "Kabum",
       "nome": "Memória Ram Para Notebook Kingston 16gb Ddr4, 3200mhz, Sodimm - Kvr32s22s8/16",
-      "preco": 863.77,
+      "preco": null,
       "link": "https://www.kabum.com.br/produto/1070325",
       "vendedor": "Kometa",
       "pontos": 0,
-      "obs": "Na KaBuM! só pontua o que ela mesma vende e entrega. Hoje essa memória lá é vendida só por parceiros (a mais barata é da Kometa, nota 5, +1000 vendas), que não pontuam."
+      "obs": "Na KaBuM! só pontua o que ela mesma vende e entrega. Hoje (03/12) o anúncio da Kometa (parceiro, não pontua) está esgotado."
     },
     {
       "loja": "Magalu",
@@ -73,7 +60,7 @@
       "link": "https://www.buscape.com.br/lead?oid=1570567903",
       "vendedor": null,
       "pontos": 1,
-      "obs": "2 pts/real se vendido e entregue pela Magalu; 1 pt/real no marketplace. Preço visto no Buscapé; vendedor não conferido (Magalu bloqueia a leitura, erro 403)."
+      "obs": "2 pts/real se vendido e entregue pela Magalu; 1 pt/real no marketplace. Preço visto no Buscapé em 03/12; vendedor não conferido (Magalu bloqueia a leitura)."
     }
   ],
   "historico": [
@@ -293,6 +280,13 @@
       "l": "Amazon",
       "lojas": 2,
       "m": 809.51
+    },
+    {
+      "d": "2026-12-03",
+      "p": 755.25,
+      "l": "Amazon",
+      "lojas": 1,
+      "m": 755.25
     }
   ],
   "mesesFonte": "Amazon (gráfico do Keepa, lido ponto a ponto)",

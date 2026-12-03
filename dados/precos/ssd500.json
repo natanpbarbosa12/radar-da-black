@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-02",
+  "atualizado": "2026-12-03",
   "menor": {
     "loja": "Amazon",
     "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
@@ -26,12 +26,6 @@
       "nome": "Ssd 500Gb Kingston Nv3 M.2 2280 Nvme Pcie 4.0 X4 Snv3S/500G",
       "preco": 699.71,
       "link": "https://www.buscape.com.br/lead?oid=1520589680"
-    },
-    {
-      "loja": "Magazine Luiza",
-      "nome": "SSD M.2 500gb Kingston NV3 Nvme 3000 / 5000mbps SNV3S",
-      "preco": 791.91,
-      "link": "https://www.buscape.com.br/lead?oid=1479232959"
     }
   ],
   "ofertas": [
@@ -77,13 +71,13 @@
     {
       "loja": "Amazon",
       "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
-      "preco": 759.05,
+      "preco": 757.15,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
-        "nome": "TI COMPUTADORES",
+        "nome": "mix parts",
         "tipo": "parceiro",
-        "nota": 4.5,
-        "avaliacoes": 506,
+        "nota": 4,
+        "avaliacoes": 760,
         "reputacao": null
       }
     },
@@ -103,13 +97,13 @@
     {
       "loja": "Amazon",
       "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
-      "preco": 759.9,
+      "preco": 759.05,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
-        "nome": "Speed Comércio",
+        "nome": "TI COMPUTADORES",
         "tipo": "parceiro",
-        "nota": 4,
-        "avaliacoes": 609,
+        "nota": 4.5,
+        "avaliacoes": 506,
         "reputacao": null
       }
     }
@@ -122,7 +116,7 @@
       "link": "https://www.kabum.com.br/produto/621161",
       "vendedor": "KaBuM!",
       "pontos": 1,
-      "obs": "Vendido e entregue pela própria KaBuM! (02/12); pontua 1 ponto por real com o cupom LIVELO. Anúncios de parceiros na KaBuM! não pontuam."
+      "obs": "Vendido e entregue pela própria KaBuM! (03/12); pontua 1 ponto por real com o cupom LIVELO. Anúncios de parceiros na KaBuM! não pontuam."
     },
     {
       "loja": "Magalu",
@@ -131,7 +125,7 @@
       "link": "https://www.buscape.com.br/lead?oid=1524429672",
       "vendedor": null,
       "pontos": 1,
-      "obs": "2 pts/real se vendido e entregue pela Magalu; 1 pt/real no marketplace. Preço visto no Buscapé; vendedor não conferido (Magalu bloqueia a leitura, erro 403)."
+      "obs": "2 pts/real se vendido e entregue pela Magalu; 1 pt/real no marketplace. Preço visto no Buscapé em 03/12; vendedor não conferido (Magalu bloqueia a leitura)."
     }
   ],
   "historico": [
@@ -347,6 +341,13 @@
     },
     {
       "d": "2026-12-02",
+      "p": 692.55,
+      "l": "Amazon",
+      "lojas": 2,
+      "m": 766.27
+    },
+    {
+      "d": "2026-12-03",
       "p": 692.55,
       "l": "Amazon",
       "lojas": 2,
