@@ -3,13 +3,13 @@
   "menor": {
     "loja": "Amazon",
     "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
-    "preco": 692.55,
+    "preco": 717.24,
     "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
     "vendedor": {
-      "nome": "GPrime Games",
+      "nome": "Top System Informática",
       "tipo": "parceiro",
       "nota": 5,
-      "avaliacoes": 1080,
+      "avaliacoes": 1174,
       "reputacao": null
     }
   },
@@ -29,19 +29,6 @@
     }
   ],
   "ofertas": [
-    {
-      "loja": "Amazon",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
-      "preco": 692.55,
-      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
-      "vendedor": {
-        "nome": "GPrime Games",
-        "tipo": "parceiro",
-        "nota": 5,
-        "avaliacoes": 1080,
-        "reputacao": null
-      }
-    },
     {
       "loja": "Amazon",
       "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
@@ -87,6 +74,19 @@
       "preco": 759.05,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
+        "nome": "TI COMPUTADORES",
+        "tipo": "parceiro",
+        "nota": 4.5,
+        "avaliacoes": 506,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
+      "preco": 759.05,
+      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
+      "vendedor": {
         "nome": "TI INFORMATICA",
         "tipo": "parceiro",
         "nota": 4.5,
@@ -97,13 +97,13 @@
     {
       "loja": "Amazon",
       "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
-      "preco": 759.05,
+      "preco": 759.9,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
-        "nome": "TI COMPUTADORES",
+        "nome": "Speed Comércio",
         "tipo": "parceiro",
-        "nota": 4.5,
-        "avaliacoes": 506,
+        "nota": 4,
+        "avaliacoes": 610,
         "reputacao": null
       }
     }
@@ -348,10 +348,10 @@
     },
     {
       "d": "2026-12-03",
-      "p": 692.55,
+      "p": 717.24,
       "l": "Amazon",
       "lojas": 2,
-      "m": 766.27
+      "m": 758.62
     }
   ],
   "mesesFonte": "Amazon (gráfico do Keepa, lido ponto a ponto)",

@@ -115,7 +115,16 @@
     "ativa": false
   },
   "azul": {
-    "ativa": false
+    "ativa": true,
+    "bonus": 100,
+    "titulo": "Azul Fidelidade: até 100% de bônus nas transferências da Livelo, até 04/12/2026",
+    "regras": [
+      "70% para assinantes do Clube Azul e 40% para os demais, mais até 30% extra por tempo de Clube Azul",
+      "Cadastro na campanha antes de transferir",
+      "Limite de 300.000 pontos bônus por CPF; bônus creditado em até 15 dias úteis após o fim",
+      "Bônus vale 6 meses (confirmado por blog; site oficial da Azul bloqueou a leitura)"
+    ],
+    "cadastro": "https://www.voeazul.com.br/br/pt/ofertas/livelo"
   },
   "latam": {
     "ativa": false
