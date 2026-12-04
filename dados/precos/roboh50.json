@@ -1,8 +1,15 @@
 {
-  "atualizado": "2026-12-03",
+  "atualizado": "2026-12-04",
   "menor": null,
   "qtdOfertas": 0,
-  "naoConferidas": [],
+  "naoConferidas": [
+    {
+      "loja": "Magazine Luiza",
+      "nome": "Robô Aspirador Xiaomi H50 10000Pa Lançamento 2026 110V",
+      "preco": 3605.25,
+      "link": "https://www.buscape.com.br/lead?oid=1574256877"
+    }
+  ],
   "ofertas": [],
   "historico": [
     {
@@ -101,12 +108,12 @@
   "livelo": [
     {
       "loja": "Magalu",
-      "nome": "Robô Aspirador Xiaomi H50 Lava E Aspira Base Automática 10000Pa, 110V",
-      "preco": null,
-      "link": "https://www.magazineluiza.com.br/robo-aspirador-xiaomi-h50-lava-e-aspira-base-automatica-10000pa/p/fj590e6ch0/ep/eprb/",
+      "nome": "Robô Aspirador Xiaomi H50 10000Pa Lançamento 2026 110V",
+      "preco": 3605.25,
+      "link": "https://www.buscape.com.br/lead?oid=1574256877",
       "vendedor": null,
-      "pontos": 1,
-      "obs": "2 pts/real se vendido e entregue pela Magalu; 1 pt/real no marketplace. Preço não reconfirmado hoje (03/12): Buscapé só mostra H50 220V (R$ 3.538,75); Magalu bloqueia a leitura."
+      "pontos": 2,
+      "obs": "Campanha 04 a 07/12: 3 pts/real se vendido e entregue pela Magalu; 2 pts/real no marketplace (vendedor não conferido: Magalu bloqueia a leitura, por isso contei 2). Preço visto no Buscapé em 04/12. Versão 110V."
     }
   ]
 }

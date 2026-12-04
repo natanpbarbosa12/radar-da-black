@@ -1,8 +1,8 @@
 {
-  "atualizado": "2026-12-03",
+  "atualizado": "2026-12-04",
   "menor": {
     "loja": "Amazon",
-    "nome": "Samsung SODIMM 16GB PC4 3200 DDR4 1Rx8 M471A2G43AB2-CWE Laptop Notebook Memória RAM - OEM",
+    "nome": "Samsung SODIMM 16GB PC4 3200 DDR4 1Rx8 M471A2G43AB2-CWE Laptop Notebook (OEM)",
     "preco": 755.25,
     "link": "https://www.amazon.com.br/dp/B0B86KG3JG?aod=1&psc=1",
     "vendedor": {
@@ -13,13 +13,13 @@
       "reputacao": null
     }
   },
-  "qtdOfertas": 1,
+  "qtdOfertas": 4,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
       "nome": "Memória RAM Para Notebook 16GB Samsung DDR4 3200Mhz 1Rx8 CL22 PC4 3200",
       "preco": 742.5,
-      "link": "https://www.buscape.com.br/search?q=memoria+notebook+16gb+ddr4+3200+samsung"
+      "link": "https://www.buscape.com.br/lead?oid=1563661101"
     },
     {
       "loja": "Magazine Luiza",
@@ -31,7 +31,7 @@
   "ofertas": [
     {
       "loja": "Amazon",
-      "nome": "Samsung SODIMM 16GB PC4 3200 DDR4 1Rx8 M471A2G43AB2-CWE Laptop Notebook Memória RAM - OEM",
+      "nome": "Samsung SODIMM 16GB PC4 3200 DDR4 1Rx8 M471A2G43AB2-CWE Laptop Notebook (OEM)",
       "preco": 755.25,
       "link": "https://www.amazon.com.br/dp/B0B86KG3JG?aod=1&psc=1",
       "vendedor": {
@@ -39,6 +39,45 @@
         "tipo": "parceiro",
         "nota": 4.5,
         "avaliacoes": 152,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "Memória Notebook Crucial Basics 16GB DDR4 3200MHz",
+      "preco": 759.99,
+      "link": "https://www.amazon.com.br/dp/B0CWLSMGCT?aod=1&psc=1",
+      "vendedor": {
+        "nome": "kingsPC",
+        "tipo": "parceiro",
+        "nota": 5,
+        "avaliacoes": 125,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "Kingston Memória Notebook 16GB DDR4 3200 Mhz",
+      "preco": 876.59,
+      "link": "https://www.amazon.com.br/dp/B08G499YKV?aod=1&psc=1",
+      "vendedor": {
+        "nome": "Amazon.com.br",
+        "tipo": "loja",
+        "nota": null,
+        "avaliacoes": null,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "Memória DDR4 3200 16GB P/ Notebook Kingston",
+      "preco": 895.07,
+      "link": "https://www.amazon.com.br/dp/B0FKVJ5SWB?aod=1&psc=1",
+      "vendedor": {
+        "nome": "Primetek Computadores",
+        "tipo": "parceiro",
+        "nota": 4.5,
+        "avaliacoes": 1376,
         "reputacao": null
       }
     }
@@ -51,7 +90,7 @@
       "link": "https://www.kabum.com.br/produto/1070325",
       "vendedor": "Kometa",
       "pontos": 0,
-      "obs": "Na KaBuM! só pontua o que ela mesma vende e entrega. Hoje (03/12) o anúncio da Kometa (parceiro, não pontua) está esgotado."
+      "obs": "Na KaBuM! só pontua o que ela mesma vende e entrega. Hoje (04/12) os anúncios de Kingston são de parceiros (Net Alfa, nota 3,2; Seventek, nota 3,8), que não pontuam e foram descartados."
     },
     {
       "loja": "Magalu",
@@ -59,8 +98,8 @@
       "preco": 793.25,
       "link": "https://www.buscape.com.br/lead?oid=1570567903",
       "vendedor": null,
-      "pontos": 1,
-      "obs": "2 pts/real se vendido e entregue pela Magalu; 1 pt/real no marketplace. Preço visto no Buscapé em 03/12; vendedor não conferido (Magalu bloqueia a leitura)."
+      "pontos": 2,
+      "obs": "Campanha 04 a 07/12: 3 pts/real se vendido e entregue pela Magalu; 2 pts/real no marketplace (vendedor não conferido: Magalu bloqueia a leitura, por isso contei 2). Preço visto no Buscapé em 04/12."
     }
   ],
   "historico": [
@@ -283,6 +322,13 @@
     },
     {
       "d": "2026-12-03",
+      "p": 755.25,
+      "l": "Amazon",
+      "lojas": 1,
+      "m": 755.25
+    },
+    {
+      "d": "2026-12-04",
       "p": 755.25,
       "l": "Amazon",
       "lojas": 1,

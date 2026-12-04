@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-03",
+  "atualizado": "2026-12-04",
   "lojas": [
     {
       "clube": 1,
@@ -14,9 +14,9 @@
       "clube": 2,
       "loja": "Magalu",
       "normal": 2,
-      "pontos": 2,
-      "promocao": false,
-      "regra": "2 pontos por real em produtos vendidos e entregues pela Magalu; 1 ponto por real no marketplace. Não pontuam: embalagem para presente, frete, valores pagos com cupom, gift card e vale-compra; pedido de pessoa jurídica. Campanha de 4 pontos em eletroportáteis (27 a 30/11) encerrada.",
+      "pontos": 3,
+      "promocao": true,
+      "regra": "Campanha de 04 a 07/12/2026: 3 pontos por real em produtos vendidos e entregues pela Magalu e 2 pontos por real no marketplace. Fora da campanha: 2 pts (Magalu) / 1 pt (marketplace). Não pontuam: embalagem para presente, frete, valores pagos com cupom, gift card e vale-compra; pedido de pessoa jurídica.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/magalu/MZL"
     },
     {
@@ -50,9 +50,9 @@
       "clube": 2,
       "loja": "Fast Shop",
       "normal": 2,
-      "pontos": 3,
-      "promocao": true,
-      "regra": "Campanha de 01 a 03/12/2026: 3 pontos por real em produtos selecionados; 2 pontos por real nos demais vendidos e entregues pela Fast Shop; 1 ponto por real no marketplace. Use o cupom LIVELO.",
+      "pontos": 2,
+      "promocao": false,
+      "regra": "2 pontos por real em produtos vendidos e entregues pela Fast Shop; 1 ponto por real no marketplace. Use o cupom LIVELO. Campanha de 01 a 03/12 (3 pontos) encerrada.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/fast-shop/FST"
     },
     {
@@ -75,11 +75,11 @@
     },
     {
       "loja": "Midea",
-      "pontos": 1,
+      "pontos": 5,
       "normal": 1,
       "clube": 1,
-      "promocao": false,
-      "regra": "1 ponto por real. Campanha de 27 a 29/11 (5 pontos, 6 no Clube Livelo) encerrada. Pontos em até 30 dias após o recebimento.",
+      "promocao": true,
+      "regra": "Campanha de 04 a 06/12/2026: até 5 pontos por real em cervejeira, micro-ondas, coifa, purificador e panelas; 1 ponto por real nos demais produtos. Pontos em até 30 dias após o recebimento.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/midea/MDI"
     },
     {
