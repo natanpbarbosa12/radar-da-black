@@ -13,7 +13,7 @@
       "reputacao": null
     }
   },
-  "qtdOfertas": 12,
+  "qtdOfertas": 9,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -51,7 +51,7 @@
         "nome": "magazine ttnt",
         "tipo": "parceiro",
         "nota": 4,
-        "avaliacoes": 213,
+        "avaliacoes": 214,
         "reputacao": null
       }
     },
@@ -64,7 +64,7 @@
         "nome": "GPrime Games",
         "tipo": "parceiro",
         "nota": 5,
-        "avaliacoes": 1082,
+        "avaliacoes": 1083,
         "reputacao": null
       }
     },

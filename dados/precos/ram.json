@@ -1,15 +1,15 @@
 {
   "atualizado": "2026-12-05",
   "menor": {
-    "loja": "Amazon",
-    "nome": "Memória Notebook Crucial Basics - 16GB, DDR4, 3200MHz",
-    "preco": 759.99,
-    "link": "https://www.amazon.com.br/dp/B0CWLSMGCT?aod=1&psc=1",
+    "loja": "KaBuM!",
+    "nome": "Memoria 16gb P/ Notebook Kingston Ddr4 3200 Kvr32s22s8/16",
+    "preco": 908.95,
+    "link": "https://www.kabum.com.br/produto/793539",
     "vendedor": {
-      "nome": "kingsPC",
+      "nome": "A.CIOLI",
       "tipo": "parceiro",
       "nota": 5,
-      "avaliacoes": 125,
+      "avaliacoes": 1000,
       "reputacao": null
     }
   },
@@ -29,19 +29,6 @@
     }
   ],
   "ofertas": [
-    {
-      "loja": "Amazon",
-      "nome": "Memória Notebook Crucial Basics - 16GB, DDR4, 3200MHz",
-      "preco": 759.99,
-      "link": "https://www.amazon.com.br/dp/B0CWLSMGCT?aod=1&psc=1",
-      "vendedor": {
-        "nome": "kingsPC",
-        "tipo": "parceiro",
-        "nota": 5,
-        "avaliacoes": 125,
-        "reputacao": null
-      }
-    },
     {
       "loja": "KaBuM!",
       "nome": "Memoria 16gb P/ Notebook Kingston Ddr4 3200 Kvr32s22s8/16",
@@ -65,6 +52,19 @@
         "tipo": "loja",
         "nota": null,
         "avaliacoes": null,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "KaBuM!",
+      "nome": "Memória Ram Para Notebook Kingston 16gb Ddr4, 3200mhz, PC4-25600, Sodimm - Kvr32s22s8/16",
+      "preco": 949.16,
+      "link": "https://www.kabum.com.br/produto/1070325",
+      "vendedor": {
+        "nome": "Kometa",
+        "tipo": "parceiro",
+        "nota": 5,
+        "avaliacoes": 1000,
         "reputacao": null
       }
     },
@@ -112,7 +112,7 @@
     {
       "loja": "Kabum",
       "nome": "Memória Ram Para Notebook Kingston 16gb Ddr4",
-      "preco": null,
+      "preco": 949.16,
       "link": "https://www.kabum.com.br/produto/1070325",
       "vendedor": "Kometa",
       "pontos": 0,
@@ -362,10 +362,10 @@
     },
     {
       "d": "2026-12-05",
-      "p": 759.99,
-      "l": "Amazon",
+      "p": 908.95,
+      "l": "KaBuM!",
       "lojas": 2,
-      "m": 834.47
+      "m": 918.58
     }
   ],
   "mesesFonte": "Amazon (gráfico do Keepa, lido ponto a ponto)",
