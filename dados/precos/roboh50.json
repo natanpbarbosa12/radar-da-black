@@ -1,16 +1,42 @@
 {
-  "atualizado": "2026-12-04",
-  "menor": null,
-  "qtdOfertas": 0,
+  "atualizado": "2026-12-05",
+  "menor": {
+    "loja": "Amazon",
+    "nome": "Xiaomi Robot Vacuum H50 US (110V)",
+    "preco": 2782.55,
+    "link": "https://www.amazon.com.br/dp/B0H12R1NB6?aod=1&psc=1",
+    "vendedor": {
+      "nome": "Storefacil",
+      "tipo": "parceiro",
+      "nota": 4.5,
+      "avaliacoes": 104,
+      "reputacao": null
+    }
+  },
+  "qtdOfertas": 1,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
-      "nome": "Robô Aspirador Xiaomi H50 10000Pa Lançamento 2026 110V",
+      "nome": "Robô Aspirador Xiaomi H50 10000pa Lançamento 2026 110v, 110V",
       "preco": 3605.25,
       "link": "https://www.buscape.com.br/lead?oid=1574256877"
     }
   ],
-  "ofertas": [],
+  "ofertas": [
+    {
+      "loja": "Amazon",
+      "nome": "Xiaomi Robot Vacuum H50 US (110V)",
+      "preco": 2782.55,
+      "link": "https://www.amazon.com.br/dp/B0H12R1NB6?aod=1&psc=1",
+      "vendedor": {
+        "nome": "Storefacil",
+        "tipo": "parceiro",
+        "nota": 4.5,
+        "avaliacoes": 104,
+        "reputacao": null
+      }
+    }
+  ],
   "historico": [
     {
       "d": "2026-10-24",
@@ -102,6 +128,13 @@
       "l": "Amazon",
       "lojas": 1,
       "m": 2653.05
+    },
+    {
+      "d": "2026-12-05",
+      "p": 2782.55,
+      "l": "Amazon",
+      "lojas": 1,
+      "m": 2782.55
     }
   ],
   "meses": [],
@@ -113,7 +146,7 @@
       "link": "https://www.buscape.com.br/lead?oid=1574256877",
       "vendedor": null,
       "pontos": 2,
-      "obs": "Campanha 04 a 07/12: 3 pts/real se vendido e entregue pela Magalu; 2 pts/real no marketplace (vendedor não conferido: Magalu bloqueia a leitura, por isso contei 2). Preço visto no Buscapé em 04/12. Versão 110V."
+      "obs": "Campanha 04 a 07/12: 4 pts/real se vendido e entregue pela Magalu; 2 pts/real no marketplace (vendedor não conferido: Magalu bloqueia a leitura, por isso contei 2). Preço visto no Buscapé em 05/12. Versão 110V."
     }
   ]
 }

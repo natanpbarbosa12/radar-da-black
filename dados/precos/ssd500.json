@@ -1,19 +1,19 @@
 {
-  "atualizado": "2026-12-04",
+  "atualizado": "2026-12-05",
   "menor": {
-    "loja": "Amazon",
-    "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
-    "preco": 664.05,
-    "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
+    "loja": "KaBuM!",
+    "nome": "SSD Kingston Nv3 500 Gb Nvme M.2 2280 - Snv3s/500g",
+    "preco": 663.99,
+    "link": "https://www.kabum.com.br/produto/632571",
     "vendedor": {
-      "nome": "magazine ttnt",
+      "nome": "TERABYTE",
       "tipo": "parceiro",
-      "nota": 4,
-      "avaliacoes": 215,
+      "nota": 5,
+      "avaliacoes": 1000,
       "reputacao": null
     }
   },
-  "qtdOfertas": 9,
+  "qtdOfertas": 12,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -30,6 +30,19 @@
   ],
   "ofertas": [
     {
+      "loja": "KaBuM!",
+      "nome": "SSD Kingston Nv3 500 Gb Nvme M.2 2280 - Snv3s/500g",
+      "preco": 663.99,
+      "link": "https://www.kabum.com.br/produto/632571",
+      "vendedor": {
+        "nome": "TERABYTE",
+        "tipo": "parceiro",
+        "nota": 5,
+        "avaliacoes": 1000,
+        "reputacao": null
+      }
+    },
+    {
       "loja": "Amazon",
       "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
       "preco": 664.05,
@@ -38,7 +51,7 @@
         "nome": "magazine ttnt",
         "tipo": "parceiro",
         "nota": 4,
-        "avaliacoes": 215,
+        "avaliacoes": 213,
         "reputacao": null
       }
     },
@@ -78,19 +91,6 @@
         "tipo": "parceiro",
         "nota": 4,
         "avaliacoes": 126,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "Amazon",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
-      "preco": 759.05,
-      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
-      "vendedor": {
-        "nome": "TI COMPUTADORES",
-        "tipo": "parceiro",
-        "nota": 4.5,
-        "avaliacoes": 506,
         "reputacao": null
       }
     },
@@ -358,6 +358,13 @@
       "l": "Amazon",
       "lojas": 2,
       "m": 720.02
+    },
+    {
+      "d": "2026-12-05",
+      "p": 663.99,
+      "l": "KaBuM!",
+      "lojas": 2,
+      "m": 664.02
     }
   ],
   "mesesFonte": "Amazon (gráfico do Keepa, lido ponto a ponto)",
