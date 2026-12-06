@@ -8,8 +8,8 @@
     "vendedor": {
       "nome": "TP-Link Loja oficial",
       "tipo": "parceiro",
-      "nota": 4.5,
-      "avaliacoes": 1136,
+      "nota": 4.7,
+      "avaliacoes": 529,
       "reputacao": null
     }
   },
@@ -31,8 +31,8 @@
       "vendedor": {
         "nome": "TP-Link Loja oficial",
         "tipo": "parceiro",
-        "nota": 4.5,
-        "avaliacoes": 1136,
+        "nota": 4.7,
+        "avaliacoes": 529,
         "reputacao": null
       }
     },
@@ -365,7 +365,7 @@
       "p": 635.55,
       "l": "Amazon",
       "lojas": 2,
-      "m": 802.24
+      "m": 802.23
     }
   ],
   "mesesFonte": "Buscapé/Zoom (Deco X50, 1 unidade x2)",
