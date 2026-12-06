@@ -1,0 +1,24 @@
+Coleta 2026-12-06 (manhã) — completa, do zero
+
+PRODUTOS (menor preço hoje; diferença para 05/12)
+- Memória 16 GB DDR4: R$ 895,07 na Amazon (vendedor Primetek Computadores, 4,5★, 1376 aval.). Ontem R$ 908,95 (KaBuM!/A.CIOLI): -R$ 13,88. 8 ofertas válidas.
+- SSD Kingston NV3 500 GB: R$ 663,99 na KaBuM! (TERABYTE, 5,0, +1000 vendas). Ontem R$ 663,99: sem mudança. 12 ofertas válidas (Amazon logo atrás: R$ 664,05).
+- TP-Link Deco X50 (2 un.): R$ 635,55 na Amazon (TP-Link Loja oficial, 4,5★, 1136 aval.). Ontem R$ 635,55: sem mudança. 7 ofertas válidas.
+- Xiaomi Robot Vacuum H50: SEM oferta válida hoje (ontem R$ 2.782,55). A única da Amazon (Storefacil, R$ 2.782,55) caiu para 97 avaliações (mínimo 100). Sem registro novo no histórico. Magalu R$ 3.605,25 (110V) segue em "não conferidas".
+
+LIVELO
+- Em promoção hoje: Magalu (4 pts/real vendido e entregue pela Magalu, 5 para Clube; campanha 04 a 07/12) e Midea (até 5 pts/real em categorias selecionadas; campanha 04 a 06/12, último dia). As demais lojas sem mudança (Kabum 1, Casas Bahia 1, Ponto 1, Extra 1, Fast Shop até 2, Mercado Livre 0,5, Electrolux 1, Gazin 2, Camicado 2, Carrefour 1).
+- Bônus de transferência: nenhum ativo hoje. Smiles: nenhuma campanha vista no site (última foi 80% para bancos, há ~16 dias). Azul: campanha da Livelo (até 70% + Clube) acabou em 04/12. LATAM: campanha de 27% da Livelo acabou em 24/11. Os três ficam com ativa:false.
+
+VENDEDORES DESCARTADOS (ofertas mais baratas que ficaram de fora)
+- Memória: GALUDO STORE R$ 911,05 (só 7 avaliações); UP LINK DISTRIBUIDORA R$ 911,05 (79 aval.); Crucial 16 GB na Amazon (R$ 835,05 Comercial Hemisferio, 13 aval.; R$ 897,84 HIGHLOAD, 16 aval.; R$ 1.487,47 Garden-State, 7 aval.).
+- SSD: CK INFO R$ 741,00 (24 aval.); Bhc Informatica R$ 702,05 (49 aval.).
+- Mesh: Magalu. (vendedor na Amazon) R$ 721,10 (nota 3,5); Trend MegaStore R$ 854,90 (27 aval.); TG MegaStore R$ 1.044,90 (nota 4, 31 aval.); Doctor Byte R$ 1.073,40 (50 aval.); Gnt MegaStore (1 aval.).
+- Robô H50: Storefacil R$ 2.782,55 (97 aval.); PACMAGAZZINE R$ 2.850,00 (nota 4, 40 aval., 67% positivas).
+- Observação: CENTERSHOPSBC (SSD, R$ 693,40) entrou por cumprir os mínimos (4★, 108 aval.), mas tem só 69% de avaliações positivas; magazine ttnt (R$ 664,05) tem 74%.
+
+FALHAS
+- Magalu e Mercado Livre bloqueiam a leitura: ofertas do Magalu ficaram em "não conferidas"/Livelo sem vendedor; Mercado Livre não foi coletado.
+- Fast Shop (erro 503/404) e Webcontinental (busca 404) não abriram; loja oficial TP-Link (404) e lojas oficiais da Xiaomi não localizadas.
+- Sites oficiais da Azul e da LATAM deram "Access Denied", e a página de transferência da Livelo deu 404: os bônus foram conferidos pelo site da Smiles e pelo Passageiro de Primeira (matérias de 04/12 e 24/11).
+- Chromium instalado normalmente; gerar.mjs terminou com "Página atualizada".

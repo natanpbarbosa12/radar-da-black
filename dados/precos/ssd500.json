@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-05",
+  "atualizado": "2026-12-06",
   "menor": {
     "loja": "KaBuM!",
     "nome": "SSD Kingston Nv3 500 Gb Nvme M.2 2280 - Snv3s/500g",
@@ -13,7 +13,7 @@
       "reputacao": null
     }
   },
-  "qtdOfertas": 9,
+  "qtdOfertas": 12,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -51,7 +51,7 @@
         "nome": "magazine ttnt",
         "tipo": "parceiro",
         "nota": 4,
-        "avaliacoes": 214,
+        "avaliacoes": 215,
         "reputacao": null
       }
     },
@@ -65,6 +65,19 @@
         "tipo": "parceiro",
         "nota": 5,
         "avaliacoes": 1083,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
+      "preco": 693.4,
+      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
+      "vendedor": {
+        "nome": "CENTERSHOPSBC",
+        "tipo": "parceiro",
+        "nota": 4,
+        "avaliacoes": 108,
         "reputacao": null
       }
     },
@@ -93,19 +106,6 @@
         "avaliacoes": 126,
         "reputacao": null
       }
-    },
-    {
-      "loja": "Amazon",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
-      "preco": 759.05,
-      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
-      "vendedor": {
-        "nome": "TI INFORMATICA",
-        "tipo": "parceiro",
-        "nota": 4.5,
-        "avaliacoes": 573,
-        "reputacao": null
-      }
     }
   ],
   "livelo": [
@@ -124,7 +124,7 @@
       "link": "https://www.buscape.com.br/lead?oid=1524429672",
       "vendedor": null,
       "pontos": 2,
-      "obs": "Vendedor não conferido (Magalu bloqueia a leitura). Vendedor parceiro dá 2 pontos por real; vendido e entregue pela Magalu dá 4."
+      "obs": "Vendedor não conferido (Magalu bloqueia a leitura). Vendedor parceiro dá 2 pontos por real; vendido e entregue pela Magalu dá 4 (campanha até 07/12)."
     }
   ],
   "historico": [
@@ -361,6 +361,13 @@
     },
     {
       "d": "2026-12-05",
+      "p": 663.99,
+      "l": "KaBuM!",
+      "lojas": 2,
+      "m": 664.02
+    },
+    {
+      "d": "2026-12-06",
       "p": 663.99,
       "l": "KaBuM!",
       "lojas": 2,
