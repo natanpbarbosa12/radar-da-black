@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-06",
+  "atualizado": "2026-12-07",
   "lojas": [
     {
       "clube": 1,
@@ -16,7 +16,7 @@
       "normal": 2,
       "pontos": 4,
       "promocao": true,
-      "regra": "Campanha válida de 04 a 07/12/2026: 5 pontos por real para assinantes do Clube Livelo; 4 pontos por real para os demais em produtos vendidos e entregues por Magalu e 2 pontos por real para marketplace. Fora da campanha: 2 pontos por real. Consulte o regulamento.",
+      "regra": "Campanha válida de 04 a 07/12/2026 (hoje é o último dia): 5 pontos por real para assinantes do Clube Livelo; 4 pontos por real para os demais clientes em produtos vendidos e entregues pela Magalu; 2 pontos por real no marketplace. Consulte o regulamento.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/magalu/MZL"
     },
     {
@@ -50,9 +50,9 @@
       "clube": 2,
       "loja": "Fast Shop",
       "normal": 2,
-      "pontos": 2,
-      "promocao": false,
-      "regra": "2 pontos por real em produtos vendidos e entregues pela Fast Shop; 1 ponto por real no marketplace. Use o cupom LIVELO. Campanha de 01 a 03/12 (3 pontos) encerrada.",
+      "pontos": 3,
+      "promocao": true,
+      "regra": "Campanha válida de 07 a 10/12/2026 (cupom LIVELO): até 3 pontos por real em produtos selecionados; 2 pontos por real nos demais produtos vendidos e entregues pela Fast Shop; 1 ponto por real no marketplace.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/fast-shop/FST"
     },
     {
@@ -75,11 +75,11 @@
     },
     {
       "loja": "Midea",
-      "pontos": 5,
+      "pontos": 1,
       "normal": 1,
       "clube": 1,
-      "promocao": true,
-      "regra": "Campanha válida de 04 a 06/12/2026 (hoje é o último dia): 5 pontos por real nas categorias cervejeira, microondas, coifa, purificador e panelas; 1 ponto por real nos demais produtos. Consulte o regulamento.",
+      "promocao": false,
+      "regra": "1 ponto por real. A campanha de até 5 pontos (04 a 06/12/2026) terminou. Consulte o regulamento.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/midea/MDI"
     },
     {
