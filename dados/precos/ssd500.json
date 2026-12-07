@@ -1,15 +1,15 @@
 {
   "atualizado": "2026-12-07",
   "menor": {
-    "loja": "KaBuM!",
-    "nome": "SSD Kingston Nv3 500 Gb Nvme M.2 2280 Leitura 5000mb/s Gravação 6000mb/s- Snv3s/500g",
-    "preco": 663.99,
-    "link": "https://www.kabum.com.br/produto/632571",
+    "loja": "Amazon",
+    "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
+    "preco": 692.55,
+    "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
     "vendedor": {
-      "nome": "TERABYTE",
+      "nome": "GPrime Games",
       "tipo": "parceiro",
       "nota": 5,
-      "avaliacoes": 1000,
+      "avaliacoes": 1083,
       "reputacao": null
     }
   },
@@ -30,19 +30,6 @@
   ],
   "ofertas": [
     {
-      "loja": "KaBuM!",
-      "nome": "SSD Kingston Nv3 500 Gb Nvme M.2 2280 Leitura 5000mb/s Gravação 6000mb/s- Snv3s/500g",
-      "preco": 663.99,
-      "link": "https://www.kabum.com.br/produto/632571",
-      "vendedor": {
-        "nome": "TERABYTE",
-        "tipo": "parceiro",
-        "nota": 5,
-        "avaliacoes": 1000,
-        "reputacao": null
-      }
-    },
-    {
       "loja": "Amazon",
       "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
       "preco": 692.55,
@@ -51,7 +38,7 @@
         "nome": "GPrime Games",
         "tipo": "parceiro",
         "nota": 5,
-        "avaliacoes": 437,
+        "avaliacoes": 1083,
         "reputacao": null
       }
     },
@@ -71,26 +58,39 @@
     {
       "loja": "Amazon",
       "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
-      "preco": 759.9,
-      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
-      "vendedor": {
-        "nome": "Speed Comércio",
-        "tipo": "parceiro",
-        "nota": 4,
-        "avaliacoes": 219,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "Amazon",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
-      "preco": 775.99,
+      "preco": 751.99,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
         "nome": "KaBuM!",
         "tipo": "loja",
         "nota": null,
         "avaliacoes": null,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
+      "preco": 759.9,
+      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
+      "vendedor": {
+        "nome": "Speed Comércio",
+        "tipo": "parceiro",
+        "nota": 4,
+        "avaliacoes": 613,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "KaBuM!",
+      "nome": "SSD Kingston Nv3 500 Gb Nvme M.2 2280 Leitura 5000mb/s Gravação 6000mb/s- Snv3s/500g",
+      "preco": 807.41,
+      "link": "https://www.kabum.com.br/produto/632571",
+      "vendedor": {
+        "nome": "EQUIPECLUB",
+        "tipo": "parceiro",
+        "nota": 5,
+        "avaliacoes": 1000,
         "reputacao": null
       }
     }
@@ -362,10 +362,10 @@
     },
     {
       "d": "2026-12-07",
-      "p": 663.99,
-      "l": "KaBuM!",
+      "p": 692.55,
+      "l": "Amazon",
       "lojas": 2,
-      "m": 678.27
+      "m": 749.98
     }
   ],
   "mesesFonte": "Amazon (gráfico do Keepa, lido ponto a ponto)",
