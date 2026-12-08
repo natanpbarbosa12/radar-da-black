@@ -13,7 +13,7 @@
       "reputacao": null
     }
   },
-  "qtdOfertas": 8,
+  "qtdOfertas": 5,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -59,19 +59,6 @@
         "tipo": "parceiro",
         "nota": 4.5,
         "avaliacoes": 1138,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "Amazon",
-      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000 Dual Band",
-      "preco": 911.05,
-      "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
-      "vendedor": {
-        "nome": "Angel Eletronicos",
-        "tipo": "parceiro",
-        "nota": 4.5,
-        "avaliacoes": 395,
         "reputacao": null
       }
     },

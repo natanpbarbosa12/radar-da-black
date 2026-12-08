@@ -13,19 +13,13 @@
       "reputacao": null
     }
   },
-  "qtdOfertas": 3,
+  "qtdOfertas": 4,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
       "nome": "Memória RAM Para Notebook 16GB Samsung DDR4 3200Mhz 1Rx8 CL22 PC4 3200",
       "preco": 742.5,
       "link": "https://www.buscape.com.br/lead?oid=1563661101"
-    },
-    {
-      "loja": "Magazine Luiza",
-      "nome": "Memória Ram Para Notebook 16GB Crucial DDR4 3200 Mhz 1Rx8 CL22 PC42560",
-      "preco": 751.5,
-      "link": "https://www.buscape.com.br/lead?oid=1570567903"
     }
   ],
   "ofertas": [
@@ -65,6 +59,19 @@
         "tipo": "loja",
         "nota": null,
         "avaliacoes": null,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "KaBuM!",
+      "nome": "Memória Notebook Kingston 16GB DDR4 3200 Mhz 1,2v Sodimm - Kvr32s22s8/16",
+      "preco": 1061.44,
+      "link": "https://www.kabum.com.br/produto/403550",
+      "vendedor": {
+        "nome": "Net Alfa Computadores",
+        "tipo": "parceiro",
+        "nota": 5,
+        "avaliacoes": 1000,
         "reputacao": null
       }
     }
