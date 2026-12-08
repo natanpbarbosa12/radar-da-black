@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-07",
+  "atualizado": "2026-12-08",
   "menor": {
     "loja": "KaBuM!",
     "nome": "Memoria 16gb P/ Notebook Kingston Ddr4 3200 Kvr32s22s8/16",
@@ -13,7 +13,7 @@
       "reputacao": null
     }
   },
-  "qtdOfertas": 4,
+  "qtdOfertas": 3,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -24,7 +24,7 @@
     {
       "loja": "Magazine Luiza",
       "nome": "Memória Ram Para Notebook 16GB Crucial DDR4 3200 Mhz 1Rx8 CL22 PC42560",
-      "preco": 793.25,
+      "preco": 751.5,
       "link": "https://www.buscape.com.br/lead?oid=1570567903"
     }
   ],
@@ -58,26 +58,13 @@
     {
       "loja": "Amazon",
       "nome": "Kingston, Memória Notebook 16GB DDR4 3200 Mhz",
-      "preco": 928.19,
+      "preco": 928.2,
       "link": "https://www.amazon.com.br/dp/B08G499YKV?aod=1&psc=1",
       "vendedor": {
         "nome": "Amazon.com.br",
         "tipo": "loja",
         "nota": null,
         "avaliacoes": null,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "Amazon",
-      "nome": "Memoria Ddr4 3200 16gb P/notebook Kingston",
-      "preco": 1340.73,
-      "link": "https://www.amazon.com.br/dp/B0FKVJ5SWB?aod=1&psc=1",
-      "vendedor": {
-        "nome": "Offcomp Informática",
-        "tipo": "parceiro",
-        "nota": 4.5,
-        "avaliacoes": 134,
         "reputacao": null
       }
     }
@@ -98,8 +85,8 @@
       "preco": 742.5,
       "link": "https://www.buscape.com.br/lead?oid=1563661101",
       "vendedor": null,
-      "pontos": 2,
-      "obs": "Vendedor não conferido (Magalu bloqueia a leitura). Parceiro dá 2 pontos por real."
+      "pontos": 1,
+      "obs": "Vendedor não conferido (Magalu bloqueia a leitura, erro 403). Vendido e entregue pela Magalu dá 2 pontos por real; marketplace dá 1 (campanha de 4 pts acabou em 07/12). Contei 1."
     }
   ],
   "historico": [
@@ -354,6 +341,13 @@
       "l": "KaBuM!",
       "lojas": 2,
       "m": 918.57
+    },
+    {
+      "d": "2026-12-08",
+      "p": 908.95,
+      "l": "KaBuM!",
+      "lojas": 2,
+      "m": 918.58
     }
   ],
   "mesesFonte": "Amazon (gráfico do Keepa, lido ponto a ponto)",

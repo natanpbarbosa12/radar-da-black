@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-07",
+  "atualizado": "2026-12-08",
   "menor": null,
   "qtdOfertas": 0,
   "naoConferidas": [
@@ -119,8 +119,8 @@
       "preco": 3605.25,
       "link": "https://www.buscape.com.br/lead?oid=1574256877",
       "vendedor": null,
-      "pontos": 2,
-      "obs": "Campanha 04 a 07/12: 4 pts/real se vendido e entregue pela Magalu; 2 pts/real no marketplace (vendedor não conferido: Magalu bloqueia a leitura, por isso contei 2). Versão 110V."
+      "pontos": 1,
+      "obs": "Preço de ontem, não reconferido (Magalu bloqueia a leitura, erro 403). Vendido e entregue pela Magalu dá 2 pontos por real; marketplace dá 1 (campanha de 4 pts acabou em 07/12). Versão 110V."
     }
   ]
 }

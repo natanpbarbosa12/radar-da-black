@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-07",
+  "atualizado": "2026-12-08",
   "lojas": [
     {
       "clube": 1,
@@ -11,12 +11,12 @@
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/kabum/KBM"
     },
     {
-      "clube": 5,
+      "clube": 2,
       "loja": "Magalu",
       "normal": 2,
-      "pontos": 4,
-      "promocao": true,
-      "regra": "Campanha válida de 04 a 07/12/2026 (hoje é o último dia): 5 pontos por real para assinantes do Clube Livelo; 4 pontos por real para os demais clientes em produtos vendidos e entregues pela Magalu; 2 pontos por real no marketplace. Consulte o regulamento.",
+      "pontos": 2,
+      "promocao": false,
+      "regra": "2 pontos por real em produtos vendidos e entregues pela Magalu e 1 ponto por real via marketplace. Não pontuam: embalagem para presente, frete, valor pago com cupom, gift card, vale-compra, compras de pessoa jurídica e fora do hotsite. Pontos em até 30 dias da entrega.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/magalu/MZL"
     },
     {
@@ -52,7 +52,7 @@
       "normal": 2,
       "pontos": 3,
       "promocao": true,
-      "regra": "Campanha válida de 07 a 10/12/2026 (cupom LIVELO): até 3 pontos por real em produtos selecionados; 2 pontos por real nos demais produtos vendidos e entregues pela Fast Shop; 1 ponto por real no marketplace.",
+      "regra": "Campanha de 07 a 10/12/2026: 3 pontos por real em produtos selecionados; 2 pontos nos demais vendidos e entregues pela Fast Shop; 1 ponto no marketplace. Usar o cupom LIVELO. Pontos em até 30 dias do recebimento.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/fast-shop/FST"
     },
     {
