@@ -2,7 +2,7 @@
   "atualizado": "2026-12-10",
   "menor": {
     "loja": "Amazon",
-    "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000",
+    "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000 Dual Band",
     "preco": 640.05,
     "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
     "vendedor": {
@@ -13,8 +13,20 @@
       "reputacao": null
     }
   },
-  "qtdOfertas": 5,
+  "qtdOfertas": 7,
   "naoConferidas": [
+    {
+      "loja": "Magazine Luiza",
+      "nome": "Roteador Deco X50 Wifi 6 Tecnologia Mesh com 2 Pack AX3000 - TP-LINK",
+      "preco": 1149.9,
+      "link": "https://www.buscape.com.br/lead?oid=1579154295"
+    },
+    {
+      "loja": "Magazine Luiza",
+      "nome": "Roteador Deco X50 Wifi 6 Tecnologia Mesh com 2 Pack AX3000 - TP-LINK",
+      "preco": 1199.99,
+      "link": "https://www.buscape.com.br/lead?oid=1584101721"
+    },
     {
       "loja": "Magazine Luiza",
       "nome": "Roteador TP-LINK Deco X50 (2-PACK) Wireless Dual BAND Gigabit AX3000 M",
@@ -25,7 +37,7 @@
   "ofertas": [
     {
       "loja": "Amazon",
-      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000",
+      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000 Dual Band",
       "preco": 640.05,
       "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
       "vendedor": {
@@ -38,48 +50,61 @@
     },
     {
       "loja": "Amazon",
-      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000",
+      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000 Dual Band",
       "preco": 702.05,
       "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
       "vendedor": {
         "nome": "zShops",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 545,
+        "avaliacoes": 2080,
         "reputacao": null
       }
     },
     {
       "loja": "Amazon",
-      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000",
+      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000 Dual Band",
       "preco": 730.55,
       "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
       "vendedor": {
         "nome": "TP-Link Loja oficial",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 530,
+        "avaliacoes": 1141,
         "reputacao": null
       }
     },
     {
       "loja": "Amazon",
-      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000",
-      "preco": 938.95,
+      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000 Dual Band",
+      "preco": 816.05,
       "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
       "vendedor": {
-        "nome": "KaBuM!",
-        "tipo": "loja",
-        "nota": null,
-        "avaliacoes": null,
+        "nome": "TNTinfoLoja",
+        "tipo": "parceiro",
+        "nota": 4.5,
+        "avaliacoes": 9071,
         "reputacao": null
       }
     },
     {
-      "loja": "KaBuM!",
-      "nome": "Roteador TP-Link Deco X50, AX3000, WiFi 6 - Deco X50(2-pack)",
-      "preco": 1388.78,
-      "link": "https://www.kabum.com.br/produto/377589",
+      "loja": "Amazon",
+      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000 Dual Band",
+      "preco": 911.05,
+      "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
+      "vendedor": {
+        "nome": "Angel Eletronicos",
+        "tipo": "parceiro",
+        "nota": 4.5,
+        "avaliacoes": 395,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000 Dual Band",
+      "preco": 1099.89,
+      "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
       "vendedor": {
         "nome": "KaBuM!",
         "tipo": "loja",
@@ -105,7 +130,7 @@
       "link": "https://www.buscape.com.br/lead?oid=1562855122",
       "vendedor": null,
       "pontos": 2,
-      "obs": "Vendedor não conferido (Magalu bloqueia a leitura, erro 403). Campanha Livelo 10 a 13/12: 4 pts por real se vendido e entregue pela Magalu, 2 pts no marketplace. Contei 2."
+      "obs": "Vendedor não conferido (Magalu bloqueia a leitura). Campanha Livelo 10 a 13/12: 4 pts por real se vendido e entregue pela Magalu, 2 pts no marketplace. Contei 2."
     }
   ],
   "historico": [

@@ -2,13 +2,13 @@
   "atualizado": "2026-12-10",
   "menor": {
     "loja": "KaBuM!",
-    "nome": "Memória Notebook Kingston 16GB Ddr4 3200 Mhz 1,2v Sodimm - Kvr32s22s8/16",
-    "preco": 902.06,
-    "link": "https://www.kabum.com.br/produto/403550",
+    "nome": "Memoria 16gb P/ Notebook Kingston Ddr4 3200 Kvr32s22s8/16",
+    "preco": 783.27,
+    "link": "https://www.kabum.com.br/produto/793539",
     "vendedor": {
-      "nome": "Net Alfa Computadores",
+      "nome": "A.CIOLI",
       "tipo": "parceiro",
-      "nota": 4.1,
+      "nota": 5,
       "avaliacoes": 1000,
       "reputacao": null
     }
@@ -25,6 +25,19 @@
   "ofertas": [
     {
       "loja": "KaBuM!",
+      "nome": "Memoria 16gb P/ Notebook Kingston Ddr4 3200 Kvr32s22s8/16",
+      "preco": 783.27,
+      "link": "https://www.kabum.com.br/produto/793539",
+      "vendedor": {
+        "nome": "A.CIOLI",
+        "tipo": "parceiro",
+        "nota": 5,
+        "avaliacoes": 1000,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "KaBuM!",
       "nome": "Memória Notebook Kingston 16GB Ddr4 3200 Mhz 1,2v Sodimm - Kvr32s22s8/16",
       "preco": 902.06,
       "link": "https://www.kabum.com.br/produto/403550",
@@ -32,19 +45,6 @@
         "nome": "Net Alfa Computadores",
         "tipo": "parceiro",
         "nota": 4.1,
-        "avaliacoes": 1000,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "KaBuM!",
-      "nome": "Memoria 16gb P/ Notebook Kingston Ddr4 3200 Kvr32s22s8/16",
-      "preco": 908.95,
-      "link": "https://www.kabum.com.br/produto/793539",
-      "vendedor": {
-        "nome": "A.CIOLI",
-        "tipo": "parceiro",
-        "nota": 5,
         "avaliacoes": 1000,
         "reputacao": null
       }
@@ -79,21 +79,21 @@
   "livelo": [
     {
       "loja": "Kabum",
-      "nome": "Memória Notebook Kingston 16GB Ddr4 3200 Mhz Sodimm - Kvr32s22s8/16",
-      "preco": 902.06,
-      "link": "https://www.kabum.com.br/produto/403550",
-      "vendedor": "Net Alfa Computadores",
+      "nome": "Memoria 16gb P/ Notebook Kingston Ddr4 3200 Kvr32s22s8/16",
+      "preco": 783.27,
+      "link": "https://www.kabum.com.br/produto/793539",
+      "vendedor": "A.CIOLI",
       "pontos": 0,
-      "obs": "Vendido por Net Alfa Computadores (parceiro, nota 4,1/5, +1000 vendas). Na KaBuM só pontua o que ela mesma vende."
+      "obs": "Vendido por A.CIOLI (parceiro, nota 5/5, +1000 vendas). Na KaBuM só pontua o que ela mesma vende."
     },
     {
       "loja": "Magalu",
-      "nome": "Memória RAM Para Notebook 16GB Samsung DDR4 3200Mhz 1Rx8",
+      "nome": "Memória RAM Para Notebook 16GB Samsung DDR4 3200Mhz 1Rx8 CL22 PC4 3200",
       "preco": 742.5,
       "link": "https://www.buscape.com.br/lead?oid=1563661101",
       "vendedor": null,
       "pontos": 2,
-      "obs": "Vendedor não conferido (Magalu bloqueia a leitura, erro 403). Campanha Livelo 10 a 13/12: 4 pts por real se vendido e entregue pela Magalu, 2 pts no marketplace. Contei 2."
+      "obs": "Vendedor não conferido (Magalu bloqueia a leitura). Campanha Livelo 10 a 13/12: 4 pts por real se vendido e entregue pela Magalu, 2 pts no marketplace. Contei 2."
     }
   ],
   "historico": [
@@ -365,10 +365,10 @@
     },
     {
       "d": "2026-12-10",
-      "p": 902.06,
+      "p": 783.27,
       "l": "KaBuM!",
       "lojas": 2,
-      "m": 915.13
+      "m": 855.73
     }
   ],
   "mesesFonte": "Amazon (gráfico do Keepa, lido ponto a ponto)",
