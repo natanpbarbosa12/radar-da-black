@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-09",
+  "atualizado": "2026-12-10",
   "menor": {
     "loja": "KaBuM!",
     "nome": "Memória Notebook Kingston 16GB Ddr4 3200 Mhz 1,2v Sodimm - Kvr32s22s8/16",
@@ -65,7 +65,7 @@
     {
       "loja": "Amazon",
       "nome": "Kingston, Memória Notebook 16GB DDR4 3200 Mhz",
-      "preco": 928.2,
+      "preco": 928.19,
       "link": "https://www.amazon.com.br/dp/B08G499YKV?aod=1&psc=1",
       "vendedor": {
         "nome": "Amazon.com.br",
@@ -92,8 +92,8 @@
       "preco": 742.5,
       "link": "https://www.buscape.com.br/lead?oid=1563661101",
       "vendedor": null,
-      "pontos": 1,
-      "obs": "Vendedor não conferido (Magalu bloqueia a leitura, erro 403). Vendido e entregue pela Magalu dá 2 pontos por real; marketplace dá 1 (campanha de 4 pts acabou em 07/12). Contei 1."
+      "pontos": 2,
+      "obs": "Vendedor não conferido (Magalu bloqueia a leitura, erro 403). Campanha Livelo 10 a 13/12: 4 pts por real se vendido e entregue pela Magalu, 2 pts no marketplace. Contei 2."
     }
   ],
   "historico": [
@@ -358,6 +358,13 @@
     },
     {
       "d": "2026-12-09",
+      "p": 902.06,
+      "l": "KaBuM!",
+      "lojas": 2,
+      "m": 915.13
+    },
+    {
+      "d": "2026-12-10",
       "p": 902.06,
       "l": "KaBuM!",
       "lojas": 2,
