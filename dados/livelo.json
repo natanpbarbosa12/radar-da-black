@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-10",
+  "atualizado": "2026-12-11",
   "lojas": [
     {
       "clube": 1,
@@ -50,9 +50,9 @@
       "clube": 2,
       "loja": "Fast Shop",
       "normal": 2,
-      "pontos": 3,
+      "pontos": 4,
       "promocao": true,
-      "regra": "Campanha válida de 07 a 10/12/2026 (último dia hoje): 3 pontos por real em produtos selecionados, 2 nos demais vendidos e entregues pela Fast Shop e 1 no marketplace. Utilize o cupom LIVELO.",
+      "regra": "Campanha válida de 11 a 13/12/2026: até 4 pontos por real em produtos selecionados; 2 pontos por real nos demais produtos vendidos e entregues pela Fast Shop e 1 ponto por real para marketplace. Utilize o cupom LIVELO. Pontos em até 30 dias após o recebimento.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/fast-shop/FST"
     },
     {
@@ -93,11 +93,11 @@
     },
     {
       "loja": "Camicado",
-      "pontos": 2,
+      "pontos": 8,
       "normal": 2,
-      "clube": 2,
-      "promocao": false,
-      "regra": "2 pontos por real em produtos vendidos e entregues pela Camicado (o que não é vendido e entregue por ela não pontua). Campanha de 27 a 29/11 (8 pontos, 10 no Clube) encerrada. Pontos em até 45 dias.",
+      "clube": 10,
+      "promocao": true,
+      "regra": "Campanha válida de 11 a 13/12/2026: 10 pontos por real para assinantes do Clube Livelo e 8 pontos por real para os demais, em produtos vendidos e entregues pela Camicado (o que não é vendido e entregue por ela não pontua). Fora da campanha: 2. Pontos em até 45 dias.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/camicado/CMC"
     },
     {

@@ -1,19 +1,19 @@
 {
-  "atualizado": "2026-12-10",
+  "atualizado": "2026-12-11",
   "menor": {
-    "loja": "KaBuM!",
-    "nome": "Memoria 16gb P/ Notebook Kingston Ddr4 3200 Kvr32s22s8/16",
-    "preco": 783.27,
-    "link": "https://www.kabum.com.br/produto/793539",
+    "loja": "Amazon",
+    "nome": "Samsung SODIMM 16GB PC4 3200 DDR4 1Rx8 M471A2G43AB2-CWE Laptop Notebook (OEM)",
+    "preco": 755.25,
+    "link": "https://www.amazon.com.br/dp/B0B86KG3JG?aod=1&psc=1",
     "vendedor": {
-      "nome": "A.CIOLI",
+      "nome": "BM INFO",
       "tipo": "parceiro",
       "nota": 5,
-      "avaliacoes": 1000,
+      "avaliacoes": 152,
       "reputacao": null
     }
   },
-  "qtdOfertas": 4,
+  "qtdOfertas": 7,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -23,6 +23,19 @@
     }
   ],
   "ofertas": [
+    {
+      "loja": "Amazon",
+      "nome": "Samsung SODIMM 16GB PC4 3200 DDR4 1Rx8 M471A2G43AB2-CWE Laptop Notebook (OEM)",
+      "preco": 755.25,
+      "link": "https://www.amazon.com.br/dp/B0B86KG3JG?aod=1&psc=1",
+      "vendedor": {
+        "nome": "BM INFO",
+        "tipo": "parceiro",
+        "nota": 5,
+        "avaliacoes": 152,
+        "reputacao": null
+      }
+    },
     {
       "loja": "KaBuM!",
       "nome": "Memoria 16gb P/ Notebook Kingston Ddr4 3200 Kvr32s22s8/16",
@@ -37,6 +50,32 @@
       }
     },
     {
+      "loja": "Amazon",
+      "nome": "Memória Notebook Crucial 16GB DDR4 3200 Mhz",
+      "preco": 846.38,
+      "link": "https://www.amazon.com.br/dp/B08C511GQH?aod=1&psc=1",
+      "vendedor": {
+        "nome": "Orbitek",
+        "tipo": "parceiro",
+        "nota": 4.5,
+        "avaliacoes": 1198,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "Memoria Ddr4 3200 16gb P/notebook Kingston",
+      "preco": 895.07,
+      "link": "https://www.amazon.com.br/dp/B0FKVJ5SWB?aod=1&psc=1",
+      "vendedor": {
+        "nome": "Primetek Computadores",
+        "tipo": "parceiro",
+        "nota": 4.5,
+        "avaliacoes": 1376,
+        "reputacao": null
+      }
+    },
+    {
       "loja": "KaBuM!",
       "nome": "Memória Notebook Kingston 16GB Ddr4 3200 Mhz 1,2v Sodimm - Kvr32s22s8/16",
       "preco": 902.06,
@@ -44,7 +83,7 @@
       "vendedor": {
         "nome": "Net Alfa Computadores",
         "tipo": "parceiro",
-        "nota": 4.1,
+        "nota": 4.4,
         "avaliacoes": 1000,
         "reputacao": null
       }
@@ -59,19 +98,6 @@
         "tipo": "parceiro",
         "nota": 5,
         "avaliacoes": 1000,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "Amazon",
-      "nome": "Kingston, Memória Notebook 16GB DDR4 3200 Mhz",
-      "preco": 928.19,
-      "link": "https://www.amazon.com.br/dp/B08G499YKV?aod=1&psc=1",
-      "vendedor": {
-        "nome": "Amazon.com.br",
-        "tipo": "loja",
-        "nota": null,
-        "avaliacoes": null,
         "reputacao": null
       }
     }
@@ -369,6 +395,13 @@
       "l": "KaBuM!",
       "lojas": 2,
       "m": 855.73
+    },
+    {
+      "d": "2026-12-11",
+      "p": 755.25,
+      "l": "Amazon",
+      "lojas": 2,
+      "m": 769.26
     }
   ],
   "mesesFonte": "Amazon (gráfico do Keepa, lido ponto a ponto)",
