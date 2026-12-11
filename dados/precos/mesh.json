@@ -13,7 +13,7 @@
       "reputacao": null
     }
   },
-  "qtdOfertas": 7,
+  "qtdOfertas": 8,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -57,7 +57,7 @@
         "nome": "zShops",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 2081,
+        "avaliacoes": 2083,
         "reputacao": null
       }
     },
@@ -83,7 +83,20 @@
         "nome": "TNTinfoLoja",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 9073,
+        "avaliacoes": 9080,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000 Dual Band",
+      "preco": 820.7,
+      "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
+      "vendedor": {
+        "nome": "Clicou Shops",
+        "tipo": "parceiro",
+        "nota": 4,
+        "avaliacoes": 840,
         "reputacao": null
       }
     },
@@ -97,19 +110,6 @@
         "tipo": "parceiro",
         "nota": 4.5,
         "avaliacoes": 395,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "Amazon",
-      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000 Dual Band",
-      "preco": 1099.89,
-      "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
-      "vendedor": {
-        "nome": "KaBuM!",
-        "tipo": "parceiro",
-        "nota": 4,
-        "avaliacoes": 1918,
         "reputacao": null
       }
     }
@@ -411,8 +411,8 @@
       "d": "2026-12-11",
       "p": 640.05,
       "l": "Amazon",
-      "lojas": 1,
-      "m": 640.05
+      "lojas": 2,
+      "m": 1014.41
     }
   ],
   "mesesFonte": "Buscapé/Zoom (Deco X50, 1 unidade x2)",

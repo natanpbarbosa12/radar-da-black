@@ -2,7 +2,7 @@
   "atualizado": "2026-12-11",
   "menor": {
     "loja": "Amazon",
-    "nome": "Samsung SODIMM 16GB PC4 3200 DDR4 1Rx8 M471A2G43AB2-CWE Laptop Notebook (OEM)",
+    "nome": "Samsung SODIMM 16GB PC4 3200 DDR4 1Rx8 M471A2G43AB2-CWE Laptop Notebook Memória RAM",
     "preco": 755.25,
     "link": "https://www.amazon.com.br/dp/B0B86KG3JG?aod=1&psc=1",
     "vendedor": {
@@ -25,7 +25,7 @@
   "ofertas": [
     {
       "loja": "Amazon",
-      "nome": "Samsung SODIMM 16GB PC4 3200 DDR4 1Rx8 M471A2G43AB2-CWE Laptop Notebook (OEM)",
+      "nome": "Samsung SODIMM 16GB PC4 3200 DDR4 1Rx8 M471A2G43AB2-CWE Laptop Notebook Memória RAM",
       "preco": 755.25,
       "link": "https://www.amazon.com.br/dp/B0B86KG3JG?aod=1&psc=1",
       "vendedor": {
@@ -51,19 +51,6 @@
     },
     {
       "loja": "Amazon",
-      "nome": "Memória Notebook Crucial 16GB DDR4 3200 Mhz",
-      "preco": 846.38,
-      "link": "https://www.amazon.com.br/dp/B08C511GQH?aod=1&psc=1",
-      "vendedor": {
-        "nome": "Orbitek",
-        "tipo": "parceiro",
-        "nota": 4.5,
-        "avaliacoes": 1198,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "Amazon",
       "nome": "Memoria Ddr4 3200 16gb P/notebook Kingston",
       "preco": 895.07,
       "link": "https://www.amazon.com.br/dp/B0FKVJ5SWB?aod=1&psc=1",
@@ -83,14 +70,14 @@
       "vendedor": {
         "nome": "Net Alfa Computadores",
         "tipo": "parceiro",
-        "nota": 4.4,
+        "nota": 5,
         "avaliacoes": 1000,
         "reputacao": null
       }
     },
     {
       "loja": "KaBuM!",
-      "nome": "Memória Ram Para Notebook Kingston 16gb Ddr4, 3200mhz, PC4-25600, Sodimm - Kvr32s22s8/16",
+      "nome": "Memória Ram Para Notebook Kingston 16gb Ddr4, 3200mhz, PC4-25600, Sodimm",
       "preco": 927.83,
       "link": "https://www.kabum.com.br/produto/1070325",
       "vendedor": {
@@ -98,6 +85,19 @@
         "tipo": "parceiro",
         "nota": 5,
         "avaliacoes": 1000,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "Memoria Ddr4 3200 16gb P/notebook Kingston",
+      "preco": 1191.15,
+      "link": "https://www.amazon.com.br/dp/B0FKVJ5SWB?aod=1&psc=1",
+      "vendedor": {
+        "nome": "BFTECH_CHAPECO",
+        "tipo": "parceiro",
+        "nota": 4.5,
+        "avaliacoes": 421,
         "reputacao": null
       }
     }

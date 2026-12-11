@@ -3,17 +3,17 @@
   "menor": {
     "loja": "Amazon",
     "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
-    "preco": 655.39,
+    "preco": 664.05,
     "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
     "vendedor": {
-      "nome": "QuantumLD",
+      "nome": "magazine ttnt",
       "tipo": "parceiro",
-      "nota": 4.5,
-      "avaliacoes": 199,
+      "nota": 4,
+      "avaliacoes": 345,
       "reputacao": null
     }
   },
-  "qtdOfertas": 10,
+  "qtdOfertas": 9,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -35,37 +35,24 @@
     },
     {
       "loja": "Magazine Luiza",
+      "nome": "SSD Kingston NV3, 500GB, M.2 2280, PCIe 4.0 x4, NVMe",
+      "preco": 719.99,
+      "link": "https://www.buscape.com.br/lead?oid=1368470282"
+    },
+    {
+      "loja": "Magazine Luiza",
       "nome": "SSD M.2 500gb Kingston NV3 Nvme 3000 / 5000mbps SNV3S",
       "preco": 791.91,
       "link": "https://www.buscape.com.br/lead?oid=1479232959"
     },
     {
       "loja": "Magazine Luiza",
-      "nome": "SSD M2 500GB KINGSTON NV3 PCIE4.0 NVME M.2 5000MB/S SNV3S/500G Alta Pe",
-      "preco": 899.99,
-      "link": "https://www.buscape.com.br/lead?oid=1563826912"
-    },
-    {
-      "loja": "Magazine Luiza",
-      "nome": "SSD 500GB Kingston NV3 Gen4 x4 M.2 2280 SNV3S/500G - Ideal para Jogos",
-      "preco": 899.99,
-      "link": "https://www.buscape.com.br/lead?oid=1571342589"
+      "nome": "Armazenamento SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 Para Notebook",
+      "preco": 824.49,
+      "link": "https://www.buscape.com.br/lead?oid=1582456924"
     }
   ],
   "ofertas": [
-    {
-      "loja": "Amazon",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
-      "preco": 655.39,
-      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
-      "vendedor": {
-        "nome": "QuantumLD",
-        "tipo": "parceiro",
-        "nota": 4.5,
-        "avaliacoes": 199,
-        "reputacao": null
-      }
-    },
     {
       "loja": "Amazon",
       "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
@@ -82,7 +69,7 @@
     {
       "loja": "Amazon",
       "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
-      "preco": 710,
+      "preco": 703.99,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
         "nome": "Amazon.com.br",
@@ -101,20 +88,7 @@
         "nome": "Top System Informática",
         "tipo": "parceiro",
         "nota": 5,
-        "avaliacoes": 1175,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "Amazon",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
-      "preco": 730.55,
-      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
-      "vendedor": {
-        "nome": "Mundo dos Computadores 07",
-        "tipo": "parceiro",
-        "nota": 4,
-        "avaliacoes": 127,
+        "avaliacoes": 1177,
         "reputacao": null
       }
     },
@@ -127,7 +101,33 @@
         "nome": "GPrime Games",
         "tipo": "parceiro",
         "nota": 5,
-        "avaliacoes": 1087,
+        "avaliacoes": 1090,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
+      "preco": 730.55,
+      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
+      "vendedor": {
+        "nome": "Mundo dos Computadores 07",
+        "tipo": "parceiro",
+        "nota": 4,
+        "avaliacoes": 128,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
+      "preco": 759.05,
+      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
+      "vendedor": {
+        "nome": "TI COMPUTADORES",
+        "tipo": "parceiro",
+        "nota": 4.5,
+        "avaliacoes": 509,
         "reputacao": null
       }
     }
@@ -427,10 +427,10 @@
     },
     {
       "d": "2026-12-11",
-      "p": 655.39,
+      "p": 664.05,
       "l": "Amazon",
-      "lojas": 1,
-      "m": 655.39
+      "lojas": 2,
+      "m": 752.02
     }
   ],
   "mesesFonte": "Amazon (gráfico do Keepa, lido ponto a ponto)",
