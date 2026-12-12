@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-11",
+  "atualizado": "2026-12-12",
   "menor": {
     "loja": "Amazon",
     "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
@@ -35,21 +35,9 @@
     },
     {
       "loja": "Magazine Luiza",
-      "nome": "SSD Kingston NV3, 500GB, M.2 2280, PCIe 4.0 x4, NVMe",
-      "preco": 719.99,
-      "link": "https://www.buscape.com.br/lead?oid=1368470282"
-    },
-    {
-      "loja": "Magazine Luiza",
       "nome": "SSD M.2 500gb Kingston NV3 Nvme 3000 / 5000mbps SNV3S",
       "preco": 791.91,
       "link": "https://www.buscape.com.br/lead?oid=1479232959"
-    },
-    {
-      "loja": "Magazine Luiza",
-      "nome": "Armazenamento SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 Para Notebook",
-      "preco": 824.49,
-      "link": "https://www.buscape.com.br/lead?oid=1582456924"
     }
   ],
   "ofertas": [
@@ -427,6 +415,13 @@
     },
     {
       "d": "2026-12-11",
+      "p": 664.05,
+      "l": "Amazon",
+      "lojas": 2,
+      "m": 752.02
+    },
+    {
+      "d": "2026-12-12",
       "p": 664.05,
       "l": "Amazon",
       "lojas": 2,

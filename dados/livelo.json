@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-11",
+  "atualizado": "2026-12-12",
   "lojas": [
     {
       "clube": 1,
@@ -66,20 +66,20 @@
     },
     {
       "loja": "Electrolux",
-      "pontos": 1,
+      "pontos": 4,
       "normal": 1,
       "clube": 1,
-      "promocao": false,
-      "regra": "1 ponto por real em produtos vendidos e entregues pela Electrolux. Campanha de 28 a 29/11 (3 pontos, 4 no Clube) encerrada. Pontos em até 30 dias após o recebimento.",
+      "promocao": true,
+      "regra": "Campanha válida em 12/12/2026: 4 pontos por real em produtos vendidos e entregues pela Electrolux (fora da campanha: 1). Pontos em até 30 dias corridos após o recebimento. Consulte o regulamento.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/electrolux/ELX"
     },
     {
       "loja": "Midea",
-      "pontos": 1,
+      "pontos": 6,
       "normal": 1,
       "clube": 1,
-      "promocao": false,
-      "regra": "1 ponto por real. A campanha de até 5 pontos (04 a 06/12/2026) terminou. Consulte o regulamento.",
+      "promocao": true,
+      "regra": "Campanha válida em 12/12/2026: 6 pontos por real em produtos vendidos e entregues pela Midea; cupom LIVELO dá 6% OFF (fora da campanha: 1). Pontos em até 30 dias corridos após o recebimento. Consulte o regulamento.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/midea/MDI"
     },
     {
@@ -112,16 +112,7 @@
   ],
   "obs": "A Amazon não dá pontos Livelo nas compras (só é parceira para trocar pontos).",
   "smiles": {
-    "ativa": true,
-    "bonus": 80,
-    "titulo": "Smiles: até 80% de bônus na transferência de pontos Livelo, com cadastro e transferência até 23h59 de 11/12/2026 (prorrogada)",
-    "regras": [
-      "80% de bônus para assinantes do Clube Smiles e clientes Magno ou Diamante; 40% para os demais",
-      "É preciso se cadastrar na página da promoção (a partir de 10h de 09/12) antes de transferir, e transferir até 23h59 de 11/12/2026",
-      "Bônus limitado a 300.000 milhas por CPF ou Conta Família; creditado até 28/12/2026, com validade de 12 meses",
-      "Vale para os bancos e programas parceiros da Smiles, exceto Esfera. Para o bônus máximo, a assinatura do Clube Smiles deve estar ativa antes da transferência"
-    ],
-    "cadastro": "https://www.smiles.com.br/portal/campanhas/bancos-12-2026"
+    "ativa": false
   },
   "azul": {
     "ativa": false
