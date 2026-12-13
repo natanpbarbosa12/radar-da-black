@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-12",
+  "atualizado": "2026-12-13",
   "lojas": [
     {
       "clube": 1,
@@ -66,20 +66,20 @@
     },
     {
       "loja": "Electrolux",
-      "pontos": 4,
+      "pontos": 1,
       "normal": 1,
       "clube": 1,
-      "promocao": true,
-      "regra": "Campanha válida em 12/12/2026: 4 pontos por real em produtos vendidos e entregues pela Electrolux (fora da campanha: 1). Pontos em até 30 dias corridos após o recebimento. Consulte o regulamento.",
+      "promocao": false,
+      "regra": "1 ponto por real. A campanha de 12/12 terminou. Compre pelo site do parceiro, usando o link da Livelo. Pontos em até 30 dias corridos após o recebimento do produto.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/electrolux/ELX"
     },
     {
       "loja": "Midea",
-      "pontos": 6,
+      "pontos": 1,
       "normal": 1,
       "clube": 1,
-      "promocao": true,
-      "regra": "Campanha válida em 12/12/2026: 6 pontos por real em produtos vendidos e entregues pela Midea; cupom LIVELO dá 6% OFF (fora da campanha: 1). Pontos em até 30 dias corridos após o recebimento. Consulte o regulamento.",
+      "promocao": false,
+      "regra": "1 ponto por real. A campanha de 12/12 terminou. Compre pelo site do parceiro, usando o link da Livelo. Pontos em até 30 dias corridos após o recebimento do produto.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/midea/MDI"
     },
     {
