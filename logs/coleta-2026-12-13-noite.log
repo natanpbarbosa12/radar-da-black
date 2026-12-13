@@ -1,0 +1,26 @@
+Coleta 2026-12-13 (noite) — Radar da Black
+gerar.mjs terminou com "Página atualizada". Navegador (Chromium) instalado e funcionando.
+
+Preços (menor de hoje, loja, diferença para o dia anterior):
+- SSD Kingston NV3 500GB: R$ 664,05 (Amazon, vendedor magazine ttnt, nota 4/216 avaliações). Igual a ontem. Amazon.com.br vende a R$ 667,40. KaBuM! subiu para R$ 899,99 (era 829,47). 9 ofertas válidas.
+- Memória 16GB DDR4 notebook: R$ 759,99 (Amazon, kingsPC, Crucial Basics, 5/125). Ontem R$ 755,25 (+R$ 4,74): a oferta do vendedor BM INFO (Samsung) ficou de fora, porque hoje ele só tem 22 avaliações. 7 ofertas válidas.
+- TP-Link Deco X50 (2 un.): R$ 640,05 (Amazon.com.br, loja). Ontem R$ 640,06 (-R$ 0,01). A KaBuM! vende direto por R$ 989,90 (era R$ 1.388,78). 7 ofertas válidas.
+- Xiaomi Robot Vacuum H50: SEM oferta válida hoje. O menor preço de ontem (R$ 2.605,05, Storefacil) subiu para R$ 3.134,05 e o vendedor tem só 95 avaliações. A MR Importação (R$ 3.419,90) tem nota 3. Removi o registro de hoje do histórico (ele vinha da oferta que agora é inválida). No Buscapé a Magalu só mostrou a versão 220V (R$ 2.859,91), que não serve; a de 110V não apareceu.
+
+Livelo (páginas das 12 lojas conferidas hoje):
+- Em promoção: Magalu (4 pts/real vendido e entregue pela Magalu, 2 no marketplace, até 13/12), Fast Shop (até 4 pts, até 13/12, cupom LIVELO) e Camicado (8 pts, 10 para Clube, até 13/12). Atenção: as três campanhas terminam hoje.
+- Sem promoção: Kabum 1, Casas Bahia 1, Ponto 1, Extra 1, Mercado Livre 0,5, Electrolux 1, Midea 1, Gazin 2, Carrefour 1.
+- Bônus de transferência: Smiles, Azul e LATAM sem campanha ativa (campos mantidos como inativos). A página de transferência da Livelo deu erro 404, o site da LATAM Pass bloqueou a leitura (403) e o da Smiles não mostrou campanha. Conferi blogs (Melhores Cartões, Pontos pra Voar, Passageiro de Primeira): a última campanha Livelo→Azul (até 100%) acabou em 04/12 e a LATAM (25%) foi só em 10/12. Confirmação oficial não foi possível.
+
+Vendedores descartados:
+- SSD (Amazon): BPS Oficial R$ 692,55 (13 avaliações), CENTERSHOPSBC R$ 702,90 (nota 3,5), CK INFO R$ 730,55 (24 avaliações).
+- Memória (Amazon): BM INFO R$ 755,25 (22 avaliações), Primetek Computadores R$ 895,07 (30 avaliações), UP LINK DISTRIBUIDORA R$ 911,05 (79 avaliações), GALUDO STORE R$ 955,65 (7), Comercial Hemisferio Vendas R$ 728,90 (13), HIGHLOAD R$ 897,84 (16), NEXA MAGNO R$ 1.385,10 (6); nvtek (importação dos EUA, 7).
+- Mesh (Amazon): Magalu R$ 759,05 (nota 3,5, 59% positivas), Trend MegaStore R$ 854,90 (28 avaliações), TG MegaStore R$ 1.044,90 (31), Doctor Byte R$ 1.073,40 (50), Gnt MegaStore (sem nota).
+- Robô (Amazon): Storefacil R$ 3.134,05 (95 avaliações), MR IMPORTAÇÃO R$ 3.419,90 (nota 3).
+
+Não conferidas (Magalu bloqueia a leitura, entram só em naoConferidas): SSD R$ 694,41 e R$ 699,71; memória R$ 742,50; mesh R$ 1.438,42.
+
+Falhas:
+- Magalu e Mercado Livre bloqueiam a leitura (Mercado Livre pediu login). Fast Shop e Webcontinental: a busca deu 404, sem ofertas deste produto. Loja oficial TP-Link e Xiaomi (mi.com/br) não abriram (404/acesso negado).
+- Buscapé trouxe quase só Magalu; as ofertas vieram principalmente da Amazon e da KaBuM!.
+- Páginas de transferência bonificada da Livelo (404) e da LATAM (403) não abriram.

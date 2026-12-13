@@ -9,7 +9,7 @@
       "nome": "magazine ttnt",
       "tipo": "parceiro",
       "nota": 4,
-      "avaliacoes": 345,
+      "avaliacoes": 216,
       "reputacao": null
     }
   },
@@ -26,12 +26,6 @@
       "nome": "Ssd 500Gb Kingston Nv3 M.2 2280 Nvme Pcie 4.0 X4 Snv3S/500G",
       "preco": 699.71,
       "link": "https://www.buscape.com.br/lead?oid=1520589680"
-    },
-    {
-      "loja": "Magazine Luiza",
-      "nome": "Ssd 500Gb Kingston Nv3 M.2 2280 Nvme Pcie 4.0 X4 Snv3S/500G",
-      "preco": 699.71,
-      "link": "https://www.buscape.com.br/lead?oid=1521228965"
     }
   ],
   "ofertas": [
@@ -44,14 +38,14 @@
         "nome": "magazine ttnt",
         "tipo": "parceiro",
         "nota": 4,
-        "avaliacoes": 345,
+        "avaliacoes": 216,
         "reputacao": null
       }
     },
     {
       "loja": "Amazon",
       "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
-      "preco": 710,
+      "preco": 667.4,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
         "nome": "Amazon.com.br",
@@ -118,7 +112,7 @@
     {
       "loja": "Kabum",
       "nome": "SSD Kingston NV3, 500GB, M.2 2280, PCIe 4.0 x4, NVMe - SNV3S/500G",
-      "preco": 829.47,
+      "preco": 899.99,
       "link": "https://www.kabum.com.br/produto/621161",
       "vendedor": "KaBuM!",
       "pontos": 1
@@ -426,7 +420,7 @@
       "p": 664.05,
       "l": "Amazon",
       "lojas": 2,
-      "m": 746.76
+      "m": 782.02
     }
   ],
   "mesesFonte": "Amazon (gráfico do Keepa, lido ponto a ponto)",
