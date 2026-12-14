@@ -13,7 +13,7 @@
       "reputacao": null
     }
   },
-  "qtdOfertas": 10,
+  "qtdOfertas": 9,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -58,39 +58,26 @@
     {
       "loja": "Amazon",
       "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
-      "preco": 702.9,
-      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
-      "vendedor": {
-        "nome": "CENTERSHOPSBC",
-        "tipo": "parceiro",
-        "nota": 4,
-        "avaliacoes": 118,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "Amazon",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
       "preco": 717.24,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
         "nome": "Top System Informática",
         "tipo": "parceiro",
         "nota": 5,
-        "avaliacoes": 1177,
+        "avaliacoes": 1176,
         "reputacao": null
       }
     },
     {
       "loja": "Amazon",
       "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
-      "preco": 730.55,
+      "preco": 721.05,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
         "nome": "GPrime Games",
         "tipo": "parceiro",
         "nota": 5,
-        "avaliacoes": 1090,
+        "avaliacoes": 1091,
         "reputacao": null
       }
     },
@@ -106,13 +93,26 @@
         "avaliacoes": 129,
         "reputacao": null
       }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
+      "preco": 759.05,
+      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
+      "vendedor": {
+        "nome": "TI INFORMATICA",
+        "tipo": "parceiro",
+        "nota": 4.5,
+        "avaliacoes": 583,
+        "reputacao": null
+      }
     }
   ],
   "livelo": [
     {
       "loja": "Kabum",
       "nome": "SSD Kingston NV3, 500GB, M.2 2280, PCIe 4.0 x4, NVMe - SNV3S/500G",
-      "preco": 899.99,
+      "preco": 799.99,
       "link": "https://www.kabum.com.br/produto/621161",
       "vendedor": "KaBuM!",
       "pontos": 1
@@ -427,7 +427,7 @@
       "p": 664.05,
       "l": "Amazon",
       "lojas": 2,
-      "m": 782.02
+      "m": 732.02
     }
   ],
   "mesesFonte": "Amazon (gráfico do Keepa, lido ponto a ponto)",
