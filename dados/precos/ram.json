@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-13",
+  "atualizado": "2026-12-14",
   "menor": {
     "loja": "Amazon",
     "nome": "Memória Notebook Crucial Basics - 16GB, DDR4, 3200MHz",
@@ -118,8 +118,8 @@
       "preco": 742.5,
       "link": "https://www.buscape.com.br/lead?oid=1563661101",
       "vendedor": null,
-      "pontos": 2,
-      "obs": "Vendedor não conferido (Magalu bloqueia a leitura). Campanha Livelo 10 a 13/12: 4 pts por real se vendido e entregue pela Magalu, 2 pts no marketplace. Contei 2."
+      "pontos": 1,
+      "obs": "Vendedor não conferido (Magalu bloqueia a leitura). Magalu dá 2 pts por real se vendido e entregue por ela e 1 pt no marketplace; contei 1. A campanha de 4 pts acabou em 13/12."
     }
   ],
   "historico": [
@@ -412,6 +412,13 @@
     },
     {
       "d": "2026-12-13",
+      "p": 759.99,
+      "l": "Amazon",
+      "lojas": 2,
+      "m": 771.63
+    },
+    {
+      "d": "2026-12-14",
       "p": 759.99,
       "l": "Amazon",
       "lojas": 2,

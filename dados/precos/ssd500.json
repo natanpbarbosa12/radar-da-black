@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-13",
+  "atualizado": "2026-12-14",
   "menor": {
     "loja": "Amazon",
     "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
@@ -9,11 +9,11 @@
       "nome": "magazine ttnt",
       "tipo": "parceiro",
       "nota": 4,
-      "avaliacoes": 216,
+      "avaliacoes": 215,
       "reputacao": null
     }
   },
-  "qtdOfertas": 9,
+  "qtdOfertas": 10,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -38,20 +38,33 @@
         "nome": "magazine ttnt",
         "tipo": "parceiro",
         "nota": 4,
-        "avaliacoes": 216,
+        "avaliacoes": 215,
         "reputacao": null
       }
     },
     {
       "loja": "Amazon",
       "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
-      "preco": 667.4,
+      "preco": 667.41,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
         "nome": "Amazon.com.br",
         "tipo": "loja",
         "nota": null,
         "avaliacoes": null,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
+      "preco": 702.9,
+      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
+      "vendedor": {
+        "nome": "CENTERSHOPSBC",
+        "tipo": "parceiro",
+        "nota": 4,
+        "avaliacoes": 118,
         "reputacao": null
       }
     },
@@ -90,20 +103,7 @@
         "nome": "Mundo dos Computadores 07",
         "tipo": "parceiro",
         "nota": 4,
-        "avaliacoes": 128,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "Amazon",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
-      "preco": 759.05,
-      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
-      "vendedor": {
-        "nome": "TI COMPUTADORES",
-        "tipo": "parceiro",
-        "nota": 4.5,
-        "avaliacoes": 510,
+        "avaliacoes": 129,
         "reputacao": null
       }
     }
@@ -123,8 +123,8 @@
       "preco": 694.41,
       "link": "https://www.buscape.com.br/lead?oid=1524429672",
       "vendedor": null,
-      "pontos": 2,
-      "obs": "Vendedor não conferido (Magalu bloqueia a leitura). Campanha Livelo 10 a 13/12: 4 pts por real se vendido e entregue pela Magalu, 2 pts no marketplace. Contei 2."
+      "pontos": 1,
+      "obs": "Vendedor não conferido (Magalu bloqueia a leitura). Magalu dá 2 pts por real se vendido e entregue por ela e 1 pt no marketplace; contei 1. A campanha de 4 pts acabou em 13/12."
     }
   ],
   "historico": [
@@ -417,6 +417,13 @@
     },
     {
       "d": "2026-12-13",
+      "p": 664.05,
+      "l": "Amazon",
+      "lojas": 2,
+      "m": 782.02
+    },
+    {
+      "d": "2026-12-14",
       "p": 664.05,
       "l": "Amazon",
       "lojas": 2,

@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-13",
+  "atualizado": "2026-12-14",
   "lojas": [
     {
       "clube": 1,
@@ -14,9 +14,9 @@
       "clube": 2,
       "loja": "Magalu",
       "normal": 2,
-      "pontos": 4,
-      "promocao": true,
-      "regra": "Campanha válida de 10 a 13/12/2026: 4 pontos por real em produtos vendidos e entregues pela Magalu e 2 pontos por real no marketplace (fora da campanha: 2 e 1). Não pontuam: frete, embalagem, cupom, gift card, vale-compra, PJ e compras fora do hotsite. Pontos em até 30 dias da entrega.",
+      "pontos": 2,
+      "promocao": false,
+      "regra": "2 pontos por real em produtos vendidos e entregues por Magalu e 1 ponto por real via marketplace. Não acumulam: embalagens para presente, frete, valores pagos com cupom, gift card e vale-compra; pedidos de pessoa jurídica; compras fora do hotsite. Pontos em até 30 dias após a entrega.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/magalu/MZL"
     },
     {
@@ -50,9 +50,9 @@
       "clube": 2,
       "loja": "Fast Shop",
       "normal": 2,
-      "pontos": 4,
-      "promocao": true,
-      "regra": "Campanha válida de 11 a 13/12/2026: até 4 pontos por real em produtos selecionados; 2 pontos por real nos demais produtos vendidos e entregues pela Fast Shop e 1 ponto por real para marketplace. Utilize o cupom LIVELO. Pontos em até 30 dias após o recebimento.",
+      "pontos": 2,
+      "promocao": false,
+      "regra": "Até 2 pontos por real. Use o cupom LIVELO no carrinho. Pontos creditados em até 30 dias após o recebimento do produto. Parceiro (marketplace) rende 1 ponto por real.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/fast-shop/FST"
     },
     {
@@ -93,11 +93,11 @@
     },
     {
       "loja": "Camicado",
-      "pontos": 8,
+      "pontos": 2,
       "normal": 2,
-      "clube": 10,
-      "promocao": true,
-      "regra": "Campanha válida de 11 a 13/12/2026: 10 pontos por real para assinantes do Clube Livelo e 8 pontos por real para os demais, em produtos vendidos e entregues pela Camicado (o que não é vendido e entregue por ela não pontua). Fora da campanha: 2. Pontos em até 45 dias.",
+      "clube": 2,
+      "promocao": false,
+      "regra": "2 pontos por real. Produtos que não são vendidos e entregues pela Camicado não acumulam. Pontos creditados em até 45 dias após a entrega.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/camicado/CMC"
     },
     {
