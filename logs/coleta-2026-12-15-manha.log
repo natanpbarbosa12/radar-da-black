@@ -1,0 +1,23 @@
+Coleta 2026-12-15 (manhã) — Radar da Black
+gerar.mjs terminou com "Página atualizada". Chromium instalado e funcionando. Coleta completa refeita do zero.
+
+Preços (menor de hoje, loja, diferença para o dia anterior):
+- SSD Kingston NV3 500GB: R$ 664,05 (Amazon, magazine ttnt, nota 4/214 avaliações). Igual a ontem. Amazon.com.br R$ 667,40. KaBuM! (vende direto) SUBIU de R$ 799,99 para R$ 899,99. 9 ofertas válidas. Não conferidas (Magalu): R$ 694,41 e R$ 699,71.
+- Memória 16GB DDR4 notebook: R$ 759,99 (Amazon, kingsPC, nota 5/125). Igual a ontem. KaBuM! (A.CIOLI) R$ 783,27, igual. 7 ofertas válidas (entraram Offcomp R$ 1.340,73 e BFTECH R$ 1.191,15). Não conferida (Magalu): R$ 742,50.
+- TP-Link Deco X50 (2 un.): R$ 702,05 (Amazon, zShops, nota 4,5/2096). Igual a ontem. TP-Link Loja oficial R$ 730,55; Amazon.com.br subiu de R$ 726,53 para R$ 772,99; KaBuM! subiu para R$ 1.388,78 (era R$ 989,90). 7 ofertas válidas. Não conferida (Magalu): R$ 1.471,11.
+- Xiaomi Robot Vacuum H50: R$ 2.947,00 (Amazon, BRASIL-VENDAS., versão US, nota 5/795). Igual a ontem. Só 1 oferta válida. A versão bivolt (B0GYW68HVQ) segue sem oferta na Amazon.
+
+Livelo (12 lojas conferidas hoje, todas abertas na Livelo):
+- Nenhuma loja em promoção. Magalu até 2 pts/real (2 se vendido e entregue por ela, 1 no marketplace), Fast Shop até 2 (cupom LIVELO), Camicado 2, Gazin 2, Kabum 1, Casas Bahia 1, Ponto 1, Extra 1, Electrolux 1, Midea 1, Carrefour 1, Mercado Livre 1 ponto a cada R$ 2. Nada mudou.
+- Bônus de transferência: Smiles, Azul e LATAM sem campanha ativa (mantidos inativos). A busca na web só achou campanhas já encerradas (Azul até 4/12, LATAM 27% até 24/11). Páginas de transferência da Livelo dão 404.
+
+Vendedores descartados (Amazon):
+- SSD: BPS Oficial R$ 692,55 (14 avaliações), CENTERSHOPSBC R$ 702,90 (nota 3,5), CK INFO R$ 730,55 (24 avaliações; visto ontem).
+- Memória: Primetek R$ 895,07 e UP LINK DISTRIBUIDORA R$ 911,05 (nota 4/79 avaliações), GALUDO STORE R$ 955,65 (7); Eletrônica Santana R$ 1.702,39 e Dinan LLC R$ 2.811,79 por preço absurdo.
+- Mesh: Magalu R$ 759,05 (nota 3,5), Trend MegaStore R$ 854,90 (28), TG MegaStore R$ 1.044,90 (31), Doctor Byte R$ 1.073,40 (50), Gnt MegaStore R$ 1.139,99 (1).
+- Robô: Storefacil R$ 2.797,05 (94 avaliações ontem; hoje a página não mostrou a nota, descartado na dúvida), REVENDA XIAOMI - DIGITAL HOUSE R$ 2.787,00 (30), PACMAGAZZINE R$ 2.907,00 (nota 4, 40 avaliações).
+
+Falhas:
+- Magalu e Mercado Livre bloqueiam a leitura (ofertas em "não conferidas" ou só no bloco Livelo). O Buscapé só trouxe Magalu 220V para o robô.
+- WebFetch não usado; navegador funcionou no Buscapé e Amazon. Fast Shop e Webcontinental (busca 404) sem resultado; Webcontinental aparece no Buscapé a partir de R$ 989 no SSD, sem conferência. Loja Xiaomi sem resultado de busca.
+- Site da LATAM bloqueado (proxy); página da Smiles sem texto de promoção; páginas de transferência da Livelo com 404, então sem confirmação oficial.

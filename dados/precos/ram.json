@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-14",
+  "atualizado": "2026-12-15",
   "menor": {
     "loja": "Amazon",
     "nome": "Memória Notebook Crucial Basics 16GB DDR4 3200MHz",
@@ -13,7 +13,7 @@
       "reputacao": null
     }
   },
-  "qtdOfertas": 6,
+  "qtdOfertas": 7,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -65,7 +65,7 @@
     {
       "loja": "Amazon",
       "nome": "Kingston, Memória Notebook 16GB DDR4 3200 Mhz",
-      "preco": 928.2,
+      "preco": 928.19,
       "link": "https://www.amazon.com.br/dp/B08G499YKV?aod=1&psc=1",
       "vendedor": {
         "nome": "Amazon.com.br",
@@ -419,6 +419,13 @@
     },
     {
       "d": "2026-12-14",
+      "p": 759.99,
+      "l": "Amazon",
+      "lojas": 2,
+      "m": 771.63
+    },
+    {
+      "d": "2026-12-15",
       "p": 759.99,
       "l": "Amazon",
       "lojas": 2,
