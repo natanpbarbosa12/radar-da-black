@@ -9,7 +9,7 @@
       "nome": "magazine ttnt",
       "tipo": "parceiro",
       "nota": 4,
-      "avaliacoes": 214,
+      "avaliacoes": 215,
       "reputacao": null
     }
   },
@@ -38,14 +38,14 @@
         "nome": "magazine ttnt",
         "tipo": "parceiro",
         "nota": 4,
-        "avaliacoes": 214,
+        "avaliacoes": 215,
         "reputacao": null
       }
     },
     {
       "loja": "Amazon",
       "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
-      "preco": 667.4,
+      "preco": 699,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
         "nome": "Amazon.com.br",
@@ -77,7 +77,7 @@
         "nome": "GPrime Games",
         "tipo": "parceiro",
         "nota": 5,
-        "avaliacoes": 1091,
+        "avaliacoes": 1092,
         "reputacao": null
       }
     },
@@ -100,10 +100,10 @@
       "preco": 759.05,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
-        "nome": "TI COMPUTADORES",
+        "nome": "TI INFORMATICA",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 511,
+        "avaliacoes": 583,
         "reputacao": null
       }
     }
