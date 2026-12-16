@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-15",
+  "atualizado": "2026-12-16",
   "menor": {
     "loja": "KaBuM!",
     "nome": "Memoria 16gb P/ Notebook Kingston Ddr4 3200 Kvr32s22s8/16",
@@ -426,6 +426,13 @@
     },
     {
       "d": "2026-12-15",
+      "p": 783.27,
+      "l": "KaBuM!",
+      "lojas": 2,
+      "m": 855.73
+    },
+    {
+      "d": "2026-12-16",
       "p": 783.27,
       "l": "KaBuM!",
       "lojas": 2,
