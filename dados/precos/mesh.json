@@ -45,7 +45,7 @@
         "nome": "zShops",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 2102,
+        "avaliacoes": 2103,
         "reputacao": null
       }
     },
@@ -58,7 +58,7 @@
         "nome": "TP-Link Loja oficial",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 1143,
+        "avaliacoes": 1144,
         "reputacao": null
       }
     },
@@ -71,7 +71,7 @@
         "nome": "TNTinfoLoja",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 9115,
+        "avaliacoes": 9122,
         "reputacao": null
       }
     },
@@ -89,10 +89,10 @@
       }
     },
     {
-      "loja": "KaBuM!",
-      "nome": "Kit Roteador Mesh Wi-Fi 6 Gigabit AX3000 TP-Link Deco X50 (2-pack)",
-      "preco": 989.9,
-      "link": "https://www.kabum.com.br/produto/377589",
+      "loja": "Amazon",
+      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000",
+      "preco": 1099.89,
+      "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
       "vendedor": {
         "nome": "KaBuM!",
         "tipo": "loja",
@@ -106,10 +106,11 @@
     {
       "loja": "Kabum",
       "nome": "Kit Roteador Mesh Wi-Fi 6 Gigabit AX3000 TP-Link Deco X50 (2-pack)",
-      "preco": 989.9,
+      "preco": 1249.9,
       "link": "https://www.kabum.com.br/produto/377589",
       "vendedor": "KaBuM!",
-      "pontos": 1
+      "pontos": 1,
+      "obs": "Preço à vista no PIX (-10% sobre R$ 1.388,78) lido na página; 10x sem juros de R$ 109,98 dá R$ 1.099,80."
     },
     {
       "loja": "Magalu",
@@ -435,7 +436,7 @@
       "p": 592.45,
       "l": "Amazon",
       "lojas": 2,
-      "m": 791.18
+      "m": 921.18
     }
   ],
   "mesesFonte": "Buscapé/Zoom (Deco X50, 1 unidade x2)",
