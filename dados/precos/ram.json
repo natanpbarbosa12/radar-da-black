@@ -1,44 +1,37 @@
 {
-  "atualizado": "2026-12-16",
+  "atualizado": "2026-12-17",
   "menor": {
     "loja": "KaBuM!",
-    "nome": "Memoria 16gb P/ Notebook Kingston Ddr4 3200 Kvr32s22s8/16",
+    "nome": "Memória Notebook Kingston 16GB DDR4 3200 MHz SODIMM KVR32S22S8/16",
     "preco": 783.27,
     "link": "https://www.kabum.com.br/produto/793539",
     "vendedor": {
       "nome": "A.CIOLI",
       "tipo": "parceiro",
-      "nota": 5,
+      "nota": 4.7,
       "avaliacoes": 1000,
       "reputacao": null
     }
   },
   "qtdOfertas": 6,
-  "naoConferidas": [
-    {
-      "loja": "Magazine Luiza",
-      "nome": "Memória RAM Para Notebook 16GB Samsung DDR4 3200Mhz 1Rx8 CL22 PC4 3200",
-      "preco": 742.5,
-      "link": "https://www.buscape.com.br/lead?oid=1563661101"
-    }
-  ],
+  "naoConferidas": [],
   "ofertas": [
     {
       "loja": "KaBuM!",
-      "nome": "Memoria 16gb P/ Notebook Kingston Ddr4 3200 Kvr32s22s8/16",
+      "nome": "Memória Notebook Kingston 16GB DDR4 3200 MHz SODIMM KVR32S22S8/16",
       "preco": 783.27,
       "link": "https://www.kabum.com.br/produto/793539",
       "vendedor": {
         "nome": "A.CIOLI",
         "tipo": "parceiro",
-        "nota": 5,
+        "nota": 4.7,
         "avaliacoes": 1000,
         "reputacao": null
       }
     },
     {
       "loja": "KaBuM!",
-      "nome": "Memória Ram Para Notebook Kingston 16gb Ddr4 3200",
+      "nome": "Memória Notebook Kingston 16GB DDR4 3200 MHz SODIMM KVR32S22S8/16",
       "preco": 927.83,
       "link": "https://www.kabum.com.br/produto/1070325",
       "vendedor": {
@@ -52,7 +45,7 @@
     {
       "loja": "Amazon",
       "nome": "Kingston, Memória Notebook 16GB DDR4 3200 Mhz",
-      "preco": 928.19,
+      "preco": 928.2,
       "link": "https://www.amazon.com.br/dp/B08G499YKV?aod=1&psc=1",
       "vendedor": {
         "nome": "Amazon.com.br",
@@ -64,20 +57,20 @@
     },
     {
       "loja": "KaBuM!",
-      "nome": "Memória P Notebook 16GB 3200MHz DDR4 Kingston",
+      "nome": "Memória Notebook Kingston 16GB DDR4 3200 MHz SODIMM KVR32S22S8/16",
       "preco": 955.19,
       "link": "https://www.kabum.com.br/produto/403550",
       "vendedor": {
         "nome": "Net Alfa Computadores",
         "tipo": "parceiro",
-        "nota": 5,
+        "nota": 4.7,
         "avaliacoes": 1000,
         "reputacao": null
       }
     },
     {
       "loja": "Amazon",
-      "nome": "Memoria Ddr4 3200 16gb P/notebook Kingston",
+      "nome": "Memória Notebook Kingston 16GB DDR4 3200 MHz SODIMM KVR32S22S8/16",
       "preco": 1191.15,
       "link": "https://www.amazon.com.br/dp/B0FKVJ5SWB?aod=1&psc=1",
       "vendedor": {
@@ -90,7 +83,7 @@
     },
     {
       "loja": "Amazon",
-      "nome": "Memoria Ddr4 3200 16gb P/notebook Kingston",
+      "nome": "Memória Notebook Kingston 16GB DDR4 3200 MHz SODIMM KVR32S22S8/16",
       "preco": 1340.73,
       "link": "https://www.amazon.com.br/dp/B0FKVJ5SWB?aod=1&psc=1",
       "vendedor": {
@@ -110,16 +103,16 @@
       "link": "https://www.kabum.com.br/produto/793539",
       "vendedor": "A.CIOLI",
       "pontos": 0,
-      "obs": "Vendido por A.CIOLI (parceiro, nota 5/5, +1000 vendas). Na KaBuM só pontua o que ela mesma vende."
+      "obs": "Vendido por A.CIOLI (parceiro, nota 4,7/5, +1000 vendas). Na KaBuM só pontua o que ela mesma vende."
     },
     {
       "loja": "Magalu",
       "nome": "Memória RAM Para Notebook 16GB Samsung DDR4 3200Mhz 1Rx8 CL22 PC4 3200",
-      "preco": 742.5,
-      "link": "https://www.buscape.com.br/lead?oid=1563661101",
+      "preco": null,
+      "link": "https://www.magazineluiza.com.br/busca/memoria+notebook+16gb+ddr4+3200+kingston/",
       "vendedor": null,
       "pontos": 1,
-      "obs": "Vendedor não conferido (Magalu bloqueia a leitura). Magalu dá 2 pts por real se vendido e entregue por ela e 1 pt no marketplace; contei 1. A campanha de 4 pts acabou em 13/12."
+      "obs": "Magalu bloqueia a leitura. Hoje o Buscapé só mostrou pente Micron (R$ 742,50), marca que não serve. Magalu dá 2 pts por real se vendido e entregue por ela e 1 pt no marketplace; contei 1."
     }
   ],
   "historico": [
@@ -437,6 +430,13 @@
       "l": "KaBuM!",
       "lojas": 2,
       "m": 855.73
+    },
+    {
+      "d": "2026-12-17",
+      "p": 783.27,
+      "l": "KaBuM!",
+      "lojas": 2,
+      "m": 855.74
     }
   ],
   "mesesFonte": "Amazon (gráfico do Keepa, lido ponto a ponto)",
