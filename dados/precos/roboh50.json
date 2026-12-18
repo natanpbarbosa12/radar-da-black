@@ -1,35 +1,9 @@
 {
-  "atualizado": "2026-12-17",
-  "menor": {
-    "loja": "Amazon",
-    "nome": "Xiaomi Robot Vacuum H50 US | Navegação Inteligente, 2 em 1 Aspira e Passa Pano, Versão US",
-    "preco": 2849.05,
-    "link": "https://www.amazon.com.br/dp/B0H12R1NB6?aod=1&psc=1",
-    "vendedor": {
-      "nome": "Storefacil",
-      "tipo": "parceiro",
-      "nota": 4.5,
-      "avaliacoes": 636,
-      "reputacao": null
-    }
-  },
-  "qtdOfertas": 1,
+  "atualizado": "2026-12-18",
+  "menor": null,
+  "qtdOfertas": 0,
   "naoConferidas": [],
-  "ofertas": [
-    {
-      "loja": "Amazon",
-      "nome": "Xiaomi Robot Vacuum H50 US | Navegação Inteligente, 2 em 1 Aspira e Passa Pano, Versão US",
-      "preco": 2849.05,
-      "link": "https://www.amazon.com.br/dp/B0H12R1NB6?aod=1&psc=1",
-      "vendedor": {
-        "nome": "Storefacil",
-        "tipo": "parceiro",
-        "nota": 4.5,
-        "avaliacoes": 636,
-        "reputacao": null
-      }
-    }
-  ],
+  "ofertas": [],
   "historico": [
     {
       "d": "2026-10-24",
@@ -180,8 +154,8 @@
       "preco": null,
       "link": "https://www.magazineluiza.com.br/busca/xiaomi+robot+vacuum+h50/",
       "vendedor": null,
-      "pontos": 1,
-      "obs": "Magalu bloqueia a leitura. Hoje o Buscapé só mostrou a versão 220V (R$ 2.834,91 a R$ 2.924,91), que não serve; a de 110V não apareceu. Magalu dá 2 pts por real se vendido e entregue por ela e 1 pt no marketplace; contei 1."
+      "pontos": 2,
+      "obs": "Magalu bloqueia a leitura. Hoje o Buscapé só mostrou a versão 220V (R$ 2.834,91 a R$ 2.924,91), que não serve; a de 110V não apareceu. Campanha 18 a 21/12: 3 pts por real se vendido e entregue por Magalu e 2 pts no marketplace; contei 2."
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-17",
+  "atualizado": "2026-12-18",
   "menor": {
     "loja": "KaBuM!",
     "nome": "Memória Notebook Kingston 16GB DDR4 3200 MHz SODIMM KVR32S22S8/16",
@@ -14,7 +14,14 @@
     }
   },
   "qtdOfertas": 6,
-  "naoConferidas": [],
+  "naoConferidas": [
+    {
+      "loja": "Magazine Luiza",
+      "nome": "Memória RAM Para Notebook 16GB Samsung DDR4 3200Mhz 1Rx8 CL22 PC4 3200",
+      "preco": 742.5,
+      "link": "https://www.buscape.com.br/lead?oid=1563661101&channel=86&index=15&experiencevariant=cro-12-2&searchterm=mem%C3%B3ria%20notebook%2016GB%20DDR4%203200%20Samsung"
+    }
+  ],
   "ofertas": [
     {
       "loja": "KaBuM!",
@@ -111,8 +118,8 @@
       "preco": null,
       "link": "https://www.magazineluiza.com.br/busca/memoria+notebook+16gb+ddr4+3200+kingston/",
       "vendedor": null,
-      "pontos": 1,
-      "obs": "Magalu bloqueia a leitura. Hoje o Buscapé só mostrou pente Micron (R$ 742,50), marca que não serve. Magalu dá 2 pts por real se vendido e entregue por ela e 1 pt no marketplace; contei 1."
+      "pontos": 2,
+      "obs": "Magalu bloqueia a leitura; vendedor não conferido. Buscapé mostra pente Samsung 16GB 3200 a R$ 742,50 (e Micron, que não serve). Campanha 18 a 21/12: 3 pts por real se vendido e entregue por Magalu e 2 pts no marketplace; contei 2."
     }
   ],
   "historico": [
@@ -433,6 +440,13 @@
     },
     {
       "d": "2026-12-17",
+      "p": 783.27,
+      "l": "KaBuM!",
+      "lojas": 2,
+      "m": 855.74
+    },
+    {
+      "d": "2026-12-18",
       "p": 783.27,
       "l": "KaBuM!",
       "lojas": 2,
