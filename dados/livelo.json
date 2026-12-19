@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-18",
+  "atualizado": "2026-12-19",
   "lojas": [
     {
       "clube": 1,
@@ -115,16 +115,7 @@
     "ativa": false
   },
   "azul": {
-    "ativa": true,
-    "bonus": 100,
-    "titulo": "Até 100% de bônus (cliente Azul 40%, Clube Azul 70% a 100%). Válida de 16/12 às 9h até 18/12 às 23h59",
-    "regras": [
-      "Bônus por perfil: cliente Azul 40%; Clube Azul 70%; 6 a 11 meses 75%; 12 a 35 meses 80%; 36 a 59 meses 90%; 60 meses ou mais 100%",
-      "Cadastre-se na campanha antes de transferir",
-      "Limite de 300 mil pontos bônus por CPF; bônus por tempo de clube até 100 mil por ano",
-      "Pontos bônus com validade de 6 meses"
-    ],
-    "cadastro": "https://www.voeazul.com.br/br/pt/azul-fidelidade"
+    "ativa": false
   },
   "latam": {
     "ativa": false
