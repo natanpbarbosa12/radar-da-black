@@ -1,19 +1,19 @@
 {
-  "atualizado": "2026-12-19",
+  "atualizado": "2026-12-20",
   "menor": {
     "loja": "Amazon",
     "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 SNV3S/500G",
-    "preco": 669.74,
-    "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
+    "preco": 664.05,
+    "link": "https://www.amazon.com.br/dp/B0DBR9RZLV",
     "vendedor": {
-      "nome": "Top System Informática",
+      "nome": "magazine ttnt",
       "tipo": "parceiro",
-      "nota": 5,
-      "avaliacoes": 1178,
+      "nota": 4,
+      "avaliacoes": 217,
       "reputacao": null
     }
   },
-  "qtdOfertas": 8,
+  "qtdOfertas": 10,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -29,6 +29,19 @@
     }
   ],
   "ofertas": [
+    {
+      "loja": "Amazon",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 SNV3S/500G",
+      "preco": 664.05,
+      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV",
+      "vendedor": {
+        "nome": "magazine ttnt",
+        "tipo": "parceiro",
+        "nota": 4,
+        "avaliacoes": 217,
+        "reputacao": null
+      }
+    },
     {
       "loja": "Amazon",
       "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 SNV3S/500G",
@@ -90,20 +103,7 @@
         "nome": "Speed Comércio",
         "tipo": "parceiro",
         "nota": 4,
-        "avaliacoes": 622,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "KaBuM!",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 SNV3S/500G",
-      "preco": 775.99,
-      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
-      "vendedor": {
-        "nome": "KaBuM!",
-        "tipo": "loja",
-        "nota": null,
-        "avaliacoes": null,
+        "avaliacoes": 623,
         "reputacao": null
       }
     }
@@ -464,6 +464,13 @@
       "l": "Amazon",
       "lojas": 2,
       "m": 722.87
+    },
+    {
+      "d": "2026-12-20",
+      "p": 664.05,
+      "l": "Amazon",
+      "lojas": 2,
+      "m": 720.02
     }
   ],
   "mesesFonte": "Amazon (gráfico do Keepa, lido ponto a ponto)",

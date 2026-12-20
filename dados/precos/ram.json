@@ -1,19 +1,19 @@
 {
   "atualizado": "2026-12-20",
   "menor": {
-    "loja": "KaBuM!",
-    "nome": "Memória Ram Para Notebook Kingston 16gb Ddr4 3200mhz Kvr32s22s8/16",
-    "preco": 927.83,
-    "link": "https://www.kabum.com.br/produto/1070325",
+    "loja": "Amazon",
+    "nome": "Memória Samsung 16GB DDR4 3200MHz SODIMM 1Rx8 M471A2G43AB2-CWE",
+    "preco": 755.25,
+    "link": "https://www.amazon.com.br/dp/B0B86KG3JG?aod=1&psc=1",
     "vendedor": {
-      "nome": "Kometa",
+      "nome": "BM INFO",
       "tipo": "parceiro",
-      "nota": 5,
-      "avaliacoes": 1000,
+      "nota": 4.5,
+      "avaliacoes": 153,
       "reputacao": null
     }
   },
-  "qtdOfertas": 3,
+  "qtdOfertas": 7,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -23,6 +23,19 @@
     }
   ],
   "ofertas": [
+    {
+      "loja": "Amazon",
+      "nome": "Memória Samsung 16GB DDR4 3200MHz SODIMM 1Rx8 M471A2G43AB2-CWE",
+      "preco": 755.25,
+      "link": "https://www.amazon.com.br/dp/B0B86KG3JG?aod=1&psc=1",
+      "vendedor": {
+        "nome": "BM INFO",
+        "tipo": "parceiro",
+        "nota": 4.5,
+        "avaliacoes": 153,
+        "reputacao": null
+      }
+    },
     {
       "loja": "KaBuM!",
       "nome": "Memória Ram Para Notebook Kingston 16gb Ddr4 3200mhz Kvr32s22s8/16",
@@ -38,7 +51,7 @@
     },
     {
       "loja": "KaBuM!",
-      "nome": "Memória Notebook Kingston 16GB DDR4 3200 MHz SODIMM KVR32S22S8/16",
+      "nome": "Memória P Notebook 16GB 3200MHz DDR4 KaBuM Kingston KVR32S22S8/16",
       "preco": 955.19,
       "link": "https://www.kabum.com.br/produto/403550",
       "vendedor": {
@@ -61,6 +74,32 @@
         "avaliacoes": null,
         "reputacao": null
       }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "Memoria Ddr4 3200 16gb P/notebook Kingston",
+      "preco": 1191.15,
+      "link": "https://www.amazon.com.br/dp/B0FKVJ5SWB?aod=1&psc=1",
+      "vendedor": {
+        "nome": "BFTECH_CHAPECO",
+        "tipo": "parceiro",
+        "nota": 4.5,
+        "avaliacoes": 425,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "Memoria Ddr4 3200 16gb P/notebook Kingston",
+      "preco": 1340.73,
+      "link": "https://www.amazon.com.br/dp/B0FKVJ5SWB?aod=1&psc=1",
+      "vendedor": {
+        "nome": "Offcomp Informática",
+        "tipo": "parceiro",
+        "nota": 4.5,
+        "avaliacoes": 134,
+        "reputacao": null
+      }
     }
   ],
   "livelo": [
@@ -76,11 +115,11 @@
     {
       "loja": "Magalu",
       "nome": "Memória RAM Para Notebook 16GB Samsung DDR4 3200Mhz 1Rx8 CL22 PC4 3200",
-      "preco": null,
+      "preco": 742.5,
       "link": "https://www.magazineluiza.com.br/busca/memoria+notebook+16gb+ddr4+3200+kingston/",
       "vendedor": null,
       "pontos": 2,
-      "obs": "Magalu bloqueia a leitura; vendedor não conferido. Buscapé mostra pente Samsung 16GB 3200 a R$ 742,50 (e Micron, que não serve). Campanha 18 a 21/12: 3 pts por real se vendido e entregue por Magalu e 2 pts no marketplace; contei 2."
+      "obs": "Magalu bloqueia a leitura; vendedor não conferido. Buscapé mostra pente Samsung 16GB 3200 a R$ 742,50 hoje (preço do anúncio, vendedor não conferido). Campanha 18 a 21/12: 3 pts por real se vendido e entregue por Magalu e 2 pts no marketplace; contei 2."
     }
   ],
   "historico": [
@@ -422,10 +461,10 @@
     },
     {
       "d": "2026-12-20",
-      "p": 927.83,
-      "l": "KaBuM!",
+      "p": 755.25,
+      "l": "Amazon",
       "lojas": 2,
-      "m": 955.86
+      "m": 841.54
     }
   ],
   "mesesFonte": "Amazon (gráfico do Keepa, lido ponto a ponto)",
