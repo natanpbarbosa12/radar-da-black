@@ -1,0 +1,23 @@
+Coleta 2026-12-21 (noite) — Radar da Black
+gerar.mjs terminou com "Página atualizada". Chromium instalado e funcionando (Amazon, KaBuM!, Livelo abriram normalmente).
+
+Preços (menor de hoje, loja, diferença para a coleta da manhã):
+- SSD Kingston NV3 500GB: R$ 669,74 (Amazon, Top System Informática 5,0/1179). Manhã: R$ 664,05 (-> +R$ 5,69; a oferta da "magazine ttnt" saiu da lista). 10 ofertas válidas.
+- Memória 16GB DDR4: R$ 755,25 (Amazon, BM INFO 4,5/153, Samsung). Igual à manhã. 6 ofertas válidas.
+- TP-Link Deco X50 (2 un.): R$ 605,19 (Amazon, vendida e entregue pela Amazon). Igual à manhã. 7 ofertas válidas.
+- Xiaomi H50 (US): R$ 2.802,50 (Amazon, BRASIL-VENDAS. 5,0/795). Manhã: R$ 2.849,05 (-R$ 46,55). 2 ofertas válidas (nova oferta mais barata; Storefacil R$ 2.849,05 em 2º).
+
+Livelo: promoções hoje — Magalu 3 pts/real (entregue por Magalu; marketplace 2), até 21/12 (último dia); Fast Shop até 3 pts (selecionados; 2 nos demais), 21 a 23/12, cupom LIVELO; Electrolux 3 pts (Clube) / 2 pts, 21 a 22/12. Demais lojas sem mudança (Kabum 1, Casas Bahia 1, Ponto 1, Extra 1, Mercado Livre 0,5, Midea 1, Gazin 2, Camicado 2, Carrefour 1). livelo.json não precisou de alteração.
+Bônus de transferência: nenhuma campanha ativa de Livelo para Smiles, Azul e LATAM. Passageiro de Primeira: última campanha Azul (até 100%) acabou há ~17 dias e a LATAM (27%) há ~27 dias; Smiles (80%) há ~3 meses. Seguem inativos.
+
+Vendedores descartados:
+- SSD: CK INFO 730,55 (26 aval.), CENTERSHOPSBC 759,52 (nota 3,5).
+- Memória: vendedor do anúncio Kingston a R$ 911,05 (nota 4, 81 aval. pela coleta da manhã), GALUDO STORE 955,65 (7 aval.), ON LINE SHOPPING na KaBuM! 1.223,49 (sem nº de vendas visível), Amazon Global 880,60 / nvtek / Dinan (importação).
+- Mesh: Magalu. na Amazon 683,15 (nota 3,5), Zoing-SP 1.148,32 (34 aval.), Bits e Bytes 1.550,95 (nota 3,5).
+- Robô: PACMAGAZZINE 2.736,00 (40 aval.), KAIO IMPORTS 2.850,00 (59 aval.), REVENDA XIAOMI - DIGITAL HOUSE 3.134,05 (30 aval.), MR IMPORTAÇÃO 3.419,90 (nota 3); oferta bivolt B0GYW68HVQ R$ 3.419,90 sem vendedor identificado (descartada na dúvida; só MR IMPORTAÇÃO aparece).
+
+Não conferidas (Magalu): SSD 694,41/699,71; Memória Samsung 742,50; Mesh 1.389,38. Robô: sem item (Magalu só mostrou o H50 220V a R$ 3.415,25, não serve).
+
+Observações: a nota/avaliações da GPrime Games (SSD, R$ 692,55, oferta em destaque da Amazon sem nota na página) foram mantidas da coleta da manhã (5,0/1093).
+
+Falhas: Magalu e Mercado Livre bloqueiam leitura; Fast Shop (busca 404), Webcontinental (busca 404), loja TP-Link (404) e loja Xiaomi (403) sem leitura utilizável; livelo.com.br/transferir-pontos retorna 404, Azul bloqueia (403), Smiles não mostra promoções e LATAM Pass não abriu: os bônus foram checados só por blogs de milhas (sem confirmação nos sites oficiais).
