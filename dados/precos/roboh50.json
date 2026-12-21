@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-20",
+  "atualizado": "2026-12-21",
   "menor": {
     "loja": "Amazon",
     "nome": "Xiaomi Robot Vacuum H50 US | Navegação Inteligente, 2 em 1 Aspira e Passa Pano, Versão US",
@@ -184,6 +184,13 @@
       "l": "Amazon",
       "lojas": 1,
       "m": 2849.05
+    },
+    {
+      "d": "2026-12-21",
+      "p": 2849.05,
+      "l": "Amazon",
+      "lojas": 1,
+      "m": 2849.05
     }
   ],
   "meses": [],
@@ -191,7 +198,7 @@
     {
       "loja": "Magalu",
       "nome": "Robô Aspirador Xiaomi H50 10000pa 110v (Magalu)",
-      "preco": 3439,
+      "preco": 3439.0,
       "link": "https://www.magazineluiza.com.br/busca/xiaomi+robot+vacuum+h50/",
       "vendedor": null,
       "pontos": 2,
