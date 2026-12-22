@@ -2,7 +2,7 @@
   "atualizado": "2026-12-22",
   "menor": {
     "loja": "Amazon",
-    "nome": "Memória Samsung 16GB DDR4 3200MHz SODIMM 1Rx8 M471A2G43AB2-CWE",
+    "nome": "Samsung SODIMM 16GB PC4 3200 DDR4 1Rx8 M471A2G43AB2-CWE",
     "preco": 755.25,
     "link": "https://www.amazon.com.br/dp/B0B86KG3JG?aod=1&psc=1",
     "vendedor": {
@@ -13,7 +13,7 @@
       "reputacao": null
     }
   },
-  "qtdOfertas": 6,
+  "qtdOfertas": 5,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -25,7 +25,7 @@
   "ofertas": [
     {
       "loja": "Amazon",
-      "nome": "Memória Samsung 16GB DDR4 3200MHz SODIMM 1Rx8 M471A2G43AB2-CWE",
+      "nome": "Samsung SODIMM 16GB PC4 3200 DDR4 1Rx8 M471A2G43AB2-CWE",
       "preco": 755.25,
       "link": "https://www.amazon.com.br/dp/B0B86KG3JG?aod=1&psc=1",
       "vendedor": {
@@ -51,7 +51,7 @@
     },
     {
       "loja": "KaBuM!",
-      "nome": "Memória Para Notebook Kingston 16GB 3200MHz DDR4 KVR32S22S8/16",
+      "nome": "Memória Notebook Kingston 16GB DDR4 3200 Mhz 1,2v Sodimm - KVR32S22S8/16",
       "preco": 955.19,
       "link": "https://www.kabum.com.br/produto/403550",
       "vendedor": {
@@ -64,19 +64,6 @@
     },
     {
       "loja": "Amazon",
-      "nome": "Kingston Memória Notebook 16GB DDR4 3200 Mhz",
-      "preco": 983.87,
-      "link": "https://www.amazon.com.br/dp/B08G499YKV?aod=1&psc=1",
-      "vendedor": {
-        "nome": "Amazon.com.br",
-        "tipo": "loja",
-        "nota": null,
-        "avaliacoes": null,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "Amazon",
       "nome": "Memoria DDR4 3200 16GB P/notebook Kingston",
       "preco": 1191.15,
       "link": "https://www.amazon.com.br/dp/B0FKVJ5SWB?aod=1&psc=1",
@@ -84,7 +71,7 @@
         "nome": "BFTECH_CHAPECO",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 426,
+        "avaliacoes": 427,
         "reputacao": null
       }
     },
@@ -119,7 +106,7 @@
       "link": "https://www.buscape.com.br/search?q=mem%C3%B3ria%20notebook%2016GB%20DDR4%203200%20Samsung",
       "vendedor": null,
       "pontos": 1,
-      "obs": "Magalu bloqueia a leitura; vendedor não conferido. Regra de hoje na Livelo: 2 pts por real se vendido e entregue por Magalu e 1 pt no marketplace (campanha de 3 pts acabou ontem); contei 1, o mínimo, porque não deu para ver quem vende."
+      "obs": "Magalu bloqueia a leitura; vendedor não conferido. Regra de hoje na Livelo: 2 pts por real se vendido e entregue por Magalu e 1 pt no marketplace; contei 1, o mínimo, porque não deu para ver quem vende."
     }
   ],
   "historico": [

@@ -2,43 +2,37 @@
   "atualizado": "2026-12-22",
   "menor": {
     "loja": "Amazon",
-    "nome": "Xiaomi Robot Vacuum H50 US | Navegação Inteligente, 2 em 1 Aspira e Passa Pano, Versão US",
-    "preco": 2802.5,
+    "nome": "Xiaomi Robot Vacuum H50 US (110V)",
+    "preco": 2849.05,
     "link": "https://www.amazon.com.br/dp/B0H12R1NB6?aod=1&psc=1",
     "vendedor": {
-      "nome": "BRASIL-VENDAS.",
+      "nome": "Storefacil",
       "tipo": "parceiro",
-      "nota": 5,
-      "avaliacoes": 795,
+      "nota": 4.5,
+      "avaliacoes": 638,
       "reputacao": null
     }
   },
-  "qtdOfertas": 2,
-  "naoConferidas": [],
+  "qtdOfertas": 1,
+  "naoConferidas": [
+    {
+      "loja": "Magazine Luiza",
+      "nome": "Robô Aspirador Xiaomi H50 10000pa Lançamento 2026 110v",
+      "preco": 3386.75,
+      "link": "https://www.buscape.com.br/search?q=Xiaomi%20Robot%20Vacuum%20H50%20110V"
+    }
+  ],
   "ofertas": [
     {
       "loja": "Amazon",
-      "nome": "Xiaomi Robot Vacuum H50 US | Navegação Inteligente, 2 em 1 Aspira e Passa Pano, Versão US",
-      "preco": 2802.5,
-      "link": "https://www.amazon.com.br/dp/B0H12R1NB6?aod=1&psc=1",
-      "vendedor": {
-        "nome": "BRASIL-VENDAS.",
-        "tipo": "parceiro",
-        "nota": 5,
-        "avaliacoes": 795,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "Amazon",
-      "nome": "Xiaomi Robot Vacuum H50 US | Navegação Inteligente, 2 em 1 Aspira e Passa Pano, Versão US",
+      "nome": "Xiaomi Robot Vacuum H50 US (110V)",
       "preco": 2849.05,
       "link": "https://www.amazon.com.br/dp/B0H12R1NB6?aod=1&psc=1",
       "vendedor": {
         "nome": "Storefacil",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 637,
+        "avaliacoes": 638,
         "reputacao": null
       }
     }
@@ -200,22 +194,22 @@
     },
     {
       "d": "2026-12-22",
-      "p": 2802.5,
+      "p": 2849.05,
       "l": "Amazon",
       "lojas": 1,
-      "m": 2802.5
+      "m": 2849.05
     }
   ],
   "meses": [],
   "livelo": [
     {
       "loja": "Magalu",
-      "nome": "Robô Aspirador Xiaomi Robot Vacuum H50 (verificar voltagem 110V)",
-      "preco": null,
-      "link": "https://www.magazineluiza.com.br/busca/xiaomi+robot+vacuum+h50/",
+      "nome": "Robô Aspirador Xiaomi H50 10000pa Lançamento 2026 110v",
+      "preco": 3386.75,
+      "link": "https://www.buscape.com.br/search?q=Xiaomi%20Robot%20Vacuum%20H50%20110V",
       "vendedor": null,
       "pontos": 1,
-      "obs": "Magalu bloqueia a leitura. Hoje o Buscapé só mostrou o H50 220V na Magalu (R$ 3.415,25 ontem), que não serve; sem preço 110V confirmado. Regra de hoje: 2 pts se vendido e entregue por Magalu, 1 no marketplace."
+      "obs": "Magalu bloqueia a leitura; vendedor não conferido. Preço visto no Buscapé (H50 110V). Regra hoje na Livelo: 2 pts por real se vendido e entregue por Magalu, 1 pt no marketplace; contei 1, o mínimo."
     }
   ]
 }

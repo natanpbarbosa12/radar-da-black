@@ -45,20 +45,7 @@
         "nome": "zShops",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 2121,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "Amazon",
-      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000",
-      "preco": 730.55,
-      "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
-      "vendedor": {
-        "nome": "TP-Link Loja oficial",
-        "tipo": "parceiro",
-        "nota": 4.5,
-        "avaliacoes": 1147,
+        "avaliacoes": 2127,
         "reputacao": null
       }
     },
@@ -71,7 +58,7 @@
         "nome": "TNTinfoLoja",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 9158,
+        "avaliacoes": 9161,
         "reputacao": null
       }
     },
@@ -89,10 +76,23 @@
       }
     },
     {
-      "loja": "KaBuM!",
-      "nome": "Roteador TP-Link Deco X50, AX3000, WiFi 6 - Deco X50(2-pack)",
-      "preco": 989.9,
-      "link": "https://www.kabum.com.br/produto/377589",
+      "loja": "Amazon",
+      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000",
+      "preco": 1054.49,
+      "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
+      "vendedor": {
+        "nome": "TP-Link Loja oficial",
+        "tipo": "parceiro",
+        "nota": 4.5,
+        "avaliacoes": 1147,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000",
+      "preco": 1099.89,
+      "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
       "vendedor": {
         "nome": "KaBuM!",
         "tipo": "loja",
@@ -106,11 +106,11 @@
     {
       "loja": "Kabum",
       "nome": "Roteador TP-Link Deco X50, AX3000, WiFi 6 - Deco X50(2-pack)",
-      "preco": 989.9,
+      "preco": 1388.78,
       "link": "https://www.kabum.com.br/produto/377589",
       "vendedor": "KaBuM!",
       "pontos": 1,
-      "obs": "Vendido e entregue por KaBuM!. R$ 1.099,89 cheio, 10% off à vista no PIX."
+      "obs": "Vendido e entregue por KaBuM!. Página mostra R$ 1.388,78 (já com 10% off à vista no PIX)."
     },
     {
       "loja": "Magalu",
@@ -119,7 +119,7 @@
       "link": "https://www.buscape.com.br/search?q=TP-Link%20Deco%20X50%202%20unidades",
       "vendedor": null,
       "pontos": 1,
-      "obs": "Magalu bloqueia a leitura; vendedor não conferido. Regra de hoje na Livelo: 2 pts por real se vendido e entregue por Magalu e 1 pt no marketplace (campanha de 3 pts acabou ontem); contei 1, o mínimo, porque não deu para ver quem vende."
+      "obs": "Magalu bloqueia a leitura; vendedor não conferido. Regra de hoje na Livelo: 2 pts por real se vendido e entregue por Magalu e 1 pt no marketplace; contei 1, o mínimo, porque não deu para ver quem vende."
     }
   ],
   "historico": [
@@ -478,7 +478,7 @@
       "p": 605.2,
       "l": "Amazon",
       "lojas": 2,
-      "m": 797.55
+      "m": 996.99
     }
   ],
   "mesesFonte": "Buscapé/Zoom (Deco X50, 1 unidade x2)",
