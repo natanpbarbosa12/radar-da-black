@@ -1,9 +1,9 @@
 {
-  "atualizado": "2026-12-21",
+  "atualizado": "2026-12-22",
   "menor": {
     "loja": "Amazon",
     "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000",
-    "preco": 605.19,
+    "preco": 605.2,
     "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
     "vendedor": {
       "nome": "Amazon.com.br",
@@ -26,7 +26,7 @@
     {
       "loja": "Amazon",
       "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000",
-      "preco": 605.19,
+      "preco": 605.2,
       "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
       "vendedor": {
         "nome": "Amazon.com.br",
@@ -71,7 +71,7 @@
         "nome": "TNTinfoLoja",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 9157,
+        "avaliacoes": 9158,
         "reputacao": null
       }
     },
@@ -118,8 +118,8 @@
       "preco": 1389.38,
       "link": "https://www.buscape.com.br/search?q=TP-Link%20Deco%20X50%202%20unidades",
       "vendedor": null,
-      "pontos": 2,
-      "obs": "Vendedor não conferido (Magalu bloqueia a leitura). Campanha 18 a 21/12 (último dia hoje): 3 pts se vendido e entregue por Magalu, 2 no marketplace; contei 2."
+      "pontos": 1,
+      "obs": "Magalu bloqueia a leitura; vendedor não conferido. Regra de hoje na Livelo: 2 pts por real se vendido e entregue por Magalu e 1 pt no marketplace (campanha de 3 pts acabou ontem); contei 1, o mínimo, porque não deu para ver quem vende."
     }
   ],
   "historico": [
@@ -469,6 +469,13 @@
     {
       "d": "2026-12-21",
       "p": 605.19,
+      "l": "Amazon",
+      "lojas": 2,
+      "m": 797.55
+    },
+    {
+      "d": "2026-12-22",
+      "p": 605.2,
       "l": "Amazon",
       "lojas": 2,
       "m": 797.55

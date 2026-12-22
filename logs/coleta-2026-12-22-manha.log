@@ -1,0 +1,21 @@
+Coleta 2026-12-22 (manhã) — Radar da Black
+gerar.mjs terminou com "Página atualizada". npm ci e Chromium instalados; abrir.mjs funcionou (Amazon, KaBuM!, Livelo, Buscapé).
+
+Preços (menor de hoje, loja, diferença para a coleta de ontem à noite):
+- SSD Kingston NV3 500GB: R$ 669,74 (Amazon, Top System Informática 5,0/1179). Igual a ontem. 9 ofertas válidas. A própria Amazon agora vende a R$ 690,00 (ontem R$ 712,00).
+- Memória 16GB DDR4: R$ 755,25 (Amazon, BM INFO 4,5/153, Samsung). Igual a ontem. 6 ofertas válidas.
+- TP-Link Deco X50 (2 un.): R$ 605,20 (Amazon, vendida e entregue pela Amazon). +R$ 0,01 em relação a ontem. 7 ofertas válidas.
+- Xiaomi H50 (US): R$ 2.802,50 (Amazon, BRASIL-VENDAS. 5,0/795). Igual a ontem. 2 ofertas válidas.
+
+Livelo: em promoção hoje — Fast Shop até 3 pts/real (selecionados; 2 nos demais), 21 a 23/12, cupom LIVELO; Electrolux 3 pts (Clube) / 2 pts, 21 a 22/12; Carrefour (nova) 4 pts (Clube) / 2 pts, só hoje 22/12, cupom LIVELO. Magalu voltou ao normal (2 pts entregue por Magalu, 1 no marketplace; a promoção de 3 pts acabou ontem). Demais lojas sem mudança (Kabum 1, Casas Bahia 1, Ponto 1, Extra 1, Mercado Livre 0,5, Midea 1, Gazin 2, Camicado 2).
+Bônus de transferência: nenhuma campanha ativa da Livelo para Smiles, Azul e LATAM. Passageiro de Primeira: última campanha Azul (até 100%) acabou há ~17 dias e LATAM (27%) há ~27 dias. Seguem inativos.
+
+Vendedores descartados:
+- SSD: CENTERSHOPSBC 712,40 (nota 3,5), CK INFO 730,55 (26 aval.), Terabyte Oficial 811,45 (69 aval.).
+- Memória: GALUDO STORE 955,65 (nota 5 mas só 2 avaliações do produto/vendedor novo, 7 aval. na coleta anterior), Amazon Global 880,60 e nvtek 1.388,55 / Dinan LLC 3.007,71 (importação). Eletrônica Santana (R$ 1.702,39, buy box) sem nota visível.
+- Mesh: Magalu. na Amazon 683,15 (nota 3,5), Zoing-SP 1.148,32 (34 aval.), Bits e Bytes 1.550,95 (nota 3,5).
+- Robô: PACMAGAZZINE 2.736,00 (40 aval.), KAIO IMPORTS 2.850,00 (59 aval.), REVENDA XIAOMI - DIGITAL HOUSE 3.039,05 (30 aval.), MR IMPORTAÇÃO 3.419,90 (nota 3; inclui o bivolt B0GYW68HVQ, vendedor identificado).
+
+Não conferidas (Magalu, preços vistos no Buscapé): SSD 694,41/699,71; Memória 742,50; Mesh 1.389,38. Robô: sem item (Magalu só mostra H50 220V).
+
+Falhas: Magalu e Mercado Livre bloqueiam leitura; Fast Shop, Webcontinental, loja TP-Link e loja Xiaomi não foram reabertas hoje (sem leitura útil nas coletas anteriores). livelo.com.br/transferir-pontos retorna 404, Azul e LATAM Pass dão 403 (Access Denied) e Smiles não mostra campanha de bônus: os bônus foram checados só pelo Passageiro de Primeira (sem confirmação nos sites oficiais). Preço da KaBuM! no mesh (R$ 989,90) mantido: a página mostra R$ 1.099,89 cheio com 10% off à vista no Pix, mas o valor com desconto não aparece no texto lido.

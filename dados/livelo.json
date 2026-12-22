@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-21",
+  "atualizado": "2026-12-22",
   "lojas": [
     {
       "clube": 1,
@@ -14,9 +14,9 @@
       "clube": 2,
       "loja": "Magalu",
       "normal": 2,
-      "pontos": 3,
-      "promocao": true,
-      "regra": "Campanha de 18 a 21/12/2026: 3 pontos por real em produtos vendidos e entregues por Magalu e 2 pontos por real no marketplace. Normal: 2 pts. Pontos em até 30 dias corridos da entrega. Não pontuam frete, cupom, gift card e vale-compra; PJ; compras fora do hotsite.",
+      "pontos": 2,
+      "promocao": false,
+      "regra": "Ganhe 2 pontos por real na compra de produtos vendidos e entregues por Magalu e 1 ponto por real na compra de produtos via marketplace. Não acumulam: embalagens para presente, frete, cupom de desconto, gift card, vale-compra, pedidos de pessoa jurídica e compras fora do hotsite. Pontos em até 30 dias da entrega.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/magalu/MZL"
     },
     {
@@ -102,11 +102,11 @@
     },
     {
       "loja": "Carrefour",
-      "pontos": 1,
+      "pontos": 2,
       "normal": 1,
-      "clube": 1,
-      "promocao": false,
-      "regra": "1 ponto por real. Use o cupom LIVELO. Não vale para gift card, vale-presente e vale-compra. A campanha de 4 pts (só em 16/11) terminou.",
+      "clube": 4,
+      "promocao": true,
+      "regra": "Campanha de dezembro válida em 22/12/2026: 4 pontos por real para assinantes do Clube Livelo e 2 pontos por real para os demais clientes. Use o cupom LIVELO no carrinho. Gift card não pontua. Fora da campanha: 1 ponto por real. Pontos em até 30 dias do recebimento.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/carrefour-shopping/CRF"
     }
   ],
