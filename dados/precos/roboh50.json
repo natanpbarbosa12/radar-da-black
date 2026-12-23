@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-22",
+  "atualizado": "2026-12-23",
   "menor": {
     "loja": "Amazon",
     "nome": "Xiaomi Robot Vacuum H50 US (110V)",
@@ -15,6 +15,12 @@
   },
   "qtdOfertas": 1,
   "naoConferidas": [
+    {
+      "loja": "Magazine Luiza",
+      "nome": "Robô Aspirador Xiaomi H50 10000pa Lançamento 2026 110v",
+      "preco": 3249,
+      "link": "https://www.buscape.com.br/search?q=Xiaomi%20Robot%20Vacuum%20H50%20110V"
+    },
     {
       "loja": "Magazine Luiza",
       "nome": "Robô Aspirador Xiaomi H50 10000pa Lançamento 2026 110v",
@@ -198,6 +204,13 @@
       "l": "Amazon",
       "lojas": 1,
       "m": 2849.05
+    },
+    {
+      "d": "2026-12-23",
+      "p": 2849.05,
+      "l": "Amazon",
+      "lojas": 1,
+      "m": 2849.05
     }
   ],
   "meses": [],
@@ -205,7 +218,7 @@
     {
       "loja": "Magalu",
       "nome": "Robô Aspirador Xiaomi H50 10000pa Lançamento 2026 110v",
-      "preco": 3386.75,
+      "preco": 3249,
       "link": "https://www.buscape.com.br/search?q=Xiaomi%20Robot%20Vacuum%20H50%20110V",
       "vendedor": null,
       "pontos": 1,
