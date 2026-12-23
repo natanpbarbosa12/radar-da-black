@@ -45,6 +45,19 @@
     {
       "loja": "Amazon",
       "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
+      "preco": 692.55,
+      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
+      "vendedor": {
+        "nome": "GPrime Games",
+        "tipo": "parceiro",
+        "nota": 5,
+        "avaliacoes": 1102,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
       "preco": 730.55,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
@@ -64,20 +77,7 @@
         "nome": "Mega Byte Magazine",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 8176,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "Amazon",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 - SNV3S/500G",
-      "preco": 759.9,
-      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
-      "vendedor": {
-        "nome": "Speed Comércio",
-        "tipo": "parceiro",
-        "nota": 4,
-        "avaliacoes": 623,
+        "avaliacoes": 8181,
         "reputacao": null
       }
     },
