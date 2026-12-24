@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-23",
+  "atualizado": "2026-12-24",
   "menor": {
     "loja": "Amazon",
     "nome": "Samsung SODIMM 16GB PC4 3200 DDR4 1Rx8 M471A2G43AB2-CWE",
@@ -9,11 +9,11 @@
       "nome": "BM INFO",
       "tipo": "parceiro",
       "nota": 4.5,
-      "avaliacoes": 153,
+      "avaliacoes": 154,
       "reputacao": null
     }
   },
-  "qtdOfertas": 5,
+  "qtdOfertas": 4,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -32,7 +32,7 @@
         "nome": "BM INFO",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 153,
+        "avaliacoes": 154,
         "reputacao": null
       }
     },
@@ -71,20 +71,7 @@
         "nome": "BFTECH_CHAPECO",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 427,
-        "reputacao": null
-      }
-    },
-    {
-      "loja": "Amazon",
-      "nome": "Memoria DDR4 3200 16GB P/notebook Kingston",
-      "preco": 1340.73,
-      "link": "https://www.amazon.com.br/dp/B0FKVJ5SWB?aod=1&psc=1",
-      "vendedor": {
-        "nome": "Offcomp Informática",
-        "tipo": "parceiro",
-        "nota": 4.5,
-        "avaliacoes": 135,
+        "avaliacoes": 428,
         "reputacao": null
       }
     }
@@ -469,6 +456,13 @@
     },
     {
       "d": "2026-12-23",
+      "p": 755.25,
+      "l": "Amazon",
+      "lojas": 2,
+      "m": 841.54
+    },
+    {
+      "d": "2026-12-24",
       "p": 755.25,
       "l": "Amazon",
       "lojas": 2,
