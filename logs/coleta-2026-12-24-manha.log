@@ -1,0 +1,20 @@
+Coleta 2026-12-24 (manhã) — Radar da Black
+gerar.mjs terminou com "Página atualizada". npm ci e Chromium instalados; abrir.mjs funcionou (Amazon parcialmente, KaBuM!, Buscapé, Livelo).
+
+Preços (menor de hoje, loja, diferença para ontem à noite):
+- SSD Kingston NV3 500GB: R$ 669,74 (Amazon, Top System Informática 5,0/1179). Igual. 8 ofertas válidas (entrou JLS Eletrônicos 805,60, 4,5/2687, fora do top 6).
+- Memória 16GB DDR4: NÃO ATUALIZADA. A Amazon (B0B86KG3JG e B0FKVJ5SWB) só mostrou a tela "Continuar comprando" em todas as tentativas, então não deu para conferir ofertas e vendedores. Arquivo deixado como estava (dado de 23/12: R$ 755,25 Amazon/BM INFO). KaBuM! confirmado hoje: Kometa 927,83 e Net Alfa 955,19 (iguais).
+- TP-Link Deco X50 (2 un.): R$ 605,19 (Amazon, vendida e entregue pela Amazon). Diferença de R$ 0,01. 7 ofertas válidas.
+- Xiaomi H50 (US): SEM OFERTA VÁLIDA hoje. Amazon US R$ 2.655,55 (vendedor da caixa de compra não mostrado), PACMAGAZZINE 2.717,00 (40 aval.), DIGITAL HOUSE 2.944,05 (30 aval.), MR IMPORTAÇÃO 3.419,90 (nota 3). Bivolt B0GYW68HVQ: 3.419,90 sem vendedor visível.
+
+Livelo: nenhuma loja em promoção hoje. Fast Shop voltou a até 2 pts/real (campanha de 3 pts acabou em 23/12). Magalu 2 pts (vendido e entregue por Magalu) / 1 no marketplace; Kabum 1; Casas Bahia 1; Ponto 1; Extra 1; Mercado Livre 0,5; Electrolux 1; Midea 1; Gazin 2; Camicado 2; Carrefour 1.
+Bônus de transferência: nenhuma campanha ativa confirmada para Smiles, Azul e LATAM (busca na web só achou ofertas encerradas; Azul até 100% acabou em 04/12). Sites oficiais bloqueiam (LATAM 403).
+
+Vendedores descartados:
+- SSD: BPS Oficial 692,55 (15 aval.), CENTERSHOPSBC 712,40 (nota 3,5), CK INFO 730,55 (26 aval.), Terabyte Oficial 811,45 (69 aval.), caixa de compra Amazon 683,05 (vendedor não visível), OFFCOMP na KaBuM! (nota 3,6, ontem).
+- Mesh: Magalu. na Amazon 683,15 (nota 3,5), Zoing-SP 1.148,32 (34 aval.), Bits e Bytes 1.550,95 (nota 3,5).
+- Robô: PACMAGAZZINE (40 aval.), DIGITAL HOUSE (30 aval.), MR IMPORTAÇÃO (nota 3), caixa de compra Amazon 2.655,55 (vendedor não visível; ontem era Storefacil com 96 aval.).
+
+Não conferidas (Magalu, preços do Buscapé): SSD 694,41/699,71; Memória 742,50; Mesh 1.389,38; Robô H50 110V 3.249,00/3.324,05.
+
+Falhas: Amazon da memória RAM bloqueada (ram.json não atualizado). Magalu e Mercado Livre bloqueiam leitura. Fast Shop, Webcontinental e loja TP-Link: busca deu 404, sem ofertas. Smiles/Azul/LATAM Pass: sem acesso confiável aos sites oficiais.

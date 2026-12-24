@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-23",
+  "atualizado": "2026-12-24",
   "lojas": [
     {
       "clube": 1,
@@ -50,9 +50,9 @@
       "clube": 2,
       "loja": "Fast Shop",
       "normal": 2,
-      "pontos": 3,
-      "promocao": true,
-      "regra": "Campanha de 21 a 23/12/2026 com cupom LIVELO: até 3 pontos por real em produtos selecionados, 2 nos demais vendidos e entregues pela Fast Shop e 1 no marketplace. Pontos em até 30 dias após o recebimento.",
+      "pontos": 2,
+      "promocao": false,
+      "regra": "Até 2 pontos por real com o cupom LIVELO, nos produtos vendidos e entregues pela Fast Shop (1 no marketplace). A campanha de até 3 pontos de 21 a 23/12 terminou. Pontos em até 30 dias após o recebimento.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/fast-shop/FST"
     },
     {
