@@ -1,12 +1,12 @@
 {
-  "atualizado": "2026-12-24",
+  "atualizado": "2026-12-25",
   "menor": null,
   "qtdOfertas": 0,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
       "nome": "Robô Aspirador Xiaomi H50 10000pa Lançamento 2026 110v",
-      "preco": 3249,
+      "preco": 3228.1,
       "link": "https://www.buscape.com.br/search?q=Xiaomi%20Robot%20Vacuum%20H50%20110V"
     },
     {
@@ -185,7 +185,7 @@
     {
       "loja": "Magalu",
       "nome": "Robô Aspirador Xiaomi H50 10000pa Lançamento 2026 110v",
-      "preco": 3249,
+      "preco": 3228.1,
       "link": "https://www.buscape.com.br/search?q=Xiaomi%20Robot%20Vacuum%20H50%20110V",
       "vendedor": null,
       "pontos": 1,
