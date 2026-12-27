@@ -5,15 +5,15 @@
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
-      "nome": "Robô Aspirador Xiaomi H50 10000pa Lançamento 2026 110v",
-      "preco": 3228.1,
-      "link": "https://www.buscape.com.br/search?q=Xiaomi%20Robot%20Vacuum%20H50%20110V"
-    },
-    {
-      "loja": "Magazine Luiza",
       "nome": "Robô Aspirador H50 Xiaomi Base Autolimpeza 10000pa 127v Branco",
       "preco": 3315.5,
       "link": "https://www.buscape.com.br/search?q=Xiaomi%20Robot%20Vacuum%20H50%20127V"
+    },
+    {
+      "loja": "Magazine Luiza",
+      "nome": "Robô Aspirador Xiaomi H50 10000pa Lançamento 2026 110v",
+      "preco": 3462.75,
+      "link": "https://www.buscape.com.br/search?q=Xiaomi%20Robot%20Vacuum%20H50%20110V"
     }
   ],
   "ofertas": [],
@@ -184,9 +184,9 @@
   "livelo": [
     {
       "loja": "Magalu",
-      "nome": "Robô Aspirador Xiaomi H50 10000pa Lançamento 2026 110v",
-      "preco": 3228.1,
-      "link": "https://www.buscape.com.br/search?q=Xiaomi%20Robot%20Vacuum%20H50%20110V",
+      "nome": "Robô Aspirador H50 Xiaomi Base Autolimpeza 10000pa 127v Branco",
+      "preco": 3315.5,
+      "link": "https://www.buscape.com.br/search?q=Xiaomi%20Robot%20Vacuum%20H50%20127V",
       "vendedor": null,
       "pontos": 1,
       "obs": "Magalu bloqueia a leitura; vendedor não conferido. Preço visto no Buscapé (H50 110V). Regra hoje na Livelo: 2 pts por real se vendido e entregue por Magalu, 1 pt no marketplace; contei 1, o mínimo."
