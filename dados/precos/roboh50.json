@@ -1,8 +1,15 @@
 {
-  "atualizado": "2026-12-28",
+  "atualizado": "2026-12-29",
   "menor": null,
   "qtdOfertas": 0,
-  "naoConferidas": [],
+  "naoConferidas": [
+    {
+      "loja": "Magazine Luiza",
+      "nome": "Robô Aspirador H50 Xiaomi Base Autolimpeza 10000pa 127v Branco",
+      "preco": 3229.99,
+      "link": "https://www.buscape.com.br/search?q=Xiaomi%20Robot%20Vacuum%20H50%20127V"
+    }
+  ],
   "ofertas": [],
   "historico": [
     {
@@ -172,11 +179,11 @@
     {
       "loja": "Magalu",
       "nome": "Robô Aspirador Xiaomi H50 (110V/127V)",
-      "preco": null,
+      "preco": 3229.99,
       "link": "https://www.buscape.com.br/search?q=Xiaomi%20Robot%20Vacuum%20H50%20127V",
       "vendedor": null,
       "pontos": 1,
-      "obs": "Hoje o Buscapé só trouxe H50 220V/Pro na Magalu (recusados); sem preço do 110V/127V. Magalu bloqueia a leitura. Regra: 2 pts por real se vendido e entregue por Magalu, 1 pt no marketplace."
+      "obs": "Buscapé mostra H50 127V (não Pro) na Magalu por R$ 3.229,99; Magalu bloqueia a leitura, vendedor não conferido. Regra: 2 pts por real se vendido e entregue por Magalu, 1 pt no marketplace."
     }
   ]
 }
