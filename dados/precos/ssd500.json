@@ -51,7 +51,7 @@
         "nome": "GPrime Games",
         "tipo": "parceiro",
         "nota": 5,
-        "avaliacoes": 1108,
+        "avaliacoes": 1109,
         "reputacao": null
       }
     },
@@ -77,7 +77,7 @@
         "nome": "Mega Byte Magazine",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 8201,
+        "avaliacoes": 8204,
         "reputacao": null
       }
     },
@@ -89,8 +89,8 @@
       "vendedor": {
         "nome": "KaBuM!",
         "tipo": "loja",
-        "nota": null,
-        "avaliacoes": null,
+        "nota": 4,
+        "avaliacoes": 2013,
         "reputacao": null
       }
     },
