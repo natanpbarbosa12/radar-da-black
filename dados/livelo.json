@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-29",
+  "atualizado": "2026-12-30",
   "lojas": [
     {
       "clube": 1,
@@ -112,7 +112,15 @@
   ],
   "obs": "A Amazon não dá pontos Livelo nas compras (só é parceira para trocar pontos).",
   "smiles": {
-    "ativa": false
+    "ativa": true,
+    "bonus": 80,
+    "titulo": "Até 80% de bônus na transferência Livelo → Smiles. Válido até 23h59 de 30/12/2026 (última chance do ano; prorrogada)",
+    "regras": [
+      "Bônus de até 80%: o percentual maior vale para assinantes do Clube Smiles/Clube Livelo; demais clientes recebem menos",
+      "Cadastre-se na página da promoção antes de transferir",
+      "Termina hoje, 30/12, às 23h59"
+    ],
+    "cadastro": "https://www.smiles.com.br/mfe/promocao/livelo"
   },
   "azul": {
     "ativa": false

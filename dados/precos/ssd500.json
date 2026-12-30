@@ -1,8 +1,8 @@
 {
-  "atualizado": "2026-12-29",
+  "atualizado": "2026-12-30",
   "menor": {
     "loja": "Amazon",
-    "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
+    "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 SNV3S/500G",
     "preco": 688.74,
     "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
     "vendedor": {
@@ -13,7 +13,7 @@
       "reputacao": null
     }
   },
-  "qtdOfertas": 7,
+  "qtdOfertas": 8,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -31,7 +31,7 @@
   "ofertas": [
     {
       "loja": "Amazon",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 SNV3S/500G",
       "preco": 688.74,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
@@ -44,20 +44,20 @@
     },
     {
       "loja": "Amazon",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 SNV3S/500G",
       "preco": 692.55,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
         "nome": "GPrime Games",
         "tipo": "parceiro",
         "nota": 5,
-        "avaliacoes": 1109,
+        "avaliacoes": 1111,
         "reputacao": null
       }
     },
     {
       "loja": "Amazon",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 SNV3S/500G",
       "preco": 730.55,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
@@ -70,40 +70,40 @@
     },
     {
       "loja": "Amazon",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 SNV3S/500G",
       "preco": 759.9,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
         "nome": "Mega Byte Magazine",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 8204,
+        "avaliacoes": 8210,
         "reputacao": null
       }
     },
     {
       "loja": "KaBuM!",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 SNV3S/500G",
       "preco": 775.99,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
         "nome": "KaBuM!",
         "tipo": "loja",
         "nota": 4,
-        "avaliacoes": 2013,
+        "avaliacoes": 2017,
         "reputacao": null
       }
     },
     {
       "loja": "Amazon",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe SNV3S/500G",
-      "preco": 805.6,
+      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 SNV3S/500G",
+      "preco": 787.55,
       "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
       "vendedor": {
-        "nome": "JLS Eletrônicos",
+        "nome": "Wolf System Informática",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 2688,
+        "avaliacoes": 497,
         "reputacao": null
       }
     }
@@ -530,6 +530,13 @@
     },
     {
       "d": "2026-12-29",
+      "p": 688.74,
+      "l": "Amazon",
+      "lojas": 2,
+      "m": 732.37
+    },
+    {
+      "d": "2026-12-30",
       "p": 688.74,
       "l": "Amazon",
       "lojas": 2,
