@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-30",
+  "atualizado": "2026-12-31",
   "lojas": [
     {
       "clube": 1,
@@ -50,9 +50,9 @@
       "clube": 2,
       "loja": "Fast Shop",
       "normal": 2,
-      "pontos": 3,
-      "promocao": true,
-      "regra": "Campanha válida de 28 a 30/12/2026: até 3 pontos por real em produtos selecionados; 2 pontos por real nos demais vendidos e entregues pela Fast Shop; 1 ponto por real no marketplace. Usar o cupom LIVELO.",
+      "pontos": 2,
+      "promocao": false,
+      "regra": "Até 2 pontos por real com o cupom LIVELO colado no carrinho; a campanha de 3 pontos por real (28 a 30/12) terminou. Créditos em até 30 dias após o recebimento. Consulte o regulamento.",
       "link": "https://www.livelo.com.br/juntar-pontos/parceiros/fast-shop/FST"
     },
     {
@@ -112,15 +112,7 @@
   ],
   "obs": "A Amazon não dá pontos Livelo nas compras (só é parceira para trocar pontos).",
   "smiles": {
-    "ativa": true,
-    "bonus": 80,
-    "titulo": "Até 80% de bônus na transferência Livelo → Smiles. Válido até 23h59 de 30/12/2026 (última chance do ano; prorrogada)",
-    "regras": [
-      "Bônus de até 80%: o percentual maior vale para assinantes do Clube Smiles/Clube Livelo; demais clientes recebem menos",
-      "Cadastre-se na página da promoção antes de transferir",
-      "Termina hoje, 30/12, às 23h59"
-    ],
-    "cadastro": "https://www.smiles.com.br/mfe/promocao/livelo"
+    "ativa": false
   },
   "azul": {
     "ativa": false
