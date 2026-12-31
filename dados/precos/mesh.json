@@ -9,11 +9,11 @@
       "nome": "zShops",
       "tipo": "parceiro",
       "nota": 4.5,
-      "avaliacoes": 557,
+      "avaliacoes": 560,
       "reputacao": null
     }
   },
-  "qtdOfertas": 7,
+  "qtdOfertas": 6,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -32,7 +32,7 @@
         "nome": "zShops",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 557,
+        "avaliacoes": 560,
         "reputacao": null
       }
     },
@@ -45,7 +45,7 @@
         "nome": "TNTinfoLoja",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 9202,
+        "avaliacoes": 9205,
         "reputacao": null
       }
     },
@@ -84,7 +84,7 @@
         "nome": "TP-Link Loja oficial",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 1153,
+        "avaliacoes": 1154,
         "reputacao": null
       }
     },
