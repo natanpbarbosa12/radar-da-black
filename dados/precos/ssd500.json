@@ -1,19 +1,19 @@
 {
-  "atualizado": "2026-12-31",
+  "atualizado": "2027-01-01",
   "menor": {
     "loja": "Amazon",
     "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 SNV3S/500G",
-    "preco": 683.05,
+    "preco": 688.74,
     "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
     "vendedor": {
-      "nome": "magazine ttnt",
+      "nome": "Top System Informática",
       "tipo": "parceiro",
-      "nota": 4,
-      "avaliacoes": 223,
+      "nota": 5,
+      "avaliacoes": 1179,
       "reputacao": null
     }
   },
-  "qtdOfertas": 8,
+  "qtdOfertas": 7,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -29,19 +29,6 @@
     }
   ],
   "ofertas": [
-    {
-      "loja": "Amazon",
-      "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 SNV3S/500G",
-      "preco": 683.05,
-      "link": "https://www.amazon.com.br/dp/B0DBR9RZLV?aod=1&psc=1",
-      "vendedor": {
-        "nome": "magazine ttnt",
-        "tipo": "parceiro",
-        "nota": 4,
-        "avaliacoes": 223,
-        "reputacao": null
-      }
-    },
     {
       "loja": "Amazon",
       "nome": "SSD Kingston NV3 500GB M.2 2280 NVMe Gen4 SNV3S/500G",
@@ -106,17 +93,30 @@
         "avaliacoes": 497,
         "reputacao": null
       }
+    },
+    {
+      "loja": "KaBuM!",
+      "nome": "SSD Kingston NV3, 500GB, M.2 2280, PCIe 4.0 x4, NVMe - SNV3S/500G",
+      "preco": 799.99,
+      "link": "https://www.kabum.com.br/produto/621161",
+      "vendedor": {
+        "nome": "KaBuM!",
+        "tipo": "loja",
+        "nota": null,
+        "avaliacoes": null,
+        "reputacao": null
+      }
     }
   ],
   "livelo": [
     {
       "loja": "Kabum",
       "nome": "SSD Kingston NV3, 500GB, M.2 2280, PCIe 4.0 x4, NVMe - SNV3S/500G",
-      "preco": 899.99,
+      "preco": 799.99,
       "link": "https://www.kabum.com.br/produto/621161",
       "vendedor": "KaBuM!",
       "pontos": 1,
-      "obs": "Vendido e entregue por KaBuM!. Página mostra R$ 899,99 à vista no PIX (10x R$ 79,99). Nota 4,9 (309 avaliações) do produto. Na Amazon a KaBuM! não aparece entre as ofertas hoje, e lá não dá pontos Livelo. O Buscapé lista KaBuM! a partir de R$ 784,38, mas não deu para conferir quem vende esses anúncios."
+      "obs": "Vendido e entregue por KaBuM!. Página mostra R$ 899,99 riscado e R$ 799,99 à vista no PIX (10x R$ 79,99): usei 799,99. Nota 4,9 (309 avaliações) do produto. O Buscapé lista KaBuM! a partir de R$ 784,38, mas não deu para conferir quem vende esse anúncio."
     },
     {
       "loja": "Magalu",
@@ -548,6 +548,13 @@
       "l": "Amazon",
       "lojas": 2,
       "m": 791.52
+    },
+    {
+      "d": "2027-01-01",
+      "p": 688.74,
+      "l": "Amazon",
+      "lojas": 2,
+      "m": 744.37
     }
   ],
   "mesesFonte": "Amazon (gráfico do Keepa, lido ponto a ponto)",

@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-31",
+  "atualizado": "2027-01-01",
   "menor": {
     "loja": "Amazon",
     "nome": "TP-Link Deco X50 (2 un.) Roteador Mesh Wi-Fi 6 AX3000",
@@ -9,7 +9,7 @@
       "nome": "zShops",
       "tipo": "parceiro",
       "nota": 4.5,
-      "avaliacoes": 560,
+      "avaliacoes": 559,
       "reputacao": null
     }
   },
@@ -32,7 +32,7 @@
         "nome": "zShops",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 560,
+        "avaliacoes": 559,
         "reputacao": null
       }
     },
@@ -45,7 +45,7 @@
         "nome": "TNTinfoLoja",
         "tipo": "parceiro",
         "nota": 4.5,
-        "avaliacoes": 9205,
+        "avaliacoes": 9206,
         "reputacao": null
       }
     },
@@ -82,9 +82,9 @@
       "link": "https://www.amazon.com.br/dp/B0D4ZLWZBW?aod=1&psc=1",
       "vendedor": {
         "nome": "TP-Link Loja oficial",
-        "tipo": "parceiro",
-        "nota": 4.5,
-        "avaliacoes": 1154,
+        "tipo": "loja",
+        "nota": null,
+        "avaliacoes": null,
         "reputacao": null
       }
     },
@@ -538,6 +538,13 @@
     },
     {
       "d": "2026-12-31",
+      "p": 702.05,
+      "l": "Amazon",
+      "lojas": 2,
+      "m": 900.97
+    },
+    {
+      "d": "2027-01-01",
       "p": 702.05,
       "l": "Amazon",
       "lojas": 2,

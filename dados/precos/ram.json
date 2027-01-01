@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-31",
+  "atualizado": "2027-01-01",
   "menor": {
     "loja": "KaBuM!",
     "nome": "Memória Notebook Kingston 16GB DDR4 3200 MHz 1,2v SODIMM - KVR32S22S8/16",
@@ -18,7 +18,7 @@
     {
       "loja": "Magazine Luiza",
       "nome": "Memória Notebook Kingston Fury Impact 16GB DDR4 3200 Mhz",
-      "preco": 1116.9,
+      "preco": 982.87,
       "link": "https://www.buscape.com.br/search?q=mem%C3%B3ria%20notebook%2016GB%20DDR4%203200%20Kingston"
     }
   ],
@@ -76,11 +76,11 @@
     {
       "loja": "Magalu",
       "nome": "Memória Notebook Kingston Fury Impact 16GB DDR4 3200 Mhz",
-      "preco": 1116.9,
+      "preco": 982.87,
       "link": "https://www.buscape.com.br/search?q=mem%C3%B3ria%20notebook%2016GB%20DDR4%203200%20Kingston",
       "vendedor": null,
       "pontos": 1,
-      "obs": "Magalu bloqueia a leitura; vendedor não conferido. A oferta de R$ 742,50 vista antes era de memória Micron (marca não aceita) e saiu. Regra: 2 pts por real se vendido e entregue por Magalu e 1 pt no marketplace; contei 1."
+      "obs": "Magalu bloqueia a leitura; vendedor não conferido. Regra: 2 pts por real se vendido e entregue por Magalu e 1 pt no marketplace; contei 1."
     }
   ],
   "historico": [
@@ -499,6 +499,13 @@
     },
     {
       "d": "2026-12-31",
+      "p": 955.19,
+      "l": "KaBuM!",
+      "lojas": 2,
+      "m": 1073.17
+    },
+    {
+      "d": "2027-01-01",
       "p": 955.19,
       "l": "KaBuM!",
       "lojas": 2,
