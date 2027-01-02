@@ -1,5 +1,5 @@
 {
-  "atualizado": "2027-01-01",
+  "atualizado": "2027-01-02",
   "menor": {
     "loja": "KaBuM!",
     "nome": "Memória Notebook Kingston 16GB DDR4 3200 MHz 1,2v SODIMM - KVR32S22S8/16",
@@ -8,12 +8,12 @@
     "vendedor": {
       "nome": "Net Alfa Computadores",
       "tipo": "parceiro",
-      "nota": 5,
+      "nota": 4.8,
       "avaliacoes": 1000,
       "reputacao": null
     }
   },
-  "qtdOfertas": 3,
+  "qtdOfertas": 6,
   "naoConferidas": [
     {
       "loja": "Magazine Luiza",
@@ -31,14 +31,40 @@
       "vendedor": {
         "nome": "Net Alfa Computadores",
         "tipo": "parceiro",
-        "nota": 5,
+        "nota": 4.8,
         "avaliacoes": 1000,
         "reputacao": null
       }
     },
     {
       "loja": "Amazon",
-      "nome": "Memoria Ddr4 3200 16gb P/notebook Kingston",
+      "nome": "Memória Notebook Kingston Fury Impact 16GB DDR4 3200 Mhz SODIMM KF432S20IB-16",
+      "preco": 1148.55,
+      "link": "https://www.amazon.com.br/dp/B097QLN123?aod=1&psc=1",
+      "vendedor": {
+        "nome": "Mundo dos Computadores 07",
+        "tipo": "parceiro",
+        "nota": 4,
+        "avaliacoes": 132,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "Memória Notebook Kingston Fury Impact 16GB DDR4 3200 Mhz SODIMM KF432S20IB-16",
+      "preco": 1187.5,
+      "link": "https://www.amazon.com.br/dp/B097QLN123?aod=1&psc=1",
+      "vendedor": {
+        "nome": "VoxTech",
+        "tipo": "parceiro",
+        "nota": 4.5,
+        "avaliacoes": 648,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "Memória Notebook Kingston 16GB DDR4 3200 MHz SODIMM (Memoria Ddr4 3200 16gb P/notebook Kingston)",
       "preco": 1191.15,
       "link": "https://www.amazon.com.br/dp/B0FKVJ5SWB?aod=1&psc=1",
       "vendedor": {
@@ -51,9 +77,22 @@
     },
     {
       "loja": "Amazon",
-      "nome": "Kingston, Memória Notebook 16GB DDR4 3200 Mhz",
-      "preco": 1702.39,
-      "link": "https://www.amazon.com.br/dp/B08G499YKV?aod=1&psc=1",
+      "nome": "Memória Notebook Kingston Fury Impact 16GB DDR4 3200 Mhz SODIMM KF432S20IB-16",
+      "preco": 1450.76,
+      "link": "https://www.amazon.com.br/dp/B097QLN123?aod=1&psc=1",
+      "vendedor": {
+        "nome": "Loja Cavuca",
+        "tipo": "parceiro",
+        "nota": 4,
+        "avaliacoes": 605,
+        "reputacao": null
+      }
+    },
+    {
+      "loja": "Amazon",
+      "nome": "Memória Notebook Kingston Fury Impact 16GB DDR4 3200 Mhz SODIMM KF432S20IB-16",
+      "preco": 1555.16,
+      "link": "https://www.amazon.com.br/dp/B097QLN123?aod=1&psc=1",
       "vendedor": {
         "nome": "Eletrônica Santana",
         "tipo": "parceiro",
@@ -510,6 +549,13 @@
       "l": "KaBuM!",
       "lojas": 2,
       "m": 1073.17
+    },
+    {
+      "d": "2027-01-02",
+      "p": 955.19,
+      "l": "KaBuM!",
+      "lojas": 2,
+      "m": 1051.87
     }
   ],
   "mesesFonte": "Amazon (gráfico do Keepa, lido ponto a ponto)",

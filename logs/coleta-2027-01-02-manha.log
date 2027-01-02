@@ -1,0 +1,21 @@
+Coleta 2027-01-02 (manhã) — Radar da Black
+gerar.mjs terminou com "Página atualizada". npm ci e Chromium instalados; abrir.mjs funcionou (Amazon, Buscapé, KaBuM!, Livelo, Smiles).
+
+Preços (menor de hoje, loja, diferença para ontem à noite):
+- SSD Kingston NV3 500GB: R$ 688,74 (Amazon, Top System Informática, nota 5/1179). Igual. 7 ofertas válidas.
+- Memória 16GB DDR4: R$ 955,19 (KaBuM!, Net Alfa Computadores, nota 4,8/+1000 vendas). Igual. 6 ofertas válidas (Amazon: Fury Impact de parceiros com nota ≥4).
+- TP-Link Deco X50 (2 un.): R$ 829,35 (Amazon, TNTinfoLoja, nota 4,5/3659 avaliações, conferido hoje no perfil). Igual. 6 ofertas válidas.
+- Xiaomi H50: SEM OFERTA VÁLIDA (igual). Amazon US e bivolt só têm parceiros fracos.
+
+Livelo: nenhuma loja em promoção (12 páginas abertas, sem mudança; Magalu/Fast Shop "até 2", Mercado Livre 1 ponto a cada R$ 2).
+Bônus de transferência: Smiles, Azul e LATAM sem campanha ativa. A página de transferir da Livelo dá 404; Smiles sem campanha na home; Passageiro de Primeira mostra a última campanha Azul (100%) encerrada há ~28 dias e LATAM/Smiles mais antigas.
+
+Vendedores descartados:
+- SSD: magazine ttnt 683,05 (nota ~3,9 da coleta anterior, não reaberto), BPS Oficial 692,55 (15 aval.), CENTERSHOPSBC 730,55 (nota 3,5), CK INFO 730,55 (26 aval.), NEXA MAGNO 810,35 (9 aval.).
+- Memória: Comercial Hemisferio Vendas Crucial 755,15 (13 aval.), HIGHLOAD Crucial 897,84 (16 aval.), Garden-State 1.531,07 (7 aval.), UP LINK 911,05/1.044,05 (82 aval. e 71% positivas), CK INFO 1.148,55 (26 aval.), NEXA MAGNO (9 aval.). Obs.: Loja Cavuca e Eletrônica Santana (nota 4) entraram, mas têm só 71% de avaliações positivas nos últimos 12 meses.
+- Mesh: Trend MegaStore 854,90 (29 aval.), TG MegaStore 1.044,90 (31 aval.), Gnt MegaStore 1.139,99 (1 aval.), Zoing-SP 1.148,32 (34 aval.), Bits e Bytes 1.550,95 (nota 3,5).
+- Robô: PACMAGAZZINE 2.755,00 (40 aval.), TemTudo Store 3.225,59 (14 aval.), DIGITAL HOUSE 3.135 (30 aval.), MR IMPORTAÇÃO 3.419,90 (nota 3).
+
+Não conferidas (Magalu): SSD 694,41/699,71; Memória Fury Impact 982,87; Mesh 1.471,11; Robô H50 127V 3.229,99 e 110V 3.439,00.
+
+Falhas: Magalu e Mercado Livre bloqueiam leitura. Fast Shop e Webcontinental (busca deu 404) e lojas oficiais da marca não foram abertas. Azul e LATAM Pass (403 Access Denied) não abriram; bônus conferido só por Smiles, Livelo e blog. Preços da Livelo em livelo[] de KaBuM e Magalu atualizados; os demais não existem por produto.
